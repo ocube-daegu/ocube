@@ -4,9 +4,6 @@ const nextConfig: NextConfig = {
   output: 'export',
   trailingSlash: true,
 
-  basePath: '/ocube',
-  assetPrefix: '/ocube/',
-
   images: {
     unoptimized: true,
   },
