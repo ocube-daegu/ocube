@@ -1,0 +1,379 @@
+@reference "../../app/globals.css";
+
+.som,
+.benefits,
+.why {
+  @apply flex flex-col items-center px-5 py-[150px];
+}
+
+.som {
+  @apply h-[1029px] bg-white;
+}
+
+.somCard {
+  @apply mt-20 grid h-[556px] w-full max-w-[1280px] grid-cols-2 items-center gap-14 rounded-[8px] bg-[#fafbfd] px-[60px] py-20;
+}
+
+.somMedia {
+  @apply relative h-[396px] min-w-0;
+}
+
+.somMedia img {
+  @apply object-contain;
+}
+
+.somCopy {
+  @apply text-[18px] leading-7 tracking-[-.18px] text-[#222];
+}
+
+.somCopy p + p {
+  @apply mt-7;
+}
+
+.somCopy strong {
+  @apply font-semibold;
+}
+
+.benefits {
+  @apply h-[1284px] bg-[#f5f6f9];
+}
+
+.benefitsBody {
+  @apply mt-20 w-full max-w-[1280px];
+}
+
+.featureCard {
+  @apply flex h-[419px] items-center justify-center gap-20 rounded-[12px] bg-white/50 py-[60px];
+}
+
+.featureMedia {
+  @apply relative h-[299px] w-[300px] shrink-0;
+}
+
+.featureMedia img {
+  @apply object-contain;
+}
+
+.featureCard > div:last-child {
+  @apply w-[432px];
+}
+
+.featureCard h3 {
+  @apply text-[30px] leading-[36px] font-bold text-[#222];
+}
+
+.featureCard p {
+  @apply mt-[18px] text-[18px] leading-7 tracking-[-.18px] text-[#222];
+}
+
+.benefitGrid {
+  @apply mt-6 grid grid-cols-2 gap-[30px];
+}
+
+.benefitGrid article {
+  @apply flex h-[169px] items-start gap-8 rounded-[8px] bg-white p-10;
+}
+
+.benefitGrid article > span {
+  @apply grid size-[72px] shrink-0 place-items-center rounded-[8px] bg-[rgba(41,98,231,.1)];
+}
+
+.benefitGrid article > span img {
+  @apply size-[56px] object-contain;
+}
+
+.benefitGrid h3,
+.whyGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.benefitGrid p,
+.whyGrid p {
+  @apply mt-3 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+.why {
+  @apply h-[1005px] bg-white;
+}
+
+.whyDescription {
+  @apply mt-[50px] text-center text-[20px] leading-8 tracking-[-.4px] text-black;
+}
+
+.whyGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+
+.whyGrid article {
+  @apply h-[200px] rounded-[8px] bg-[#f5f6f9] p-10;
+}
+
+.whyTitle {
+  @apply flex items-center gap-6;
+}
+
+.whyTitle img {
+  @apply size-8 shrink-0 object-contain;
+}
+
+.whyGrid p {
+  @apply mt-10;
+}
+
+@media (min-width: 1101px) and (max-width: 1199px) {
+  .som,
+  .benefits,
+  .why {
+    @apply h-auto px-8 py-28;
+  }
+
+  .somCard {
+    @apply h-auto grid-cols-[minmax(300px,.85fr)_minmax(0,1.15fr)] gap-8 px-10 py-10;
+  }
+
+  .somMedia {
+    @apply h-auto w-full;
+    aspect-ratio: 552 / 396;
+  }
+
+  .featureCard {
+    @apply h-auto min-h-[360px] gap-12 px-10 py-10;
+  }
+
+  .featureMedia {
+    @apply size-[260px];
+  }
+
+  .benefitGrid {
+    @apply gap-5;
+  }
+
+  .benefitGrid article {
+    @apply h-auto min-h-[180px] gap-5 p-7;
+  }
+
+  .whyGrid {
+    @apply grid-cols-3 gap-4;
+  }
+
+  .whyGrid article {
+    @apply h-auto min-h-[230px] p-7;
+  }
+}
+
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .benefits {
+    @apply h-auto min-h-[1284px];
+  }
+
+  :global(html[lang="en"]) .benefitGrid article {
+    @apply h-auto min-h-[169px] pb-10;
+  }
+
+  :global(html[lang="en"]) .why {
+    @apply h-auto min-h-[1005px];
+  }
+
+  :global(html[lang="en"]) .whyGrid {
+    @apply items-start;
+  }
+
+  :global(html[lang="en"]) .whyGrid article {
+    @apply h-auto pb-10;
+  }
+
+  :global(html[lang="en"]) .whyTitle {
+    @apply min-h-[58px];
+  }
+
+  :global(html[lang="en"]) .whyGrid p {
+    @apply flex min-h-[96px] flex-col justify-end;
+  }
+}
+@media (max-width: 1100px) {
+  .som,
+  .benefits,
+  .why {
+    @apply h-auto px-5 py-[88px];
+  }
+
+  .somCard,
+  .benefitsBody,
+  .whyGrid {
+    @apply mt-12;
+  }
+
+  .somCard {
+    @apply h-auto grid-cols-1 gap-8 p-8;
+  }
+
+  .somMedia {
+    @apply h-auto w-full;
+    aspect-ratio: 552 / 396;
+  }
+
+  .somCopy {
+    @apply text-[16px] leading-7;
+  }
+
+  .somCopy br,
+  .featureCard br,
+  .benefitGrid br,
+  .whyDescription br,
+  .whyGrid br {
+    @apply hidden;
+  }
+
+  .featureCard {
+    @apply h-auto flex-row items-start gap-8 p-8;
+  }
+
+  .featureMedia {
+    @apply size-[240px];
+  }
+
+  .featureCard > div:last-child {
+    @apply min-w-0 flex-1;
+  }
+
+  .featureCard h3 {
+    @apply text-[25px];
+  }
+
+  .whyGrid {
+    @apply grid-cols-2 gap-4;
+  }
+
+  .benefitGrid {
+    @apply grid-cols-2 gap-4;
+  }
+
+  .benefitGrid article,
+  .whyGrid article {
+    @apply h-auto min-h-0 p-6;
+  }
+
+  .benefitGrid article {
+    @apply gap-5;
+  }
+
+  .benefitGrid article > span {
+    @apply hidden;
+  }
+
+  .benefitGrid h3,
+  .whyGrid h3 {
+    @apply text-[21px] leading-7;
+  }
+
+  .whyDescription {
+    @apply mt-8 text-[18px] leading-7;
+  }
+
+  .whyGrid p {
+    @apply mt-6;
+  }
+
+  .whyTitle img {
+    @apply hidden;
+  }
+}
+
+@media (max-width: 768px) {
+  .benefitGrid,
+  .whyGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 600px) {
+  .som,
+  .benefits,
+  .why {
+    @apply py-[72px];
+  }
+
+  .somCard,
+  .benefitsBody,
+  .whyGrid {
+    @apply mt-10;
+  }
+
+  .somCard {
+    @apply grid-cols-1 gap-6 p-6;
+  }
+
+  .somMedia {
+    @apply h-[200px];
+    aspect-ratio: auto;
+  }
+
+  .somCopy p + p {
+    @apply mt-5;
+  }
+
+  .featureCard {
+    @apply flex-row items-start gap-5 p-6;
+  }
+
+  .featureMedia {
+    @apply size-24;
+  }
+
+  .featureCard h3 {
+    @apply text-[21px] leading-7;
+  }
+
+  .featureCard p {
+    @apply mt-3 text-[16px] leading-6;
+  }
+
+  .benefitGrid,
+  .whyGrid {
+    @apply grid-cols-1 gap-3;
+  }
+
+  .benefitGrid article,
+  .whyGrid article {
+    @apply min-h-0 p-6;
+  }
+
+  .benefitGrid article > span {
+    @apply hidden;
+  }
+
+  .benefitGrid h3,
+  .whyGrid h3 {
+    @apply text-[19px] leading-6;
+  }
+
+  .benefitGrid p,
+  .whyGrid p {
+    @apply mt-3 text-[16px] leading-6;
+  }
+
+  .whyDescription {
+    @apply mt-6 text-[17px] leading-7;
+  }
+
+  .whyTitle img {
+    @apply hidden;
+  }
+
+  .whyTitle {
+    @apply min-h-0;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .benefitGrid h3 {
+    width: fit-content;
+    text-align: center;
+  }
+
+  .whyTitle h3 {
+    width: fit-content;
+    text-align: left;
+  }
+}

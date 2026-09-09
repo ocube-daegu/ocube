@@ -1,0 +1,361 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-[#fafbfd];
+}
+
+.greeting {
+  @apply relative min-h-[994px] overflow-hidden px-5 py-[150px];
+}
+
+.greetingGlow {
+  @apply pointer-events-none absolute top-0 left-1/2 max-w-none;
+  width: max(2442px, 127.2vw);
+  height: max(2442px, 127.2vw);
+  transform: translateX(-50%);
+}
+
+.greetingGlow[data-reveal-ready="true"] {
+  opacity: 0;
+  transform: translate(-50%, 160px);
+  transition:
+    opacity 750ms ease,
+    transform 1000ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.greetingGlow[data-reveal-ready="true"][data-revealed="true"] {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  will-change: auto;
+}
+
+.greetingGlowImage {
+  @apply block size-full max-w-none;
+}
+
+.greetingInner {
+  @apply relative z-[1] mx-auto w-full max-w-[1300px];
+}
+
+.greetingContent {
+  @apply mt-[91px] flex items-center gap-[100px];
+}
+
+.greetingMedia {
+  @apply relative h-[510px] w-[500px] shrink-0 overflow-hidden;
+}
+
+.greetingMedia img {
+  @apply object-cover;
+  object-position: left center;
+}
+
+.greetingCopy {
+  @apply flex w-[512px] flex-col items-start;
+}
+
+:global(html[lang="en"]) .greetingCopy {
+  @apply w-[660px] max-w-full;
+}
+
+.greetingCopy h3 {
+  @apply w-full text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.greetingBody {
+  @apply mt-10 flex w-full flex-col gap-6 text-[18px] leading-6 tracking-[-.18px] text-black;
+}
+
+.greetingBody p {
+  @apply m-0;
+}
+
+.greetingBody strong {
+  @apply font-semibold;
+}
+
+.signature {
+  @apply mt-10 flex min-h-[41px] w-full items-center gap-3 text-[18px] leading-6 tracking-[-.18px] text-black;
+}
+
+.signature img {
+  @apply h-[41px] w-[124px] object-cover;
+}
+
+.values {
+  @apply flex h-[750px] flex-col items-center justify-center bg-[#2962e7] px-5 py-[150px];
+}
+
+.valuesGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-3 gap-[30px];
+}
+
+.valuesGrid article {
+  @apply relative flex h-[270px] items-center justify-center overflow-hidden rounded-[12px] px-[30px] py-10 text-center text-white;
+}
+
+.valuesGrid[data-reveal-ready="true"] article {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 600ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.valuesGrid[data-reveal-ready="true"][data-revealed="true"] article {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+.valueBackground {
+  @apply object-cover;
+}
+
+.valueOverlay {
+  @apply absolute inset-0 bg-black/40;
+}
+
+.valueCopy {
+  @apply relative z-[1] flex w-full max-w-[347px] flex-col items-center gap-[18px];
+}
+
+.valuesGrid h3 {
+  line-height: normal;
+  @apply text-[24px] font-bold;
+}
+
+.valuesGrid p {
+  @apply text-[18px] leading-6 tracking-[-.18px];
+}
+
+.identitySection {
+  @apply min-h-[1894px] bg-white px-5 py-[150px];
+}
+
+.identityInner {
+  @apply mx-auto mt-20 w-full max-w-[1280px];
+}
+
+.identityBoard {
+  @apply grid h-[261px] grid-cols-2 gap-[30px];
+}
+
+.identityBoard[data-reveal-ready="true"] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 600ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.identityBoard[data-reveal-ready="true"][data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+.identityBoard figure {
+  @apply grid h-full place-items-center bg-[#f5f6f9] p-12;
+}
+
+.identityBoard img {
+  @apply max-h-full max-w-full object-contain;
+}
+
+.identityLead,
+.identityDetail {
+  @apply grid grid-cols-[300px_minmax(0,1fr)] items-start gap-[60px];
+}
+
+.identityLead {
+  @apply mt-20;
+}
+
+.identityLead h3,
+.identityDetail h3 {
+  @apply text-[30px] leading-9 font-bold tracking-[-.6px] text-black;
+}
+
+.identityLead p,
+.detailContent > p {
+  @apply text-[18px] leading-[30px] tracking-[-.18px] text-[#615d59];
+}
+
+.identityLead strong {
+  @apply font-semibold text-[#2962e7];
+}
+
+.identityDetail {
+  @apply mt-20;
+}
+
+.detailContent {
+  @apply flex min-w-0 flex-col gap-[30px];
+}
+
+.identityAsset {
+  @apply flex w-full items-center justify-center border border-[#ddd] p-12;
+}
+
+.identityAsset img {
+  @apply h-auto max-h-full w-auto max-w-full object-contain;
+}
+
+.symbolAsset {
+  @apply h-[252px];
+}
+
+.symbolAsset img {
+  @apply w-[445px];
+}
+
+.logoTypeAsset {
+  @apply h-[148px];
+}
+
+.logoTypeAsset img {
+  @apply w-[480px];
+}
+
+.sloganAsset {
+  @apply h-[140px];
+}
+
+.sloganAsset img {
+  @apply w-[505px];
+}
+
+@media (max-width: 1100px) {
+  .greeting,
+  .identitySection {
+    @apply min-h-0 py-[100px];
+  }
+
+  .greetingContent {
+    @apply mt-16 flex-col;
+  }
+
+  .greetingMedia {
+    @apply hidden;
+  }
+
+  .greetingCopy {
+    @apply w-full max-w-[720px];
+  }
+
+  .values {
+    @apply h-auto py-[100px];
+  }
+
+  .valuesGrid {
+    @apply grid-cols-3;
+  }
+
+  .valuesGrid article {
+    @apply h-[270px];
+  }
+
+  .identityBoard {
+    @apply h-auto grid-cols-1;
+  }
+
+  .identityBoard figure {
+    @apply min-h-[261px];
+  }
+
+  .identityLead,
+  .identityDetail {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 768px) {
+  .valuesGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 760px) {
+  .greeting,
+  .values,
+  .identitySection {
+    @apply px-5 py-20;
+  }
+
+  .greetingContent,
+  .identityInner,
+  .valuesGrid {
+    @apply mt-12;
+  }
+
+  .greetingCopy h3 {
+    @apply text-[22px] leading-8;
+  }
+
+  .greetingBody {
+    @apply gap-5 text-[17px] leading-7;
+  }
+
+  .signature {
+    @apply flex-wrap text-[16px];
+  }
+
+  .valuesGrid article {
+    @apply h-[240px] px-6 py-8;
+  }
+
+  .identityBoard figure {
+    @apply min-h-[220px] p-8;
+  }
+
+  .identityLead,
+  .identityDetail {
+    @apply mt-14 grid-cols-1 gap-5;
+  }
+
+  .identityLead h3,
+  .identityDetail h3 {
+    @apply text-[26px] leading-8;
+  }
+
+  .identityLead p,
+  .detailContent > p {
+    @apply text-[17px] leading-7;
+  }
+
+  .identityLead br,
+  .detailContent br,
+  .greetingBody br {
+    @apply hidden;
+  }
+
+  .page p > span + span::before {
+    content: " ";
+  }
+
+  .identityAsset {
+    @apply h-auto min-h-[140px] p-6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .greetingGlow {
+    transition: none;
+  }
+
+  .identityBoard[data-reveal-ready="true"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .valuesGrid[data-reveal-ready="true"] article {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

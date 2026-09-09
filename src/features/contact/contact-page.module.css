@@ -1,0 +1,274 @@
+@reference "../../app/globals.css";
+
+.page,
+.main {
+  @apply bg-[#fafbfd];
+}
+
+.inquiry,
+.direct {
+  @apply flex flex-col items-center gap-20 px-5 py-[150px];
+}
+
+.inquiry {
+  @apply bg-white;
+}
+
+.direct {
+  @apply bg-[#e7f0fc];
+}
+
+.sectionHeading {
+  @apply flex flex-col items-center gap-3 text-center;
+}
+
+.sectionHeading p {
+  @apply text-[18px] leading-[21px] font-medium text-[#2962e7];
+}
+
+.sectionHeading h2 {
+  @apply text-[48px] leading-[60px] font-bold tracking-[-.96px];
+}
+
+.form {
+  @apply relative flex w-full max-w-[1280px] flex-col items-center gap-20;
+}
+
+.formCard {
+  @apply flex w-full flex-col gap-10 rounded-[18px] bg-[#f5f6f9] p-20;
+}
+
+.formNote {
+  @apply w-full rounded-[4px] border border-[#ddd] bg-[#e7f0fc] px-5 py-4 text-[16px] leading-6 tracking-[-.16px] text-[#615d59];
+}
+
+.formFields {
+  @apply flex flex-col gap-[30px];
+}
+
+.field {
+  @apply flex flex-col gap-3;
+}
+
+.field > span {
+  @apply text-[14px] leading-[17px] font-semibold text-black;
+}
+
+.field input,
+.field select,
+.field textarea {
+  @apply w-full border border-[#ddd] bg-white px-4 text-[14px] text-black transition-colors outline-none;
+}
+
+.field input,
+.field select {
+  @apply h-[46px];
+}
+
+.field select {
+  @apply cursor-pointer appearance-none bg-[length:11px_6px] bg-[position:right_16px_center] bg-no-repeat pr-12 text-[#767676];
+  background-image: url("/assets/contact/select-arrow.svg");
+}
+
+.field textarea {
+  @apply h-[280px] resize-y p-4;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  @apply text-[#767676] opacity-100;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  @apply border-[#2962e7] outline-2 outline-offset-1 outline-[#2962e7]/25;
+}
+
+.consent {
+  @apply flex cursor-pointer items-center gap-3 text-[12px] leading-4 text-black;
+}
+
+.consent input {
+  @apply size-5 shrink-0 cursor-pointer accent-[#236cf6];
+}
+
+.consent strong {
+  @apply font-semibold;
+}
+
+.privacyLink {
+  @apply w-max text-[12px] leading-[14px] tracking-[-.16px] text-[#767676] underline underline-offset-2 transition-colors;
+}
+
+.privacyLink:hover,
+.privacyLink:focus-visible {
+  @apply text-[#2962e7];
+}
+
+.submit {
+  @apply flex h-[57px] w-[261px] items-center justify-center rounded-[50px] bg-[#2962e7] px-[30px] text-[18px] font-semibold whitespace-nowrap text-white transition-colors;
+}
+
+.submit:hover,
+.submit:focus-visible {
+  @apply bg-[#194fce];
+}
+
+.submit:focus-visible {
+  @apply outline-2 outline-offset-4 outline-[#2962e7];
+}
+
+.formStatus {
+  @apply absolute -bottom-10 text-center text-[14px] text-[#615d59];
+}
+
+.formStatus:empty {
+  @apply hidden;
+}
+
+.directGrid {
+  @apply grid w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+
+.directCard {
+  @apply flex min-h-[152px] items-start gap-8 rounded-[8px] bg-white p-10;
+}
+
+.directIcon {
+  @apply grid size-[72px] shrink-0 place-items-center rounded-[8px] bg-[rgba(41,98,231,.1)];
+}
+
+.directIcon img {
+  @apply size-8;
+}
+
+.directCard > div {
+  @apply min-w-0 flex-1;
+}
+
+.directCard h3 {
+  @apply text-[24px] leading-normal font-bold whitespace-nowrap text-[#222];
+}
+
+.directCard a,
+.directCard p {
+  @apply mt-3 block text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+.directCard a > span,
+.directCard p > span {
+  @apply block;
+}
+
+.directCard a:hover,
+.directCard a:focus-visible {
+  @apply text-[#2962e7] underline underline-offset-4;
+}
+
+@media (max-width: 1100px) {
+  .formCard {
+    @apply p-12;
+  }
+
+  .directCard {
+    @apply h-auto min-h-[152px] gap-5 p-6;
+  }
+
+  .directIcon {
+    @apply size-16;
+  }
+}
+
+@media (max-width: 1100px) {
+  .inquiry,
+  .direct {
+    @apply gap-12 py-[88px];
+  }
+
+  .sectionHeading h2 {
+    @apply text-[40px] leading-[50px];
+  }
+
+  .form {
+    @apply gap-12;
+  }
+
+  .formCard {
+    @apply p-10;
+  }
+
+  .field textarea {
+    @apply h-[240px];
+  }
+
+  .directGrid {
+    @apply grid-cols-1 gap-5;
+  }
+
+  .directCard {
+    @apply min-h-0 items-center;
+  }
+}
+
+@media (max-width: 600px) {
+  .inquiry,
+  .direct {
+    @apply gap-12 py-20;
+  }
+
+  .sectionHeading h2 {
+    @apply text-[34px] leading-[44px] tracking-[-.68px];
+  }
+
+  .formCard {
+    @apply gap-8 rounded-[12px] p-6;
+  }
+
+  .formNote {
+    @apply text-[14px] leading-[22px];
+  }
+
+  .formFields {
+    @apply gap-6;
+  }
+
+  .field textarea {
+    @apply h-[200px];
+  }
+
+  .consent {
+    @apply items-start leading-[18px];
+  }
+
+  .submit {
+    @apply max-w-full text-[16px];
+  }
+
+  .directCard {
+    @apply gap-5 p-6;
+  }
+
+  .directIcon {
+    @apply size-14;
+  }
+
+  .directCard h3 {
+    @apply text-[21px];
+  }
+
+  .directCard a,
+  .directCard p {
+    @apply text-[16px] leading-[22px];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .field input,
+  .field select,
+  .field textarea,
+  .privacyLink,
+  .submit {
+    transition: none;
+  }
+}

@@ -1,0 +1,340 @@
+@reference "../../../app/globals.css";
+.section {
+  @apply relative overflow-clip bg-white max-[1100px]:h-auto max-[1100px]:overflow-hidden;
+  height: calc(100vh + 1000px + var(--case-panel-extra-height, 0px));
+  --case-opening-opacity: 1;
+}
+.stage {
+  @apply sticky top-0 min-h-[720px] overflow-visible bg-white max-[1100px]:relative max-[1100px]:h-auto max-[1100px]:min-h-0;
+  height: calc(100vh + var(--case-panel-extra-height, 0px));
+}
+.opening {
+  @apply absolute inset-x-0 top-0 grid h-screen place-items-center p-10 pb-[24vh] text-center [opacity:var(--case-opening-opacity,1)] max-[1100px]:relative max-[1100px]:h-auto max-[1100px]:min-h-[360px] max-[1100px]:pb-10 max-[720px]:min-h-80 max-[720px]:px-5 max-[720px]:py-16;
+}
+.opening h2 {
+  @apply max-w-[1200px] text-[clamp(38px,3.7vw,52px)] leading-[1.2] font-bold tracking-[-.045em] text-balance break-keep text-[#11151b] max-[720px]:text-[34px];
+}
+.panel {
+  @apply absolute top-[54%] left-1/2 z-[2] h-[calc(100%-40px)] w-[min(800px,63%)] -translate-x-1/2 overflow-hidden rounded-2xl bg-[#2464e9] text-white max-[1100px]:relative max-[1100px]:top-auto max-[1100px]:left-auto max-[1100px]:h-auto max-[1100px]:min-h-0 max-[1100px]:w-full max-[1100px]:translate-x-0 max-[1100px]:rounded-none max-[1100px]:pt-16 max-[1100px]:pb-[150px] max-[720px]:pt-[58px];
+  --case-head-opacity: 0;
+  --case-head-y: 16px;
+  --case-content-opacity: 0;
+  --case-bg-opacity: 0;
+  --case-content-y: 20px;
+}
+.background {
+  @apply pointer-events-none absolute inset-0 overflow-hidden [opacity:var(--case-bg-opacity,0)];
+  background: url("/assets/home-use-case-bg.png") center top / cover no-repeat;
+}
+.head {
+  @apply relative z-[1] mx-auto mb-[30px] w-[min(960px,calc(100%-80px))] [transform:translateY(var(--case-head-y,16px))] pt-[clamp(58px,7vh,96px)] text-center [opacity:var(--case-head-opacity,0)] max-[1100px]:pt-0 max-[720px]:w-[calc(100%-40px)];
+}
+.head span {
+  @apply text-lg font-semibold;
+}
+.head h2 {
+  @apply mt-3 text-[clamp(38px,4vw,48px)] leading-[60px] font-bold tracking-[-.02em] max-[720px]:text-4xl max-[720px]:leading-[1.2];
+}
+.head p {
+  @apply mx-auto mt-6 max-w-[620px] text-[21px] leading-[1.6] text-balance break-keep max-[720px]:text-base;
+}
+.marquee {
+  @apply relative z-[1] [transform:translateY(var(--case-content-y,20px))] overflow-visible [opacity:var(--case-content-opacity,0)] max-[1100px]:overflow-hidden min-[1101px]:absolute min-[1101px]:inset-x-0 min-[1101px]:top-[clamp(250px,26.34vh,339px)];
+}
+.track {
+  @apply ml-[16.5vw] flex w-max gap-[22px] max-sm:ml-5;
+  animation: case-marquee 52s linear infinite;
+  animation-play-state: paused;
+  animation-delay: 1.1s;
+}
+.section[data-in-view][data-expanded] .track {
+  animation-play-state: running;
+  will-change: transform;
+}
+.marquee:hover .track,
+.marquee:focus-within .track {
+  animation-play-state: paused;
+}
+.row {
+  @apply flex shrink-0 gap-[22px] max-[720px]:items-stretch;
+}
+.card {
+  @apply h-[585px] w-[540px] shrink-0 overflow-hidden rounded-lg bg-white p-[30px] text-[#121419] transition hover:scale-[1.015] hover:shadow-[0_18px_42px_rgba(5,25,70,.22)] max-[1100px]:h-auto max-[720px]:w-[84vw] max-[720px]:p-[22px];
+}
+.visual {
+  @apply mb-5 h-[clamp(190px,24vh,260px)] overflow-hidden rounded-[5px] bg-white max-[720px]:h-[210px] min-[1101px]:mb-0 min-[1101px]:h-[260px];
+}
+.visual img {
+  @apply size-full object-cover;
+}
+.card h3 {
+  @apply text-[26px] leading-[1.28] font-bold tracking-[0] text-balance break-keep min-[1101px]:mt-[22px] min-[1101px]:text-2xl;
+}
+.card > p {
+  @apply mt-2.5 min-h-[50px] text-lg leading-[24px] tracking-[-0.01em] break-keep text-[#667085] min-[1101px]:mt-3 min-[1101px]:min-h-[54px];
+}
+.card ul {
+  @apply mt-5 grid gap-1.5 border-t border-[#e7ebf1] pt-[18px] text-base leading-[1.35] text-[#344054] min-[1101px]:mt-[30px] min-[1101px]:gap-3 min-[1101px]:border-t-0 min-[1101px]:pt-0 min-[1101px]:text-lg;
+}
+.card li {
+  @apply flex gap-[7px] tracking-[-0.01em];
+}
+.card li::before {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  content: "";
+  background-color: var(--case-accent);
+  mask: url("/assets/home-refresh/check-blue.svg") center / contain no-repeat;
+  -webkit-mask: url("/assets/home-refresh/check-blue.svg") center / contain no-repeat;
+}
+@media (min-width: 1101px) {
+  .opening {
+    transition: opacity 260ms ease;
+  }
+  .panel {
+    height: calc(100vh - 40px);
+    transition:
+      top 900ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 900ms cubic-bezier(0.22, 1, 0.36, 1),
+      height 900ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-radius 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .background {
+    transition: opacity 450ms ease 380ms;
+  }
+  .head {
+    transition:
+      opacity 380ms ease 280ms,
+      transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 280ms;
+  }
+  .marquee {
+    transition:
+      opacity 420ms ease 500ms,
+      transform 560ms cubic-bezier(0.22, 1, 0.36, 1) 500ms;
+  }
+  .section[data-expanded] {
+    --case-opening-opacity: 0;
+  }
+  .section[data-expanded] .panel {
+    top: 0;
+    width: 100%;
+    height: calc(100vh + var(--case-panel-extra-height, 0px));
+    border-radius: 0;
+    --case-head-opacity: 1;
+    --case-head-y: 0px;
+    --case-content-opacity: 1;
+    --case-bg-opacity: 1;
+    --case-content-y: 0px;
+  }
+  .head {
+    width: min(1200px, calc(100% - 80px));
+    padding-top: 160px;
+  }
+  .head span {
+    display: none;
+  }
+  .head h2 {
+    margin-top: 0;
+  }
+  .head p {
+    max-width: 1200px;
+    margin-top: 40px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .track {
+    margin-left: 16.6667vw;
+    gap: 30px;
+  }
+  .row {
+    align-items: center;
+    gap: 30px;
+  }
+  .card {
+    padding: 30px 30px 50px;
+  }
+  .visual {
+    border-radius: 8px;
+  }
+  .card h3 {
+    margin-top: 30px;
+    color: #222;
+    line-height: normal;
+  }
+  .card > p {
+    min-height: 48px;
+    margin-top: 18px;
+    color: #222;
+  }
+  .card ul {
+    margin-top: 48px;
+    color: #222;
+    line-height: normal;
+  }
+  .card li {
+    align-items: center;
+  }
+  .card li::before {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+.more {
+  @apply absolute left-1/2 z-[2] rounded-full border border-white/70 px-7 py-3.5 text-base font-semibold whitespace-nowrap [opacity:var(--case-content-opacity,0)] transition hover:bg-white hover:text-[#2464e9];
+  top: calc(clamp(250px, 36vh, 390px) + 585px + 100px);
+  transform: translateX(-50%);
+}
+@keyframes case-marquee {
+  to {
+    transform: translateX(calc(-50% - 15px));
+  }
+}
+@media (min-width: 1101px) and (max-height: 800px) {
+  .head {
+    @apply mb-[18px] pt-[34px];
+  }
+  .head h2 {
+    @apply text-4xl;
+  }
+  .head p {
+    @apply mt-3 text-lg;
+  }
+  .marquee {
+    @apply top-[230px];
+  }
+  .more {
+    top: 915px;
+  }
+}
+@media (max-width: 1100px) {
+  .section,
+  .stage {
+    height: auto;
+  }
+
+  .opening {
+    @apply hidden;
+  }
+
+  .marquee {
+    @apply overflow-x-auto overscroll-x-contain pb-3 [scrollbar-width:none];
+  }
+  .marquee::-webkit-scrollbar {
+    display: none;
+  }
+  .track {
+    @apply pr-5;
+    animation: none;
+  }
+
+  .more {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: flex;
+    width: max-content;
+    margin: 100px auto 0;
+    opacity: 1;
+    transform: none;
+    translate: none;
+  }
+}
+@media (max-width: 720px) {
+  .visual {
+    height: 180px;
+  }
+
+  .more {
+    margin-top: 88px;
+  }
+  .card {
+    @apply h-auto min-h-[526px];
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section {
+    @apply h-auto bg-[#2464e9];
+  }
+  .opening {
+    @apply hidden;
+  }
+  .panel {
+    @apply relative top-auto left-auto h-auto min-h-[840px] w-full translate-x-0 rounded-none;
+  }
+  .background {
+    opacity: 0.62;
+  }
+  .head,
+  .marquee {
+    opacity: 1;
+    transform: none;
+  }
+  .more {
+    opacity: 1;
+  }
+  .track {
+    animation: none;
+  }
+}
+
+/* Desktop English copy needs more vertical room without changing Korean cards. */
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .marquee {
+    top: 380px;
+  }
+
+  :global(html[lang="en"]) .card {
+    height: 690px;
+  }
+
+  :global(html[lang="en"]) .card h3 {
+    min-height: 60px;
+  }
+
+  :global(html[lang="en"]) .card > p {
+    min-height: 72px;
+  }
+
+  :global(html[lang="en"]) .more {
+    top: 1170px;
+  }
+}
+
+@media (min-width: 1101px) and (max-height: 800px) {
+  :global(html[lang="en"]) .marquee {
+    top: 270px;
+  }
+
+  :global(html[lang="en"]) .more {
+    top: 1060px;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 1100px) {
+  :global(html[lang="en"]) .card h3 {
+    min-height: calc(3 * 26px * 1.28);
+  }
+
+  :global(html[lang="en"]) .card > p {
+    min-height: calc(3 * 24px);
+  }
+}
+
+@media (max-width: 720px) {
+  .card h3 {
+    min-height: calc(2 * 26px * 1.28);
+  }
+
+  .card > p {
+    min-height: calc(3 * 24px);
+  }
+
+  :global(html[lang="en"]) .card h3 {
+    min-height: calc(4 * 26px * 1.28);
+  }
+
+  :global(html[lang="en"]) .card > p {
+    min-height: calc(4 * 24px);
+  }
+}

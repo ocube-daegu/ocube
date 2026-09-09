@@ -1,0 +1,191 @@
+@reference "../../app/globals.css";
+
+.main {
+  @apply min-h-[1880px] bg-[#f5f6f9] px-10 pt-[236px] pb-[150px] text-[#141414];
+}
+
+.heading {
+  @apply mx-auto flex w-full max-w-[855px] flex-col items-center gap-3 text-center;
+}
+
+.heading p {
+  @apply text-[18px] leading-[normal] font-medium text-[#2962e7];
+}
+
+.heading h1 {
+  @apply text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+
+.content {
+  @apply mx-auto mt-20 flex w-full max-w-[1280px] flex-col items-center gap-20;
+}
+
+.policy {
+  @apply flex w-full flex-col gap-10 rounded-[18px] bg-white p-20;
+}
+
+.notice {
+  @apply w-full rounded-sm border border-[#ddd] bg-[#f5f6f9] px-5 py-4 text-[16px] leading-6 tracking-[-.16px] text-[#615d59];
+}
+
+.notice strong {
+  @apply font-semibold;
+}
+
+.sections {
+  @apply flex w-full flex-col items-start gap-10;
+}
+
+.section {
+  @apply flex w-full flex-col items-start gap-2 text-[16px] leading-[25.92px] tracking-[-.16px];
+}
+
+.section h2 {
+  @apply w-full text-[21px] leading-[24.36px] font-semibold tracking-[-.462px];
+}
+
+.paragraphs {
+  @apply w-full;
+}
+
+.section p {
+  @apply max-w-full;
+}
+
+.section ul {
+  @apply list-disc pl-6 leading-[30.4px];
+}
+
+.section a {
+  @apply underline underline-offset-3;
+}
+
+.section:nth-child(1) {
+  @apply min-h-[156px];
+}
+
+.section:nth-child(1) ul {
+  @apply mt-0.5;
+}
+
+.section:nth-child(2),
+.section:nth-child(5) {
+  @apply min-h-[58px];
+}
+
+.section:nth-child(3) {
+  @apply min-h-[85px];
+}
+
+.section:nth-child(4) {
+  @apply min-h-[147px];
+}
+
+.section:nth-child(4) .paragraphs p:nth-child(3) {
+  @apply mt-[9px];
+}
+
+.section:nth-child(6) {
+  @apply min-h-[130px];
+}
+
+.contacts {
+  @apply mt-0.5;
+}
+
+.effectiveDate {
+  @apply text-[15px] leading-[24.3px] tracking-[-.16px] text-[#6e6a66];
+}
+
+.backLink {
+  @apply flex min-h-[60px] w-[261px] items-center justify-center gap-2 rounded-[50px] border-2 border-[#2962e7] px-[30px] py-4 text-[18px] leading-[normal] font-semibold whitespace-nowrap text-[#2962e7] transition-colors;
+}
+
+.backLink img {
+  @apply size-6 transition-transform;
+}
+
+.backLink:hover,
+.backLink:focus-visible {
+  @apply bg-[#2962e7] text-white;
+}
+
+.backLink:hover img,
+.backLink:focus-visible img {
+  @apply translate-x-1 brightness-0 invert;
+}
+
+@media (max-width: 1100px) {
+  .main {
+    @apply min-h-0 px-8 pt-40 pb-[120px];
+  }
+
+  .content {
+    @apply mt-[60px] gap-[60px];
+  }
+
+  .policy {
+    @apply p-[50px];
+  }
+
+  .section {
+    @apply min-h-0;
+  }
+}
+
+@media (max-width: 767px) {
+  .main {
+    @apply px-5 pt-[124px] pb-[90px];
+  }
+
+  .heading {
+    @apply gap-2.5;
+  }
+
+  .heading p {
+    @apply text-[16px];
+  }
+
+  .heading h1 {
+    @apply text-[36px] leading-[45px] tracking-[-.72px];
+  }
+
+  .content {
+    @apply mt-12 gap-12;
+  }
+
+  .policy {
+    @apply gap-8 rounded-[14px] p-6;
+  }
+
+  .notice {
+    @apply px-4 py-3.5 text-[15px] leading-6;
+  }
+
+  .sections {
+    @apply gap-8;
+  }
+
+  .section {
+    @apply text-[15px] leading-6;
+  }
+
+  .section h2 {
+    @apply text-[19px] leading-6 tracking-[-.36px];
+  }
+
+  .section ul {
+    @apply pl-5 leading-7;
+  }
+
+  .backLink {
+    @apply min-h-14 w-auto max-w-full px-6 py-4 text-[16px];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backLink,
+  .backLink img {
+    transition: none;
+  }
+}

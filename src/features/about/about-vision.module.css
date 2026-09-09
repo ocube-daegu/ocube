@@ -1,0 +1,184 @@
+@reference "../../app/globals.css";
+
+.vision {
+  @apply relative h-[300vh] bg-[#06101f];
+}
+
+.stage {
+  @apply sticky top-0 h-screen overflow-hidden bg-[#06101f] text-white;
+  height: 100dvh;
+}
+
+.panels,
+.panel {
+  @apply absolute inset-0;
+}
+
+.panel {
+  @apply invisible m-0 opacity-0;
+  transform: scale(1.035);
+  transition:
+    opacity 580ms ease,
+    transform 1050ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    visibility 0s 580ms;
+}
+
+.panel[data-active="true"] {
+  @apply visible opacity-100;
+  transform: scale(1);
+  transition:
+    opacity 580ms ease,
+    transform 1050ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    visibility 0s;
+}
+
+.panelImage {
+  @apply object-cover;
+}
+
+.copy {
+  @apply absolute top-1/2 left-1/2 z-[2] flex w-[591px] -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-[60px] text-center;
+}
+
+.heading {
+  @apply flex w-full flex-col items-center gap-3;
+}
+
+.heading p {
+  @apply text-[18px] leading-[22px] font-medium;
+}
+
+.heading h2 {
+  @apply text-[48px] leading-[60px] font-bold tracking-[-.96px];
+}
+
+.statement {
+  @apply flex w-full flex-col items-center gap-4;
+}
+
+.message {
+  @apply w-full text-[32px] leading-12 font-semibold tracking-[-.64px];
+}
+
+.description {
+  @apply max-w-[760px] text-[32px] leading-12 tracking-[-.64px] whitespace-nowrap text-white/80;
+}
+
+:global(html[lang="en"]) .description {
+  @apply w-full text-center whitespace-normal;
+  text-wrap: balance;
+}
+
+.description > span {
+  display: inline;
+}
+
+.description > span + span::before {
+  content: " ";
+}
+
+:global(html[lang="en"]) .copy {
+  @apply w-[840px] max-w-[calc(100%-80px)];
+}
+
+.navigation {
+  @apply absolute top-1/2 right-20 z-[3] flex -translate-y-1/2 flex-col gap-4;
+}
+
+.navigation button {
+  @apply flex w-20 cursor-pointer items-center justify-end gap-3 border-0 bg-transparent py-[3px] text-white/50 transition-colors duration-200;
+}
+
+.navigation button span {
+  @apply text-[16px] leading-5 font-semibold tracking-[1.2px];
+}
+
+.navigation button i {
+  @apply block h-px w-7 bg-current transition-[width] duration-300;
+}
+
+.navigation button:hover,
+.navigation button:focus-visible,
+.navigation button[aria-pressed="true"] {
+  @apply text-white;
+}
+
+.navigation button[aria-pressed="true"] span {
+  @apply font-extrabold;
+}
+
+.navigation button[aria-pressed="true"] i {
+  @apply w-12;
+}
+
+@media (max-width: 1100px) {
+  .copy {
+    @apply w-[min(591px,calc(100%-160px))];
+  }
+
+  .description {
+    @apply w-full whitespace-normal;
+    text-wrap: balance;
+  }
+
+  .navigation {
+    @apply top-auto right-auto bottom-8 left-1/2 -translate-x-1/2 translate-y-0 flex-row gap-3;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .description > span {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .description > span + span::before {
+    content: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .copy {
+    @apply top-[45%] w-[calc(100%-40px)] gap-10;
+  }
+  :global(html[lang="en"]) .copy {
+    @apply w-[calc(100%-40px)] max-w-none;
+  }
+
+  .heading h2 {
+    @apply text-[38px] leading-12;
+  }
+
+  .message {
+    @apply text-[26px] leading-9;
+  }
+
+  .description {
+    @apply w-full text-[26px] leading-9 whitespace-normal;
+    text-wrap: balance;
+  }
+
+  .navigation {
+    @apply top-auto right-auto bottom-8 left-1/2 -translate-x-1/2 translate-y-0 flex-row gap-3;
+  }
+
+  .navigation button {
+    @apply min-h-11 w-auto;
+  }
+
+  .navigation button i {
+    @apply w-5;
+  }
+
+  .navigation button[aria-pressed="true"] i {
+    @apply w-8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .panel[data-active="true"] {
+    transform: none;
+    transition: none;
+  }
+}

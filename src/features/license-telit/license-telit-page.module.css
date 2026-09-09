@@ -1,0 +1,206 @@
+@reference "../../app/globals.css";
+
+.modules,
+.applications {
+  @apply flex flex-col items-center px-5 py-[150px];
+}
+.modules {
+  @apply h-[1111px] bg-white;
+}
+.applications {
+  @apply h-[787px] bg-[#e7f0fc];
+}
+.modulesGrid {
+  @apply mt-20 grid h-[578px] w-full max-w-[1280px] grid-cols-[633px_1fr] items-center gap-[60px];
+}
+.moduleMedia {
+  @apply relative h-[443px] w-[633px];
+}
+.moduleMedia img {
+  @apply object-contain;
+}
+.moduleCards {
+  @apply flex flex-col gap-[30px];
+}
+.moduleCards article {
+  @apply min-h-[128px] rounded-[8px] bg-[#f5f6f9] p-9;
+}
+.moduleCards h3 {
+  @apply text-[30px] leading-[36px] font-bold;
+}
+.moduleCards p {
+  @apply mt-[18px] text-[18px] leading-7 tracking-[-.18px];
+}
+.applicationDescription {
+  @apply mt-[50px] text-center text-[20px] leading-8 font-medium tracking-[-.4px] text-black;
+}
+.applicationGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+.applicationGrid article {
+  @apply h-[200px] rounded-[8px] bg-white p-10;
+}
+.applicationTitle {
+  @apply flex items-center gap-6;
+}
+.applicationTitle img {
+  @apply size-8 shrink-0;
+}
+.applicationTitle h3 {
+  @apply text-[24px] leading-[29px] font-bold;
+}
+.applicationGrid article > p {
+  @apply mt-10 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+@media (min-width: 1101px) {
+  .applicationGrid article > p {
+    @apply flex min-h-12 items-end;
+  }
+}
+
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .applications {
+    @apply h-auto min-h-[787px];
+  }
+
+  :global(html[lang="en"]) .applicationGrid article {
+    @apply h-auto min-h-[224px] pb-10;
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1199px) {
+  .modules,
+  .applications {
+    @apply h-auto px-8 py-28;
+  }
+  .modulesGrid {
+    @apply h-auto grid-cols-[minmax(300px,.8fr)_minmax(0,1.2fr)] gap-8;
+  }
+  .moduleMedia {
+    @apply h-auto w-full;
+    aspect-ratio: 633 / 443;
+  }
+  .moduleCards {
+    @apply gap-4;
+  }
+  .moduleCards article {
+    @apply min-h-0 p-7;
+  }
+  .moduleCards h3 {
+    @apply text-[24px] leading-8;
+  }
+  .moduleCards p {
+    @apply mt-4 text-[16px] leading-6;
+  }
+  .applicationGrid {
+    @apply gap-4;
+  }
+  .applicationGrid article {
+    @apply h-auto min-h-[220px] p-7;
+  }
+}
+
+@media (max-width: 1100px) {
+  .applicationDescription br {
+    @apply hidden;
+  }
+  .modules,
+  .applications {
+    @apply h-auto px-5 py-[88px];
+  }
+  .modulesGrid {
+    @apply mt-12 h-auto grid-cols-1 gap-8;
+  }
+  .moduleMedia {
+    @apply h-[clamp(260px,42vw,340px)] w-full;
+  }
+  .moduleCards {
+    @apply grid grid-cols-1 gap-4;
+  }
+  .moduleCards article {
+    @apply min-h-0 p-6;
+  }
+  .moduleCards h3 {
+    @apply text-[22px] leading-7;
+  }
+  .moduleCards p {
+    @apply mt-4 text-[16px] leading-6;
+  }
+  .moduleCards p br,
+  .applicationGrid article > p br {
+    @apply hidden;
+  }
+  .applicationDescription {
+    @apply mt-8;
+  }
+  .applicationGrid {
+    @apply mt-12 grid-cols-3 gap-4;
+  }
+  .applicationGrid article {
+    @apply h-auto min-h-0 p-6;
+  }
+  .applicationTitle {
+    @apply gap-3;
+  }
+  .applicationTitle h3 {
+    @apply text-[20px] leading-7;
+  }
+  .applicationGrid article > p {
+    @apply mt-6 text-[16px] leading-6;
+  }
+}
+
+@media (max-width: 768px) {
+  .applicationGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 600px) {
+  .modules,
+  .applications {
+    @apply py-[72px];
+  }
+  .modulesGrid,
+  .applicationGrid {
+    @apply mt-10;
+  }
+  .modulesGrid {
+    @apply gap-6;
+  }
+  .moduleMedia {
+    @apply h-[220px];
+  }
+  .moduleCards,
+  .applicationGrid {
+    @apply grid-cols-1 gap-3;
+  }
+  .moduleCards article,
+  .applicationGrid article {
+    @apply min-h-0 p-6;
+  }
+  .moduleCards h3 {
+    @apply text-[21px] leading-7;
+  }
+  .applicationDescription {
+    @apply mt-6 text-[17px] leading-7;
+  }
+  .applicationTitle {
+    @apply gap-4;
+  }
+  .applicationTitle h3 {
+    @apply text-[21px];
+  }
+  .applicationGrid article > p {
+    @apply mt-4;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .applicationTitle h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}

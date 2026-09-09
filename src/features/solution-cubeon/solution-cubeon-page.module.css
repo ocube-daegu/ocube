@@ -1,0 +1,1129 @@
+.page {
+  background: #fafbfd;
+}
+.intro {
+  height: 1323px;
+  background: #fff;
+}
+.overview,
+.levels {
+  background: #f5f6f9;
+}
+.features,
+.deployment {
+  background: #fff;
+}
+.structure {
+  background: #e7f0fc;
+}
+.fit {
+  background: #2962e7;
+}
+.sectionHeading {
+  margin: 0 auto 80px;
+}
+.sectionHeadingLeft {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+.sectionHeading h2 {
+  letter-spacing: -0.045em;
+}
+.deploymentGrid span {
+  display: block;
+}
+
+.dashboardImage {
+  transform: translateY(-1%) scale(1.025);
+}
+.overview {
+  height: 949px;
+}
+.overview .overviewGrid,
+.fit .fitGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+}
+.overviewIcon img {
+  width: 56px;
+  height: 56px;
+}
+.structureGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 30px;
+}
+
+.features {
+  height: 2163px;
+}
+.featureGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+.featureColumn {
+  display: grid;
+  gap: 30px;
+}
+.featureColumn:first-child {
+  margin-top: 6px;
+  padding-bottom: 150px;
+}
+.featureColumnOffset {
+  padding-top: 150px;
+}
+.featureCard {
+  height: 462px;
+  padding: 48px;
+  border-radius: 8px;
+  background: #f5f6f9;
+}
+.featureGrid[data-reveal-ready="true"] .featureColumn {
+  opacity: 0;
+  transition:
+    opacity 700ms ease,
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.featureGrid[data-reveal-ready="true"] .featureColumn[data-feature-group="left"] {
+  transform: translateY(80px);
+}
+.featureGrid[data-reveal-ready="true"] .featureColumn[data-feature-group="right"] {
+  transform: translateY(-80px);
+}
+.featureGrid[data-reveal-ready="true"][data-revealed="true"] .featureColumn {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+.featureColumnOffset .featureCard {
+  height: 466px;
+}
+.featureLabel {
+  display: inline-flex;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #fff;
+  color: #615d59;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 400;
+}
+.featureCard h3 {
+  margin: 24px 0 16px;
+  font-size: 30px;
+  line-height: 36px;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+.featureDescription {
+  margin: 0;
+  color: #615d59;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+.featureDescriptionSpacer {
+  display: block;
+  height: 28px;
+  content: "";
+}
+.featureCard dl {
+  margin: 46px 0 0;
+  padding-top: 38px;
+  border-top: 1px solid #e7e7e7;
+}
+.featureCard dl div {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 24px;
+}
+.featureCard dt {
+  flex: 0 0 auto;
+  color: #2962e7;
+  font-weight: 500;
+}
+.featureCard dd {
+  margin: 0;
+  font-weight: 400;
+}
+
+.architecture {
+  background: #fafbfd;
+  height: 3457px;
+}
+.architectureGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  padding: 150px 0;
+  display: grid;
+  grid-template-columns: 437px 715px;
+  gap: 128px;
+  align-items: start;
+}
+.architectureIntro {
+  position: sticky;
+  top: 140px;
+}
+.architectureProgress {
+  display: flex;
+  gap: 8px;
+  margin-top: 64px;
+}
+.architectureProgress span {
+  width: 26px;
+  height: 4px;
+  border-radius: 4px;
+  background: #d8dde8;
+  transition:
+    width 0.25s ease,
+    background 0.25s ease;
+}
+.architectureProgress .progressActive {
+  width: 42px;
+  background: #2962e7;
+}
+.moduleList {
+  display: grid;
+  gap: 30px;
+}
+.moduleCard {
+  min-height: 361px;
+  padding: 48px;
+  border-radius: 8px;
+  background: #fff;
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.65s ease,
+    transform 0.65s ease;
+}
+.moduleCard:nth-child(1),
+.moduleCard:nth-child(2),
+.moduleCard:nth-child(7) {
+  height: 385px;
+}
+.moduleCard:nth-child(3),
+.moduleCard:nth-child(4),
+.moduleCard:nth-child(5),
+.moduleCard:nth-child(6) {
+  height: 361px;
+}
+.moduleCard:nth-child(8) {
+  height: 348px;
+  min-height: 348px;
+}
+.moduleCard[data-revealed="true"] {
+  opacity: 1;
+  transform: none;
+}
+.moduleCard header,
+.moduleCard header > div {
+  display: flex;
+  align-items: center;
+}
+.moduleCard header {
+  justify-content: space-between;
+}
+.moduleCard header > div {
+  gap: 24px;
+}
+.moduleCard header h3 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 29px;
+  font-weight: 700;
+}
+.moduleCard > p {
+  margin: 40px 0 20px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.moduleCard ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.moduleCard li strong {
+  font-weight: 600;
+}
+.moduleCard li {
+  margin-top: 8px;
+}
+:global(html[lang="en"]) .moduleCard li {
+  margin-top: 4px;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 34px;
+}
+.tags span {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #f6f5f4;
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 500;
+}
+
+.structure {
+  height: 991px;
+}
+.structure .sectionHeading {
+  width: min(900px, calc(100% - 40px));
+  margin-bottom: 100px;
+}
+.structureGrid article {
+  height: 196px;
+  padding: 40px;
+  border-radius: 8px;
+  background: #fff;
+}
+.structureGrid article > p {
+  margin: 0 0 8px;
+  color: #2962e7;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+}
+.structureGrid h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 29px;
+  font-weight: 700;
+}
+.structureGrid article > span {
+  display: block;
+  color: #615d59;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.levels {
+  height: 790px;
+}
+.levelGrid,
+.deploymentGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.levelGrid article {
+  min-height: 203px;
+  padding: 24px 24px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+.levelGrid[data-reveal-ready="true"] article,
+.deploymentGrid[data-reveal-ready="true"] article {
+  opacity: 0;
+  transform: translateX(-48px);
+  transition:
+    opacity 600ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--solution-reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.levelGrid[data-reveal-ready="true"][data-revealed="true"] article,
+.deploymentGrid[data-reveal-ready="true"][data-revealed="true"] article {
+  opacity: 1;
+  transform: translateX(0);
+  will-change: auto;
+}
+.levelGrid b {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #dce7ff;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+}
+.levelGrid article:nth-child(2) b {
+  background: #a9c0f7;
+}
+.levelGrid article:nth-child(3) b {
+  background: #2962e7;
+}
+.levelGrid h3 {
+  margin: 24px 0 14px;
+  font-size: 24px;
+  line-height: 29px;
+  font-weight: 700;
+}
+.levelGrid p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.deployment {
+  height: 906px;
+}
+.deploymentGrid {
+  gap: 30px;
+}
+.deploymentGrid article {
+  text-align: center;
+}
+.deploymentGrid article > div {
+  height: 189px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #f5f6f9;
+}
+.deploymentGrid img {
+  display: block;
+  max-width: 100%;
+  object-fit: contain;
+}
+.deploymentGrid h3 {
+  margin: 24px 0 14px;
+  font-size: 24px;
+  line-height: 29px;
+  font-weight: 700;
+}
+.deploymentGrid article > span {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.fit {
+  height: 937px;
+}
+.fit .sectionHeading {
+  margin-bottom: 100px;
+}
+
+.sectionHeading {
+  max-width: 873px;
+}
+/* Figma typography QA */
+.sectionHeading h2 {
+  letter-spacing: -0.02em;
+}
+.featureLabel {
+  letter-spacing: -0.01em;
+}
+.featureCard h3 {
+  letter-spacing: 0;
+}
+.featureDescription,
+.featureCard dl div,
+.moduleCard > p,
+.moduleCard ul,
+.levelGrid p {
+  letter-spacing: -0.01em;
+}
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .features,
+  :global(html[lang="en"]) .architecture,
+  :global(html[lang="en"]) .structure,
+  :global(html[lang="en"]) .fit {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .featureCard,
+  :global(html[lang="en"]) .featureColumnOffset .featureCard,
+  :global(html[lang="en"]) .moduleCard,
+  :global(html[lang="en"]) .structureGrid article {
+    height: auto;
+    min-height: 0;
+  }
+
+  :global(html[lang="en"]) .structureGrid article {
+    padding-bottom: 48px;
+  }
+
+  :global(html[lang="en"]) .structure .sectionHeading {
+    width: min(1280px, calc(100% - 80px));
+    max-width: none;
+  }
+
+  :global(html[lang="en"]) .features .headingDescription,
+  :global(html[lang="en"]) .structure .headingDescription,
+  :global(html[lang="en"]) .fit .headingDescription {
+    width: 100%;
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  :global(html[lang="en"]) .features .headingDescription span,
+  :global(html[lang="en"]) .structure .headingDescription span,
+  :global(html[lang="en"]) .fit .headingDescription span {
+    white-space: normal;
+  }
+}
+
+@media (min-width: 1200px) {
+  .features .sectionHeading {
+    max-width: 1100px;
+  }
+
+  .features .sectionHeading h2 {
+    white-space: nowrap;
+  }
+
+  :global(html[lang="en"]) .structure .sectionHeading h2 {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 1100px) {
+  .intro,
+  .overview,
+  .features,
+  .structure,
+  .levels,
+  .deployment,
+  .fit {
+    height: auto;
+    min-height: 0;
+  }
+
+  .architecture {
+    height: auto;
+    min-height: 0;
+    padding: 0;
+  }
+  .sectionHeading {
+    margin-bottom: 48px;
+  }
+  .structureGrid {
+    width: calc(100% - 40px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .featureGrid {
+    width: calc(100% - 40px);
+    grid-template-columns: 1fr;
+  }
+  .levelGrid,
+  .deploymentGrid {
+    width: calc(100% - 40px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .overview .overviewGrid,
+  .fit .fitGrid {
+    width: calc(100% - 40px);
+  }
+  .overviewGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fitGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .featureColumnOffset {
+    padding-top: 0;
+  }
+  .featureColumn:first-child {
+    margin-top: 0;
+    padding-bottom: 0;
+  }
+  .featureColumn {
+    display: contents;
+  }
+  .featureCard[data-feature-index="0"] {
+    order: 0;
+  }
+  .featureCard[data-feature-index="1"] {
+    order: 1;
+  }
+  .featureCard[data-feature-index="2"] {
+    order: 2;
+  }
+  .featureCard[data-feature-index="3"] {
+    order: 3;
+  }
+  .featureCard[data-feature-index="4"] {
+    order: 4;
+  }
+  .featureCard[data-feature-index="5"] {
+    order: 5;
+  }
+  .featureCard,
+  .featureColumnOffset .featureCard {
+    height: auto;
+    min-height: 0;
+    padding: 32px 24px;
+  }
+  .featureCard h3 {
+    font-size: 25px;
+  }
+  .featureCard dl div {
+    display: block;
+    font-size: 16px;
+  }
+  .featureDescriptionSpacer {
+    display: none;
+  }
+  .architectureGrid {
+    width: calc(100% - 40px);
+    padding: 88px 0;
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .architectureIntro {
+    position: static;
+  }
+  .architectureIntro .sectionHeading {
+    width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .architectureProgress {
+    display: none;
+  }
+  .overviewGrid article > span:first-child,
+  .tags {
+    display: none;
+  }
+  .moduleCard,
+  .moduleCard:nth-child(n) {
+    min-height: 0;
+    height: auto;
+    padding: 28px 24px;
+  }
+  .moduleCard header > span {
+    display: none;
+  }
+  .moduleCard > p {
+    margin-top: 28px;
+  }
+  .moduleCard > p,
+  .moduleCard ul {
+    font-size: 16px;
+  }
+  .structureGrid article {
+    min-height: 0;
+    height: auto;
+  }
+  .levelGrid article {
+    min-height: 203px;
+    padding: 24px 20px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: #fff;
+    text-align: center;
+  }
+  .levelGrid b {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: 700;
+  }
+  .levelGrid h3 {
+    margin: 20px 0 12px;
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 700;
+  }
+  .levelGrid p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+  }
+  .deploymentGrid article {
+    margin-bottom: 0;
+    text-align: center;
+  }
+  .deploymentGrid h3 {
+    margin: 20px 0 12px;
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 700;
+  }
+  .deploymentGrid article > span {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .fit .sectionHeading {
+    margin-bottom: 48px;
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1180px) {
+  .architecture {
+    height: auto;
+    min-height: 0;
+  }
+
+  .architectureGrid {
+    grid-template-columns: minmax(300px, 0.7fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .moduleCard,
+  .moduleCard:nth-child(n) {
+    height: auto;
+    min-height: 0;
+    padding: 40px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  :global(html[lang="en"]) .intro .headingDescription span {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .structureGrid,
+  .levelGrid,
+  .deploymentGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .levelGrid article {
+    min-height: 0;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+    justify-content: stretch;
+    column-gap: 20px;
+    text-align: left;
+  }
+  .levelGrid b {
+    width: 44px;
+    height: 44px;
+    grid-row: 1 / 3;
+    font-size: 22px;
+  }
+  .levelGrid h3 {
+    grid-column: 2;
+    margin: 0 0 8px;
+    font-size: 22px;
+    line-height: 28px;
+  }
+  .levelGrid p {
+    grid-column: 2;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .deploymentGrid article {
+    margin-bottom: 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 20px;
+    border-radius: 8px;
+    background: #f5f6f9;
+    text-align: left;
+  }
+  .deploymentGrid article > div {
+    width: 112px;
+    height: 112px;
+    grid-row: 1 / span 3;
+  }
+  .deploymentGrid h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    line-height: 1.3;
+  }
+  .deploymentGrid article > span {
+    grid-column: 2;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro,
+  .overview,
+  .features,
+  .structure,
+  .levels,
+  .deployment,
+  .fit {
+    padding: 64px 0;
+  }
+
+  .architectureGrid {
+    padding: 64px 0;
+  }
+
+  .overview .overviewGrid {
+    width: calc(100% - 32px);
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .fitGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .overviewGrid article {
+    min-height: 0;
+    padding: 20px;
+    gap: 0;
+  }
+
+  .fitGrid article {
+    min-height: 0;
+    padding: 20px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .fitGrid article > span:first-child {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .overviewGrid article > span:first-child {
+    display: none;
+  }
+
+  .overviewGrid article h3,
+  .fitGrid article h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  .overviewGrid article div > span,
+  .fitGrid article div > span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .featureCard,
+  .featureColumnOffset .featureCard {
+    padding: 24px;
+  }
+
+  .featureCard h3 {
+    margin: 20px 0 12px;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  .featureDescription {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .featureCard dl {
+    margin-top: 28px;
+    padding-top: 24px;
+  }
+
+  .featureCard dl div {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .featureCard dt {
+    margin-bottom: 4px;
+  }
+
+  .moduleCard,
+  .moduleCard:nth-child(n) {
+    padding: 24px;
+  }
+
+  .moduleCard header > div {
+    gap: 14px;
+  }
+
+  .moduleCard header h3 {
+    font-size: 21px;
+    line-height: 1.35;
+  }
+
+  .moduleCard > p {
+    margin: 24px 0 16px;
+  }
+
+  .moduleCard > p,
+  .moduleCard ul {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .tags {
+    display: none;
+  }
+
+  .structure .sectionHeading {
+    margin-bottom: 48px;
+  }
+
+  .structureGrid article {
+    padding: 24px;
+  }
+
+  .structureGrid article > p,
+  .structureGrid article > span {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .structureGrid h3 {
+    font-size: 21px;
+    line-height: 1.35;
+  }
+
+  .levelGrid article {
+    min-height: 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    column-gap: 16px;
+    text-align: left;
+  }
+
+  .levelGrid b {
+    width: 40px;
+    height: 40px;
+    grid-row: 1 / 3;
+    font-size: 20px;
+  }
+
+  .levelGrid h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+  .levelGrid p {
+    grid-column: 2;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .deploymentGrid article {
+    margin-bottom: 0;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    align-items: center;
+    column-gap: 20px;
+    border-radius: 8px;
+    background: #f5f6f9;
+    text-align: left;
+  }
+
+  .deploymentGrid article > div {
+    width: 112px;
+    height: 112px;
+    grid-row: 1 / span 3;
+  }
+
+  .deploymentGrid h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+  .deploymentGrid article > span {
+    grid-column: 2;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .featureGrid {
+    width: min(calc(100% - 40px), 900px);
+    gap: 24px;
+  }
+
+  .featureColumn,
+  .featureColumn:first-child,
+  .featureColumnOffset {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    gap: 24px;
+  }
+
+  .featureCard,
+  .featureColumnOffset .featureCard {
+    height: auto;
+    min-height: 0;
+    padding: 24px;
+    border: 1px solid #e2e7f0;
+    border-radius: 16px;
+    background: #f5f6f9;
+    box-shadow: 0 10px 30px rgb(27 45 84 / 5%);
+  }
+
+  .featureLabel {
+    display: inline-flex;
+    width: auto;
+    height: auto;
+    align-self: flex-start;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #2962e7;
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: 600;
+  }
+
+  .featureLabel::before {
+    content: none;
+  }
+
+  .featureCard h3 {
+    margin: 24px 0 14px;
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  :global(html[lang="en"]) .featureCard h3 {
+    min-block-size: 2.6em;
+  }
+
+  .featureDescription {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  :global(html[lang="en"]) .featureDescription > span {
+    display: inline;
+    white-space: normal;
+  }
+
+  .featureCard dl {
+    display: grid;
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+  }
+
+  .featureCard dl div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .featureCard dt {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #222b3a;
+    font-weight: 600;
+  }
+
+  .featureCard dt::before {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 999px;
+    background: #2962e7;
+    content: "";
+  }
+
+  .featureCard dd {
+    padding-left: 16px;
+    color: #615d59;
+  }
+}
+
+@media (max-width: 1100px) {
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .featureGrid {
+    width: calc(100% - 32px);
+    gap: 20px;
+  }
+
+  .featureCard,
+  .featureColumnOffset .featureCard {
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .featureCard h3 {
+    margin-top: 22px;
+    font-size: 23px;
+  }
+
+  .featureDescription,
+  .featureCard dl div {
+    font-size: 15px;
+  }
+
+  .featureCard dl {
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .levelGrid[data-reveal-ready="true"] article,
+  .deploymentGrid[data-reveal-ready="true"] article,
+  .moduleCard,
+  .featureGrid[data-reveal-ready="true"] .featureColumn {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .moduleCard header h3,
+  .structureGrid article > p,
+  .structureGrid h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}

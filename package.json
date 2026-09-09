@@ -1,32 +1,50 @@
 {
-  "name": "ocube-corporate-site",
+  "name": "ocube-homepage",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
+    "prepare": "husky",
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
-    "start": "next start",
+    "release": "node scripts/create-release-archive.mjs --clean && npm run lint && npm run typecheck && npm run build && node scripts/create-release-archive.mjs",
+    "assets:optimize": "node scripts/optimize-static-images.mjs && npm run assets:hash",
     "lint": "eslint src *.ts *.mjs",
+    "lint:fix": "eslint src *.ts *.mjs --fix",
+    "mcp:figma:test": "node scripts/test-figma-rest-mcp.mjs",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"src/**/*.{ts,tsx,js,mjs,css,html,json,md}\" \"*.{ts,js,mjs,json,md}\" \"docs/**/*.md\"",
-    "format:check": "prettier --check \"src/**/*.{ts,tsx,js,mjs,css,html,json,md}\" \"*.{ts,js,mjs,json,md}\" \"docs/**/*.md\""
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm run lint && npm run typecheck",
+    "visual:check": "playwright test",
+    "prebuild": "npm run assets:optimize",
+    "assets:hash": "node scripts/hash-build-images.mjs && prettier --write src/generated/image-assets.ts",
+    "predev": "npm run assets:hash"
   },
   "dependencies": {
-    "gsap": "^3.13.0",
+    "@types/nodemailer": "^8.0.1",
     "next": "16.2.6",
+    "nodemailer": "^9.0.5",
     "react": "19.2.6",
-    "react-dom": "19.2.6",
-    "swiper": "^12.0.3"
+    "react-dom": "19.2.6"
   },
   "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@playwright/test": "^1.62.1",
     "@tailwindcss/postcss": "4.2.1",
     "@types/node": "22.19.19",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.6",
-    "prettier": "^3.9.6",
+    "husky": "^9.1.7",
+    "prettier": "3.9.6",
+    "prettier-plugin-tailwindcss": "0.7.2",
+    "sharp": "^0.34.5",
     "tailwindcss": "4.2.1",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "zod": "^4.4.3"
   }
 }

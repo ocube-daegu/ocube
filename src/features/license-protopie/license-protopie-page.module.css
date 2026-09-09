@@ -1,0 +1,167 @@
+@reference "../../app/globals.css";
+
+.technology {
+  @apply flex h-[1389px] flex-col items-center bg-white px-5 py-[150px];
+}
+
+.technologyContent {
+  @apply mt-20 flex w-full max-w-[1280px] flex-col items-center gap-[30px];
+}
+
+.technologyImage {
+  @apply w-[665px];
+}
+
+.technologyImage img {
+  @apply h-[524px] w-[665px] object-cover;
+}
+
+.technologyGrid {
+  @apply grid w-full grid-cols-2 gap-x-[30px] gap-y-6;
+}
+
+.technologyGrid article {
+  @apply h-[169px] rounded-[8px] bg-[#f5f6f9] p-10;
+}
+
+.technologyGrid h3,
+.industryGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.technologyGrid p {
+  @apply mt-9 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+.industries {
+  @apply flex h-[841px] flex-col items-center bg-[#f5f6f9] px-5 py-[150px];
+}
+
+.industryGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-2 gap-[30px];
+}
+
+.industryGrid article {
+  @apply flex h-[169px] items-start gap-8 rounded-[8px] bg-white p-10;
+}
+
+.industryIcon {
+  @apply grid size-[72px] shrink-0 place-items-center rounded-[8px] bg-[#2962e7]/10;
+}
+
+.industryIcon img {
+  @apply size-[56px] object-contain;
+}
+
+.industryGrid article > div {
+  @apply min-w-0;
+}
+
+.industryGrid p {
+  @apply mt-3 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+@media (max-width: 1100px) {
+  .technology,
+  .industries {
+    @apply h-auto py-[100px];
+  }
+
+  .technologyGrid,
+  .industryGrid {
+    @apply grid-cols-2;
+  }
+
+  .industryIcon {
+    @apply hidden;
+  }
+}
+
+@media (max-width: 768px) {
+  .technologyGrid,
+  .industryGrid {
+    @apply grid-cols-1;
+  }
+
+  .technologyGrid p br,
+  .industryGrid p br {
+    @apply hidden;
+  }
+
+  .technologyGrid p > span + span::before,
+  .industryGrid p > span + span::before {
+    content: " ";
+  }
+}
+
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .technology {
+    @apply h-auto min-h-[1389px];
+  }
+
+  :global(html[lang="en"]) .technologyGrid {
+    @apply items-start;
+  }
+
+  :global(html[lang="en"]) .technologyGrid article {
+    @apply h-auto pb-10;
+  }
+
+  :global(html[lang="en"]) .technologyGrid h3 {
+    @apply min-h-[29px];
+  }
+
+  :global(html[lang="en"]) .technologyGrid p {
+    @apply flex min-h-[72px] flex-col justify-end;
+  }
+}
+@media (max-width: 760px) {
+  .technology,
+  .industries {
+    @apply py-20;
+  }
+
+  .technologyContent,
+  .industryGrid {
+    @apply mt-12;
+  }
+
+  .technologyImage,
+  .technologyImage img {
+    @apply h-auto w-full max-w-[665px];
+  }
+
+  .technologyGrid article {
+    @apply h-auto min-h-0 p-6;
+  }
+
+  .technologyGrid h3,
+  .industryGrid h3 {
+    @apply text-[21px] leading-7;
+  }
+
+  .technologyGrid p {
+    @apply mt-3 text-[16px] leading-6;
+  }
+
+  .industryGrid article {
+    @apply h-auto min-h-0 gap-0 p-6;
+  }
+
+  .industryIcon {
+    @apply hidden;
+  }
+
+  .industryGrid p {
+    @apply mt-2 text-[15px] leading-6;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .technologyGrid h3,
+  .industryGrid h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}

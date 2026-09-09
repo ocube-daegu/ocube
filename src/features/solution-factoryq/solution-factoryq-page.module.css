@@ -1,0 +1,723 @@
+@reference "../../app/globals.css";
+
+.page {
+  background: #fafbfe;
+}
+
+.intro,
+.overview,
+.applications,
+.comparison,
+.fit {
+  @apply px-5;
+}
+
+.intro,
+.applications,
+.comparison {
+  @apply bg-white;
+}
+
+.overview {
+  background: #f5f6f9;
+}
+
+.overviewIcon img,
+.fitIcon img {
+  width: 56px;
+  height: 56px;
+}
+
+.applications {
+  height: 1586px;
+}
+
+.comparison {
+  height: 999px;
+}
+
+.fit {
+  height: 937px;
+  background: #2962e7;
+}
+
+.sectionHeading {
+  max-width: 1280px;
+}
+
+.sectionHeading h2 {
+  letter-spacing: -0.96px;
+}
+
+.headingLine {
+  white-space: nowrap;
+}
+
+.headingDescription {
+  letter-spacing: -0.4px;
+}
+
+:global(html[lang="en"]) .overview .headingDescription span {
+  display: block;
+  white-space: normal;
+  text-align: center;
+}
+
+.dashboard {
+  @apply mt-[80px];
+}
+
+.fitGrid {
+  @apply mx-auto mt-[100px] h-[362px] w-full max-w-[1280px];
+}
+
+.applications .sectionHeading h2 {
+  width: min(591px, 100%);
+  margin-inline: auto;
+}
+
+:global(html[lang="en"]) .applications .sectionHeading h2 {
+  width: min(855px, 100%);
+}
+
+.applications .headingLine {
+  white-space: normal;
+}
+
+.applicationNote {
+  @apply mx-auto mt-[80px] flex h-[61px] w-full max-w-[1280px] items-center justify-center gap-[16px] rounded-[50px] bg-[#e7f0fc] px-[30px] text-[18px] leading-[21px] tracking-[-0.36px];
+}
+
+.applicationNote strong {
+  @apply shrink-0 font-bold text-[#2962e7];
+}
+
+.applicationNote span {
+  @apply font-normal text-[#222];
+}
+
+.applicationGrid {
+  @apply mx-auto mt-[56px] grid w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+
+.applicationGrid article {
+  @apply flex h-[456px] flex-col justify-between rounded-[12px] bg-[#f5f6f9] px-[30px] pt-[36px] pb-[32px];
+}
+
+.applicationLead {
+  @apply flex flex-col gap-[16px];
+}
+
+.applicationGrid header {
+  @apply flex items-center gap-[14px];
+}
+
+.applicationGrid header span {
+  @apply flex h-[32px] w-[32px] items-center justify-center rounded-[4px] bg-[#2962e7] text-[16px] leading-[19px] font-bold tracking-[-0.16px] text-white;
+}
+
+.applicationGrid header h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.applicationLead > p {
+  @apply text-[18px] leading-[24px] font-normal tracking-[-0.18px] text-[#615d59];
+}
+
+.applicationGrid dl {
+  @apply flex flex-col gap-[14px];
+}
+
+.applicationGrid dl div {
+  @apply flex min-h-[92px] flex-col gap-[10px] rounded-[8px] bg-white px-[20px] py-[16px];
+}
+
+.applicationGrid dt {
+  @apply text-[18px] leading-[21px] font-bold text-[#222];
+}
+
+.applicationGrid dd {
+  @apply text-[16px] leading-[22px] font-normal tracking-[-0.16px] text-[#615d59];
+}
+
+.architecture {
+  @apply px-5;
+  min-height: 2926px;
+  background: #fafbfe;
+}
+
+.architectureInner {
+  @apply mx-auto flex w-full max-w-[1280px] items-start justify-between gap-[98px] py-[150px];
+}
+
+.architectureLead {
+  @apply sticky top-[150px] w-[467px] shrink-0;
+}
+
+.architectureLead .sectionHeading {
+  @apply w-[437px];
+}
+
+.architectureLead .headingLine {
+  white-space: normal;
+}
+
+.architectureLead .headingDescription {
+  @apply mt-[50px] w-[416px];
+}
+
+.architectureProgress {
+  @apply mt-[50px] flex gap-[8px];
+}
+
+.architectureProgress span {
+  @apply h-[4px] w-[50px] rounded-full bg-[#d8dee9];
+  transition: background-color 250ms ease;
+}
+
+.architectureProgress .progressActive {
+  @apply bg-[#2962e7];
+}
+
+.moduleList {
+  @apply flex w-[715px] shrink-0 flex-col gap-[30px];
+}
+
+.moduleList article {
+  @apply rounded-[8px] bg-white p-[48px];
+}
+
+.moduleCopy > span {
+  @apply inline-flex rounded-full bg-[#f5f6f9] px-[12px] py-[8px] text-[12px] leading-[14px] font-normal tracking-[-0.12px] text-[#615d59];
+}
+
+.moduleCopy h3 {
+  @apply mt-[16px] text-[30px] leading-[36px] font-bold tracking-[-0.9px] text-[#222];
+}
+
+.moduleCopy p {
+  @apply mt-[18px] text-[18px] leading-[28px] font-normal tracking-[-0.18px] text-[#222];
+}
+
+.moduleList dl {
+  @apply mt-[36px] border-t border-[#d9dee9] pt-[36px];
+}
+
+.moduleList dl div {
+  @apply flex gap-[8px] text-[18px] leading-[24px] tracking-[-0.18px];
+}
+
+.moduleList dl div + div {
+  @apply mt-[12px];
+}
+
+.moduleList dt {
+  @apply shrink-0 font-semibold text-[#2962e7];
+}
+
+.moduleList dd {
+  @apply font-normal text-[#222];
+}
+
+.comparisonTableWrap {
+  @apply mx-auto mt-[80px] w-full max-w-[1280px] overflow-hidden;
+}
+
+.comparisonTableWrap table {
+  @apply w-full table-fixed border-collapse text-center text-[18px] leading-[18px];
+}
+
+.comparisonTableWrap th,
+.comparisonTableWrap td {
+  @apply h-[64px] px-[10px] align-middle text-[#222];
+}
+
+.comparisonTableWrap tbody th,
+.comparisonTableWrap td {
+  @apply border-y border-[#eee];
+}
+
+.comparisonTableWrap thead th {
+  @apply bg-[#f5f6f9] font-semibold;
+}
+
+.comparisonTableWrap tbody th {
+  @apply bg-white font-semibold;
+}
+
+.comparisonTableWrap tbody td {
+  @apply bg-white font-normal;
+}
+
+.comparisonTableWrap .recommended {
+  @apply bg-[#fafbfd] font-semibold text-[#222];
+}
+
+.comparisonTableWrap thead .recommended {
+  @apply bg-[#2962e7] text-white;
+}
+
+/* Figma typography QA */
+.moduleCopy h3 {
+  letter-spacing: 0;
+}
+.moduleList dt {
+  font-weight: 500;
+}
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .applications {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .applicationGrid {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .applicationGrid article {
+    height: auto;
+    min-height: 418px;
+    padding-bottom: 30px;
+    gap: 24px;
+  }
+
+  :global(html[lang="en"]) .applicationLead {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    column-gap: 14px;
+    row-gap: 16px;
+  }
+
+  :global(html[lang="en"]) .applicationGrid header {
+    display: contents;
+  }
+
+  :global(html[lang="en"]) .applicationGrid header span {
+    grid-column: 1;
+    align-self: start;
+  }
+
+  :global(html[lang="en"]) .applicationGrid header h3,
+  :global(html[lang="en"]) .applicationLead > p {
+    grid-column: 2;
+    width: 100%;
+    min-width: 0;
+    text-align: left;
+  }
+
+  :global(html[lang="en"]) .applicationGrid header h3 {
+    align-self: center;
+  }
+
+  :global(html[lang="en"]) .applicationLead > p {
+    grid-row: 2;
+  }
+
+  :global(html[lang="en"]) .applicationGrid dl div {
+    height: auto;
+    min-height: 101px;
+    padding-bottom: 30px;
+  }
+
+  :global(html[lang="en"]) .applicationGrid dl {
+    margin-top: auto;
+  }
+
+  :global(html[lang="en"]) .fitGrid article > div {
+    min-width: 0;
+    flex: 1;
+    text-align: left;
+  }
+
+  :global(html[lang="en"]) .fitGrid h3 {
+    width: 100%;
+    text-align: left;
+  }
+
+  :global(html[lang="en"]) .architectureLead .sectionHeading h2 {
+    text-wrap: balance;
+  }
+
+  :global(html[lang="en"]) .architectureLead .headingLine {
+    display: inline;
+    text-wrap: inherit;
+  }
+
+  :global(html[lang="en"]) .architectureLead .headingDescription span {
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+@media (max-width: 1100px) {
+  .applicationGrid {
+    @apply h-auto grid-cols-1;
+  }
+
+  .applicationGrid dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .applications,
+  .architecture {
+    height: auto;
+    min-height: 0;
+  }
+
+  .architectureInner {
+    @apply block py-[120px];
+  }
+
+  .architectureLead {
+    @apply static w-full;
+  }
+
+  .architectureLead .sectionHeading,
+  .architectureLead .headingDescription,
+  .moduleList {
+    @apply w-full;
+  }
+
+  .architectureLead .sectionHeading {
+    @apply mx-auto max-w-[855px] text-center;
+  }
+
+  .architectureProgress {
+    display: none;
+  }
+
+  .moduleList {
+    @apply mt-[72px];
+  }
+
+  .comparisonTableWrap table {
+    display: block;
+  }
+
+  .comparisonTableWrap thead {
+    display: none;
+  }
+
+  .comparisonTableWrap tbody {
+    display: grid;
+    gap: 16px;
+  }
+
+  .comparisonTableWrap tr {
+    display: block;
+    overflow: hidden;
+    border: 1px solid #e7eaf0;
+    border-radius: 8px;
+    background: white;
+  }
+
+  .comparisonTableWrap tbody th,
+  .comparisonTableWrap tbody td {
+    display: grid;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border: 0;
+    text-align: left;
+    word-break: keep-all;
+  }
+
+  .comparisonTableWrap tbody th {
+    padding: 18px 20px;
+    background: #f5f6f9;
+  }
+
+  .comparisonTableWrap tbody td {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px 20px;
+  }
+
+  .comparisonTableWrap tbody td + td {
+    border-top: 1px solid #eef0f4;
+  }
+
+  .comparisonTableWrap tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #615d59;
+  }
+
+  .comparisonTableWrap tbody .recommended {
+    background: #f2f6ff;
+    color: #222;
+  }
+
+  .comparisonTableWrap tbody .recommended::before {
+    color: #2962e7;
+  }
+}
+
+@media (max-width: 1100px) {
+  .intro,
+  .overview,
+  .comparison,
+  .fit {
+    @apply h-auto min-h-0;
+  }
+
+  .intro,
+  .overview,
+  .applications,
+  .comparison,
+  .fit,
+  .architecture {
+    @apply px-[20px] py-[88px];
+  }
+
+  .sectionHeading h2 {
+    @apply text-[34px] leading-[44px];
+    letter-spacing: -0.68px;
+  }
+
+  .headingLine {
+    white-space: normal;
+  }
+
+  .dashboard {
+    @apply mt-[48px];
+  }
+
+  .fitGrid {
+    @apply mt-[48px] h-auto;
+  }
+
+  .overview article > div,
+  .overview article h3,
+  .fit .fitGrid article > div,
+  .fit .fitGrid article h3 {
+    width: 100%;
+    text-align: left;
+  }
+
+  .applicationNote {
+    @apply mt-[48px] h-auto items-start justify-start p-[20px] text-[15px] leading-[23px];
+  }
+
+  .applicationGrid {
+    @apply mt-[32px] gap-[16px];
+  }
+
+  .applicationGrid article {
+    @apply h-auto min-h-0 gap-[18px] px-[20px] pt-[28px] pb-[24px];
+  }
+
+  .applicationLead {
+    @apply gap-[14px];
+  }
+
+  .applicationGrid header h3 {
+    @apply text-[21px] leading-[27px];
+  }
+
+  .applicationLead > p {
+    @apply text-[15px] leading-[22px];
+  }
+
+  .applicationGrid dl {
+    @apply gap-[12px];
+  }
+
+  .applicationGrid dl div {
+    @apply h-auto min-h-[90px] gap-[8px] p-[14px];
+  }
+
+  .applicationGrid dt {
+    @apply text-[16px] leading-[21px];
+  }
+
+  .applicationGrid dd {
+    @apply text-[14px] leading-[20px];
+  }
+
+  .architectureInner {
+    @apply p-0;
+  }
+
+  .moduleList {
+    @apply mt-[48px] gap-[20px];
+  }
+
+  .moduleList article {
+    @apply p-[28px_24px];
+  }
+
+  .moduleCopy h3 {
+    @apply text-[26px] leading-[33px];
+  }
+
+  .moduleCopy p {
+    @apply text-[16px] leading-[26px];
+  }
+
+  .moduleList dl div {
+    @apply flex-col gap-[2px] text-[16px] leading-[24px];
+  }
+
+  .comparisonTableWrap {
+    @apply mt-[48px] overflow-hidden rounded-[8px];
+  }
+
+  .comparisonTableWrap table {
+    min-width: 0;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .comparisonTableWrap th,
+  .comparisonTableWrap td {
+    height: 72px;
+    padding: 12px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .applicationGrid dl {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro,
+  .overview,
+  .applications,
+  .comparison,
+  .fit,
+  .architecture {
+    @apply py-[64px];
+  }
+
+  .fitGrid {
+    @apply gap-[12px];
+  }
+
+  .fitGrid article {
+    @apply min-h-0 gap-0 p-[20px];
+  }
+
+  .fitGrid article > span:first-child {
+    display: none;
+  }
+
+  .applicationGrid {
+    @apply grid-cols-1 gap-[12px];
+  }
+
+  .applicationGrid dl div {
+    @apply min-h-0 py-[12px];
+  }
+
+  .moduleList {
+    @apply gap-[12px];
+  }
+
+  .moduleList article {
+    @apply p-[20px];
+  }
+
+  .moduleCopy h3 {
+    @apply text-[24px] leading-[31px];
+  }
+
+  .moduleCopy p {
+    @apply mt-[12px] text-[15px] leading-[24px];
+  }
+
+  .moduleList dl {
+    @apply mt-[24px] pt-[24px];
+  }
+
+  .moduleList dl div {
+    @apply text-[15px] leading-[22px];
+  }
+
+  .comparisonTableWrap table {
+    display: block;
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .comparisonTableWrap thead {
+    display: none;
+  }
+
+  .comparisonTableWrap tbody {
+    display: grid;
+    gap: 12px;
+  }
+
+  .comparisonTableWrap tr {
+    display: block;
+    overflow: hidden;
+    border: 1px solid #e7eaf0;
+    border-radius: 8px;
+    background: white;
+  }
+
+  .comparisonTableWrap tbody th,
+  .comparisonTableWrap tbody td {
+    display: grid;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border: 0;
+    text-align: left;
+    word-break: keep-all;
+  }
+
+  .comparisonTableWrap tbody th {
+    padding: 16px 18px;
+    background: #f5f6f9;
+    font-size: 17px;
+    line-height: 23px;
+  }
+
+  .comparisonTableWrap tbody td {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px 18px;
+  }
+
+  .comparisonTableWrap tbody td + td {
+    border-top: 1px solid #eef0f4;
+  }
+
+  .comparisonTableWrap tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #615d59;
+  }
+
+  .comparisonTableWrap tbody .recommended {
+    background: #f2f6ff;
+    color: #222;
+  }
+
+  .comparisonTableWrap tbody .recommended::before {
+    color: #2962e7;
+  }
+}
+@media (max-width: 560px) {
+  .applicationNote {
+    @apply flex-col gap-[6px];
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .applicationGrid header h3,
+  .applicationGrid dt {
+    width: fit-content;
+    text-align: center;
+  }
+
+  :global(html[lang="en"]) .applicationGrid header h3,
+  :global(html[lang="en"]) .applicationGrid dt {
+    width: 100%;
+    text-align: left;
+  }
+}

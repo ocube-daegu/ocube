@@ -1,0 +1,179 @@
+@reference "../../../app/globals.css";
+.hero {
+  @apply relative h-[145vh] min-h-[145vh] bg-[#020a15] text-white max-[760px]:h-screen max-[760px]:min-h-screen;
+}
+.shell {
+  @apply sticky top-0 h-screen min-h-[680px] overflow-hidden bg-[#020a15] opacity-0 transition-opacity duration-700 max-[760px]:min-h-screen;
+}
+.entered {
+  @apply opacity-100;
+}
+.slide {
+  @apply pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-700;
+  transform: translateZ(0);
+  will-change: opacity;
+}
+.activeSlide {
+  @apply pointer-events-auto z-[1] opacity-100;
+}
+.media {
+  @apply size-full object-cover;
+}
+.overlay {
+  @apply absolute inset-0;
+  background:
+    radial-gradient(
+      circle at 50% 46%,
+      rgb(3 19 41/6%) 0 25%,
+      rgb(1 9 21/28%) 58%,
+      rgb(1 7 16/72%) 100%
+    ),
+    linear-gradient(180deg, rgb(1 7 16/36%), rgb(1 8 18/8%) 38%, rgb(1 7 16/70%));
+}
+.copy {
+  @apply pointer-events-none absolute top-1/2 left-1/2 z-10 w-[min(1280px,calc(100vw-120px))] -translate-x-1/2 -translate-y-1/2 text-center max-[760px]:w-[calc(100vw-40px)];
+}
+.support {
+  @apply mb-[22px] text-2xl leading-[1.4] font-normal tracking-[0] text-white/95 max-[760px]:mb-4 max-[760px]:text-[13px];
+  animation: copy-in 0.65s ease both;
+}
+.title {
+  @apply min-h-[2.56em] w-full text-[clamp(48px,4vw,64px)] leading-[1.28] font-bold tracking-[-.045em] break-keep whitespace-pre-line max-[760px]:text-[clamp(29px,8vw,38px)] max-[760px]:leading-[1.25] max-[760px]:whitespace-normal;
+}
+.character {
+  opacity: 0;
+}
+.visibleCharacter {
+  opacity: 1;
+}
+.currentCharacter {
+  position: relative;
+}
+.caret {
+  @apply absolute right-[-7px] bottom-[.1em] h-[.86em] w-0.5 bg-white;
+  animation: caret 0.8s steps(1) infinite;
+}
+.controls {
+  @apply absolute right-[max(clamp(20px,5vw,40px),calc((100vw-1280px)/2+40px))] bottom-[126px] z-20 flex gap-4 max-[1100px]:hidden;
+}
+.control {
+  @apply grid h-[26px] w-[18px] place-items-center border-0 bg-transparent p-0 text-base text-white/70 transition hover:scale-110 hover:text-white;
+}
+.control svg {
+  @apply size-6;
+}
+.control path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.control .playIcon {
+  fill: currentColor;
+  stroke: none;
+}
+.tabs {
+  @apply absolute inset-x-0 bottom-16 z-20 mx-auto grid w-[min(1280px,100%)] grid-cols-4 gap-2.5 px-[clamp(20px,5vw,40px)] max-[760px]:bottom-[30px] max-[760px]:w-[calc(100vw-40px)] max-[760px]:gap-1.5 max-[760px]:px-0;
+}
+.tab {
+  @apply min-w-0 border-0 bg-transparent p-0 text-left text-white opacity-70 transition-opacity hover:opacity-100 focus-visible:opacity-100 aria-selected:opacity-100;
+}
+.tabLine {
+  @apply mb-2.5 block h-[3px] overflow-hidden bg-white/35;
+}
+.progress {
+  @apply block h-full origin-left bg-white;
+  animation: progress 6500ms linear both;
+}
+.tabLabel {
+  @apply block truncate text-sm leading-none font-medium tracking-[-.02em] max-[520px]:text-[11px];
+}
+.tabNumber {
+  @apply mr-2.5 max-[760px]:mr-0 max-[760px]:text-[11px];
+}
+.tabKey {
+  @apply max-[760px]:hidden;
+}
+@keyframes copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes caret {
+  0%,
+  52% {
+    opacity: 1;
+  }
+  53%,
+  100% {
+    opacity: 0;
+  }
+}
+@media (min-width: 761px) and (max-height: 700px) {
+  .shell {
+    min-height: 100vh;
+  }
+  .tabs {
+    bottom: 24px;
+  }
+  .controls {
+    bottom: 82px;
+  }
+}
+@media (max-width: 760px) and (max-height: 420px) {
+  .support {
+    margin-bottom: 6px;
+    font-size: 10px;
+    line-height: 1.2;
+  }
+  .title {
+    min-height: 0;
+    font-size: 18px;
+    line-height: 1.15;
+  }
+  .tabs {
+    bottom: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .hero,
+  .shell {
+    height: 100svh;
+    min-height: 100svh;
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero,
+  .shell {
+    height: 100svh;
+    min-height: 100svh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shell {
+    opacity: 1;
+    transition: none;
+  }
+  .support,
+  .progress,
+  .caret {
+    animation: none;
+  }
+  .progress {
+    transform: scaleX(1);
+  }
+}

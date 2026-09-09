@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCUBE UI 스타일"
+  short_description: "OCUBE Tailwind 컴포넌트와 반응형 UI 규칙 적용"
+  default_prompt: "$ui-styling Skill을 사용해 OCUBE 컴포넌트 스타일을 구현해 주세요."

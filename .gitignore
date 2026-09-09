@@ -1,38 +1,22 @@
-# Dependencies
-node_modules/
-
-# Next.js build output
-.next/
-out/
-
-# Local environment variables
+/node_modules
+/.next
+/.next-playwright*
+/out
+/.vercel
+/ocube-homepage.tar.gz
+/ocube-homepage.tar.gz.tmp
+/ocube-deploy.tar.gz
+/_backup_images/
+*.log
+*.tsbuildinfo
 .env*
 !.env.example
 
-# TypeScript cache
-*.tsbuildinfo
+# Local Codex MCP credentials
+/.codex/config.toml
+/.figma-token
+/tmp/
+/.tmp/
 
-# Test and coverage output
-coverage/
-
-# Local archive used only as a migration reference
-old/
-
-# IDE settings
-.idea/
-.vscode/
-
-# Deployment tooling
-.vercel/
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Operating system files
-.DS_Store
-Thumbs.db
-Desktop.ini
+# Local reference materials; not part of the production site
+/demo/Qdrive/

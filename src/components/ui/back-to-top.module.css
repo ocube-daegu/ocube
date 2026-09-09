@@ -1,0 +1,34 @@
+@reference "../../app/globals.css";
+
+.button {
+  @apply pointer-events-none fixed right-[30px] bottom-[30px] z-[150] grid size-12 translate-y-4 place-items-center rounded-full border border-white/30 bg-black/50 text-white opacity-0 shadow-lg backdrop-blur transition duration-300;
+}
+
+.button:hover {
+  @apply bg-black/75;
+}
+
+.button:focus-visible {
+  @apply outline-2 outline-offset-3 outline-[#2962e7];
+}
+
+.button span {
+  @apply text-xl leading-none font-light;
+  transform: translateY(-1px);
+}
+
+.visible {
+  @apply pointer-events-auto translate-y-0 opacity-100;
+}
+
+@media (max-width: 760px) {
+  .button {
+    @apply right-4 bottom-4 size-11;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    @apply transition-none;
+  }
+}

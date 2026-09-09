@@ -1,0 +1,227 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-white;
+}
+
+.casesSection {
+  @apply bg-white py-[150px];
+}
+
+.casesInner {
+  @apply mx-auto flex w-[calc(100%-80px)] max-w-[1280px] flex-col items-center gap-20;
+}
+
+.headingBlock {
+  @apply flex w-full max-w-[920px] flex-col items-center gap-[50px] text-center;
+}
+
+.headingBlock > p {
+  @apply m-0 text-[20px] leading-8 font-medium tracking-[-.4px] text-black;
+  word-break: keep-all;
+}
+
+.explorer {
+  @apply flex w-full flex-col items-center gap-20;
+}
+
+.filters {
+  @apply flex max-w-full flex-wrap items-center justify-center gap-2;
+}
+
+.filters button {
+  @apply min-h-[35px] rounded-full bg-[#f5f6f9] px-4 py-2 text-[16px] leading-[19px] font-medium tracking-[-.32px] text-[#222] transition-colors;
+}
+
+.filters button:hover,
+.filters button:focus-visible,
+.filters .filterActive {
+  @apply bg-[#2962e7] text-white;
+}
+
+.filters button:focus-visible,
+.moreButton:focus-visible {
+  @apply outline-2 outline-offset-3 outline-[#2962e7];
+}
+
+.cardsReveal {
+  @apply w-full;
+}
+
+.cardsReveal[data-reveal-ready="true"] {
+  opacity: 0;
+  transform: translateY(42px);
+  transition:
+    opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cardsReveal[data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cardsGrid {
+  @apply grid w-full grid-cols-3 gap-[18px];
+}
+
+@media (min-width: 1101px) {
+  .cardsGrid[data-card-count="1"] {
+    grid-template-columns: minmax(0, 414.6667px);
+    justify-content: center;
+  }
+
+  .cardsGrid[data-card-count="2"] {
+    grid-template-columns: repeat(2, minmax(0, 414.6667px));
+    justify-content: center;
+  }
+}
+
+.caseCard {
+  @apply flex min-h-[316px] flex-col justify-between gap-6 rounded-[12px] bg-[#f5f6f9] p-[30px];
+}
+
+.caseCardAdded {
+  animation: added-card-reveal 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes added-card-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(42px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cardCopy {
+  @apply flex flex-col gap-[18px];
+}
+
+.cardCopy > div {
+  @apply flex flex-col items-start gap-[14px];
+}
+
+.badge {
+  @apply inline-flex min-h-[26px] items-center justify-center rounded-full bg-[#2962e7]/10 px-3 py-1.5 text-[12px] leading-[14px] tracking-[-.12px] text-[#2962e7];
+}
+
+.caseCard h3 {
+  @apply m-0 min-h-[58px] text-left text-[24px] leading-[29px] font-bold text-[#222];
+  word-break: keep-all;
+}
+
+.caseCard h3 span {
+  @apply block text-left;
+}
+
+.cardCopy > p {
+  @apply m-0 text-left text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.cardMeta {
+  @apply m-0 grid grid-cols-2 gap-3;
+}
+
+.cardMeta > div {
+  @apply flex min-w-0 flex-col items-start gap-2 bg-white px-4 py-3;
+}
+
+.cardMeta dt {
+  @apply text-left text-[14px] leading-[17px] tracking-[-.14px] text-[#615d59];
+}
+
+.cardMeta dd {
+  @apply m-0 w-full text-left text-[16px] leading-[19px] font-bold text-[#222];
+  overflow-wrap: anywhere;
+}
+
+.moreButton {
+  @apply min-h-[57px] rounded-full border-2 border-black bg-white px-[30px] py-[18px] text-[18px] leading-[21px] font-semibold text-black transition-colors hover:bg-black hover:text-white;
+}
+
+.empty {
+  @apply m-0 flex min-h-[84px] w-full items-center justify-center bg-[#f5f6f9] px-6 py-6 text-center text-[16px] leading-6 text-[#615d59];
+}
+
+@media (max-width: 1100px) {
+  .casesInner {
+    @apply w-[calc(100%-64px)];
+  }
+
+  .cardsGrid {
+    @apply grid-cols-2;
+  }
+}
+
+@media (max-width: 768px) {
+  .cardsGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 700px) {
+  .casesSection {
+    @apply py-20;
+  }
+
+  .casesInner {
+    @apply w-[calc(100%-40px)] gap-12;
+  }
+
+  .headingBlock {
+    @apply gap-6;
+  }
+
+  .headingBlock > p {
+    @apply text-[17px] leading-7;
+  }
+
+  .explorer {
+    @apply gap-12;
+  }
+
+  .filters {
+    @apply justify-start;
+  }
+
+  .cardsGrid {
+    @apply grid-cols-1;
+  }
+
+  .caseCard {
+    @apply min-h-0 p-6;
+  }
+
+  .caseCard h3 {
+    @apply min-h-0 text-[21px] leading-[27px];
+  }
+
+  .cardCopy > p {
+    @apply text-[16px] leading-6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardsReveal[data-reveal-ready="true"],
+  .caseCardAdded,
+  .filters button,
+  .moreButton {
+    transition: none;
+  }
+
+  .caseCardAdded {
+    animation: none;
+  }
+
+  .cardsReveal[data-reveal-ready="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}

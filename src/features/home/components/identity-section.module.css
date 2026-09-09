@@ -1,0 +1,50 @@
+@reference "../../../app/globals.css";
+.section {
+  @apply flex min-h-[606px] items-center overflow-hidden bg-white px-5 max-[1100px]:py-[90px] max-[720px]:min-h-0 max-[720px]:py-20 lg:px-10;
+}
+.layout {
+  @apply mx-auto grid w-full max-w-[1280px] grid-cols-[minmax(360px,568px)_minmax(420px,562px)] items-center justify-between gap-[80px] max-[1100px]:grid-cols-1 max-[1100px]:gap-[58px] max-[720px]:gap-12;
+}
+.wordmark {
+  @apply flex min-h-[190px] flex-col justify-center text-[clamp(54px,5vw,72px)] leading-none font-extrabold tracking-[-.055em] text-[#08090b] max-[1100px]:mx-auto max-[1100px]:w-[min(480px,100%)] max-[720px]:min-h-[145px] max-[720px]:text-[clamp(46px,15vw,66px)];
+}
+.open {
+  @apply origin-left self-start;
+}
+.cube {
+  @apply mt-[18px] origin-right self-end text-[#2865e8];
+}
+.copy {
+  @apply relative z-[2] max-w-[610px] pb-1 text-[20px] leading-[1.75] text-[#202329] max-[1100px]:mx-auto max-[1100px]:w-[min(700px,100%)] max-[720px]:text-[15px];
+}
+.copy p {
+  @apply whitespace-pre;
+  word-break: keep-all;
+}
+.copy strong {
+  @apply font-bold;
+}
+.copy a {
+  @apply mt-[30px] inline-flex min-h-[42px] w-max items-center gap-3 rounded-full border border-[#11151b] px-[18px] text-[14px] leading-5 font-semibold text-[#11151b] transition-colors hover:bg-[#11151b] hover:text-white focus-visible:bg-[#11151b] focus-visible:text-white;
+}
+.copy a img {
+  @apply size-[14px] brightness-0 transition-[filter,transform];
+}
+.copy a:hover img,
+.copy a:focus-visible img {
+  @apply translate-x-[3px] brightness-0 invert;
+}
+
+@media (min-width: 721px) {
+  :global(html[lang="en"]) .copy p {
+    @apply whitespace-pre-line;
+    overflow-wrap: break-word;
+  }
+}
+
+@media (max-width: 720px) {
+  .copy p {
+    @apply whitespace-normal;
+    overflow-wrap: break-word;
+  }
+}

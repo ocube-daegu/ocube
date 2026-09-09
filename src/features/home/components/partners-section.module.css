@@ -1,0 +1,85 @@
+@reference "../../../app/globals.css";
+.section {
+  @apply overflow-hidden bg-[#fafbfd] py-[150px] text-center max-[1100px]:py-[100px] max-[720px]:py-20;
+}
+.inner {
+  width: min(1280px, calc(100% - 80px));
+  @apply mx-auto;
+}
+.copy > p:first-child {
+  @apply mb-4 text-lg font-medium text-[#135fe6];
+}
+.copy h2 {
+  @apply text-5xl leading-[60px] font-bold tracking-[-.02em] whitespace-pre-line text-[#090a0d] max-[720px]:text-[clamp(30px,9vw,42px)];
+}
+.copy > p:last-child {
+  @apply mt-[45px] text-center text-[20px] leading-[32px] font-medium tracking-[-.02em] break-keep whitespace-pre-line text-[#22252a] max-[720px]:mt-[30px] max-[720px]:text-[15px];
+}
+.logoMarquee {
+  @apply mt-20 grid gap-6 overflow-hidden max-[600px]:mt-12;
+}
+.logoTrack {
+  --business-logo-duration: 96s;
+  --business-logo-delay: 0s;
+  --business-logo-half-gap: 12px;
+
+  @apply flex w-max gap-6;
+  animation: logoFlow var(--business-logo-duration) linear infinite;
+  animation-delay: var(--business-logo-delay);
+}
+.logoTrackReverse {
+  --business-logo-duration: 108s;
+  --business-logo-delay: -54s;
+
+  animation-direction: reverse;
+}
+.logoCard {
+  @apply grid h-[120px] w-[280px] place-items-center rounded-lg border border-[#f0f2f6] bg-white max-[600px]:h-24 max-[600px]:w-[220px];
+}
+.logoCard img {
+  @apply h-16 w-[180px] object-contain max-[600px]:h-12 max-[600px]:w-[150px];
+}
+.logoCard .logoImageLarge {
+  transform: scale(1.25);
+}
+.logoCard .logoImageSkEnergy {
+  transform: scale(0.72);
+}
+.logoCard .logoImageMobis {
+  transform: scale(0.75);
+}
+.logoCard .logoImageInterM {
+  transform: scale(0.75);
+}
+.logoCard .logoImageMagna {
+  transform: scale(1.35);
+}
+.logoCard .logoImageCns {
+  transform: scale(0.9);
+}
+.logoCard .logoImageElectronics {
+  transform: scale(1.4);
+}
+@keyframes logoFlow {
+  to {
+    transform: translateX(calc(-50% - var(--business-logo-half-gap)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logoTrack {
+    animation-play-state: paused;
+  }
+}
+
+@media (max-width: 1100px) {
+  .inner {
+    width: min(700px, calc(100% - 40px));
+  }
+}
+
+@media (max-width: 600px) {
+  .inner {
+    width: calc(100% - 32px);
+  }
+}

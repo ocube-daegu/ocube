@@ -1,0 +1,370 @@
+@reference "../../app/globals.css";
+
+.framework,
+.tools,
+.support,
+.portfolio {
+  @apply flex flex-col items-center px-5 py-[150px];
+}
+.framework {
+  @apply h-[886px] bg-white;
+}
+.tools {
+  @apply h-[1163px] bg-[#fafbfd];
+}
+.support {
+  @apply h-[851px] bg-[#e7f0fc];
+}
+.portfolio {
+  @apply h-[947px] bg-[#f5f6f9];
+}
+.frameworkGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-2 gap-[30px];
+}
+.frameworkGrid article {
+  @apply h-[213px] rounded-[8px] bg-[#f5f6f9] p-10;
+}
+.frameworkGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold;
+}
+.frameworkGrid p {
+  @apply mt-10 text-[18px] leading-8 tracking-[-.18px] text-[#615d59];
+}
+.button {
+  @apply mt-20 flex h-[60px] items-center justify-center gap-2 rounded-full border-2 border-black bg-white px-[30px] text-[18px] font-semibold whitespace-nowrap text-black;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+.button img {
+  @apply size-6;
+  transition: filter 180ms ease;
+}
+.button:hover,
+.button:focus-visible {
+  @apply bg-black text-white;
+}
+.button:hover img,
+.button:focus-visible img {
+  filter: brightness(0) invert(1);
+}
+.button:focus-visible {
+  @apply outline-2 outline-offset-4 outline-black;
+}
+.buttonBlue {
+  @apply border-[#2962e7] text-[#2962e7];
+}
+.buttonBlue:hover,
+.buttonBlue:focus-visible {
+  @apply border-[#2962e7] bg-[#2962e7] text-white;
+}
+.buttonBlue:focus-visible {
+  @apply outline-[#2962e7];
+}
+.framework .button,
+.tools .button {
+  @apply w-max min-w-[261px] px-[22px];
+}
+.buttonReveal {
+  @apply mt-20;
+}
+.buttonReveal .button {
+  @apply mt-0;
+}
+.toolsGrid {
+  @apply mt-20 grid h-[550px] w-full max-w-[1280px] grid-cols-[633px_1fr] gap-[60px];
+}
+.toolsMedia {
+  @apply relative overflow-hidden rounded-[12px];
+}
+.toolsMedia img {
+  @apply object-cover;
+}
+.toolCards {
+  @apply flex flex-col gap-[30px];
+}
+.toolCards article {
+  @apply flex-1 rounded-[8px] bg-white p-9;
+}
+.toolCards h3 {
+  @apply text-[30px] leading-[36px] font-bold;
+}
+.toolCards p {
+  @apply mt-[18px] text-[18px] leading-7 tracking-[-.18px];
+}
+.supportDescription {
+  @apply mt-[50px] text-center text-[20px] leading-8 tracking-[-.2px] text-[#615d59];
+}
+.supportGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-3 gap-[30px];
+}
+.supportGrid article {
+  @apply h-[264px] rounded-[8px] bg-white p-10;
+}
+.supportTitle {
+  @apply flex items-center gap-6;
+}
+.supportTitle img {
+  @apply size-8 shrink-0;
+}
+.supportGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold;
+}
+.supportGrid p {
+  @apply mt-10 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+.supportGrid a {
+  @apply mt-10 inline-flex items-center gap-2 text-[16px] font-medium tracking-[-.16px] text-[#2962e7];
+}
+.supportGrid a img {
+  @apply size-6 transition-transform;
+}
+.supportGrid a:hover img,
+.supportGrid a:focus-visible img {
+  @apply translate-x-1;
+}
+.portfolioGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-2 gap-[30px];
+}
+.portfolioGrid article {
+  @apply flex h-[152px] items-center gap-8 rounded-[8px] bg-white p-10;
+}
+.portfolioGrid article > span {
+  @apply grid size-[72px] shrink-0 place-items-center rounded-[8px] bg-[rgba(41,98,231,.1)];
+}
+.portfolioGrid article > span img {
+  @apply size-[56px] object-contain;
+}
+.portfolioGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold;
+}
+.portfolioGrid p {
+  @apply mt-3 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+.supportGrid p {
+  width: min(335px, 100%);
+}
+
+@media (min-width: 1101px) and (max-width: 1199px) {
+  .framework,
+  .tools,
+  .support,
+  .portfolio {
+    @apply h-auto px-8 py-28;
+  }
+  .frameworkGrid,
+  .supportGrid,
+  .portfolioGrid {
+    @apply gap-5;
+  }
+  .toolsGrid {
+    @apply h-auto grid-cols-[minmax(0,1fr)_minmax(360px,.9fr)] gap-8;
+  }
+  .toolsMedia {
+    @apply min-h-[520px];
+  }
+  .toolCards {
+    @apply gap-5;
+  }
+  .toolCards article,
+  .supportGrid article,
+  .portfolioGrid article {
+    @apply h-auto p-7;
+  }
+  .supportGrid article {
+    @apply min-h-[250px];
+  }
+}
+
+@media (max-width: 1100px) {
+  .framework,
+  .tools,
+  .support,
+  .portfolio {
+    @apply h-auto px-5 py-[88px];
+  }
+  .frameworkGrid,
+  .portfolioGrid {
+    @apply mt-12 grid-cols-2 gap-5;
+  }
+  .supportGrid {
+    @apply mt-12 grid-cols-3 gap-4;
+  }
+  .frameworkGrid article,
+  .supportGrid article,
+  .portfolioGrid article {
+    @apply h-auto min-h-[152px];
+  }
+  .button {
+    @apply mt-12;
+  }
+  .buttonReveal {
+    @apply mt-12;
+  }
+  .toolsGrid {
+    @apply mt-12 h-auto grid-cols-1 gap-8;
+  }
+  .toolsMedia {
+    @apply hidden;
+  }
+  .toolCards {
+    @apply grid grid-cols-3 gap-4;
+  }
+  .toolCards article {
+    @apply min-h-0 p-6;
+  }
+  .toolCards h3 {
+    @apply text-[24px] leading-8;
+  }
+  .toolCards p {
+    @apply mt-4 text-[16px] leading-6;
+  }
+  .supportGrid article {
+    @apply flex min-h-0 flex-col p-6;
+  }
+  .supportTitle {
+    @apply gap-3;
+  }
+  .supportGrid h3 {
+    @apply text-[20px] leading-7;
+  }
+  .supportGrid p,
+  .supportGrid p {
+    @apply mt-6;
+  }
+  .supportGrid a {
+    @apply mt-auto pt-6;
+  }
+
+  .frameworkGrid p br,
+  .supportGrid p br {
+    @apply hidden;
+  }
+
+  .frameworkGrid p > span + span::before,
+  .supportGrid p > span + span::before {
+    content: " ";
+  }
+
+  .supportDescription br {
+    @apply hidden;
+  }
+}
+
+@media (max-width: 768px) {
+  .frameworkGrid,
+  .toolCards {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 900px) {
+  .supportGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 600px) {
+  .framework,
+  .tools,
+  .support,
+  .portfolio {
+    @apply py-[72px];
+  }
+  .frameworkGrid,
+  .toolsGrid,
+  .supportGrid,
+  .portfolioGrid,
+  .buttonReveal {
+    @apply mt-10;
+  }
+  .frameworkGrid,
+  .supportGrid {
+    @apply grid-cols-1 gap-3;
+  }
+  .frameworkGrid article,
+  .toolCards article,
+  .supportGrid article,
+  .portfolioGrid article {
+    @apply min-h-0 p-6;
+  }
+  .frameworkGrid h3 {
+    @apply text-[21px] leading-7;
+  }
+  .frameworkGrid p,
+  .supportGrid p {
+    @apply mt-5 text-[16px] leading-6;
+  }
+  .frameworkGrid p br,
+  .supportGrid p br {
+    @apply hidden;
+  }
+  .toolsGrid {
+    @apply gap-0;
+  }
+  .toolsMedia {
+    @apply hidden;
+  }
+  .toolCards {
+    @apply grid-cols-1 gap-3;
+  }
+  .toolCards article {
+    @apply min-h-0;
+  }
+  .toolCards h3 {
+    @apply text-[21px] leading-7;
+  }
+  .toolCards p {
+    @apply mt-3;
+  }
+  .supportDescription {
+    @apply mt-6 text-[17px] leading-7;
+  }
+  .supportTitle {
+    @apply gap-4;
+  }
+  .supportGrid article {
+    @apply min-h-0;
+  }
+  .supportGrid a {
+    @apply mt-5;
+  }
+  .portfolioGrid {
+    @apply grid-cols-2 gap-3;
+  }
+  .portfolioGrid article {
+    @apply min-h-0 flex-col items-start gap-0 p-5;
+  }
+  .portfolioGrid article > span {
+    @apply hidden;
+  }
+  .portfolioGrid h3 {
+    @apply text-[18px] leading-6;
+  }
+  .portfolioGrid p {
+    @apply mt-2 text-[14px] leading-5;
+  }
+  .button {
+    @apply h-[52px] max-w-full min-w-0 px-6 text-[16px];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button img,
+  .supportGrid a img {
+    transition: none;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .supportTitle h3,
+  .portfolioGrid h3,
+  .frameworkGrid h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}

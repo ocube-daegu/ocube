@@ -1,39 +1,80 @@
-import { ContactBadge } from "@/components/layout/footer/contact-badge";
-import { ContactCompanyInfo } from "@/components/layout/footer/contact-company-info";
-import { contactContent } from "@/data/contact";
+import Image from "@/components/ui/asset-image";
+import Link from "next/link";
+import { sitePath } from "@/config/site-path";
+import { getDictionary, type FooterCalloutKey, type Locale } from "@/i18n";
+import styles from "./site-footer.module.css";
 
-export function SiteFooter() {
-  const mailHref = `mailto:${contactContent.email}`;
-  const phoneHref = `tel:${contactContent.phone.replaceAll("-", "")}`;
+export function SiteFooter({
+  locale,
+  calloutKey,
+}: {
+  locale: Locale;
+  calloutKey?: FooterCalloutKey;
+}) {
+  const localize = (href: string) => sitePath(locale, href);
+  const messages = getDictionary(locale);
+  const footer = messages.footer;
+  const callout = calloutKey ? footer.callouts[calloutKey] : footer;
 
   return (
-    <footer className="contact" id="contact">
-      <div className="contact-inner">
-        <div className="contact-shell">
-          <div className="contact-top">
-            <div className="contact-copy">
-              <p className="section-label">{contactContent.eyebrow}</p>
-              <h2>{contactContent.title}</h2>
-              <p className="contact-description">{contactContent.description}</p>
-              <a className="contact-button" href={mailHref}>
-                문의하기
-              </a>
+    <footer id="contact" className={styles.footer}>
+      <div className={styles.inner}>
+        <div className={styles.callout}>
+          <div>
+            <h2>{callout.title}</h2>
+            <p>{callout.description}</p>
+          </div>
+          <Link
+            href={localize("/contact.html")}
+            className={styles.contact}
+            aria-label={messages.common.contact}
+          >
+            <Image
+              src="/assets/footer/contact-arrow-right.svg"
+              alt=""
+              width={48}
+              height={48}
+              aria-hidden="true"
+            />
+          </Link>
+        </div>
+
+        <div className={styles.information}>
+          <div>
+            <div className={styles.identity}>
+              <Image src="/assets/ci_01.avif" alt="OCUBE" width={132} height={40} />
+              <span>OCUBE CO.,LTD.</span>
             </div>
-            <ContactBadge email={contactContent.email} />
+            <dl className={styles.offices}>
+              {footer.offices.map(([code, address]) => (
+                <div key={code}>
+                  <dt>{code}</dt>
+                  <dd>{address}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
 
-          <ContactCompanyInfo />
+          <nav className={styles.navigation} aria-label="Footer navigation">
+            {footer.navigation.map((column, index) => (
+              <div key={`${column.label}-${index}`}>
+                {column.label ? <p>{column.label}</p> : <span aria-hidden="true" />}
+                {column.links.map((link) => (
+                  <Link key={link.href} href={localize(link.href)}>
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            ))}
+          </nav>
+        </div>
 
-          <div className="contact-legal">
-            <span>Copyright © OCUBE Co., Ltd. All rights reserved.</span>
-            <span>
-              대표이사 {contactContent.representative} · 사업자등록번호{" "}
-              {contactContent.businessNumber}
-            </span>
-            <a href={phoneHref}>{contactContent.phone}</a>
-            <a href={mailHref}>{contactContent.email}</a>
-            <a href="#privacy">개인정보처리방침</a>
-          </div>
+        <div className={styles.legal}>
+          <span className={styles.desktopCopyright}>{footer.copyright}</span>
+          <span className={styles.mobileCopyright}>Copyright © OCUBE Co., Ltd.</span>
+          <Link className={styles.privacyLink} href={localize("/privacy.html")}>
+            {footer.privacyPolicy}
+          </Link>
         </div>
       </div>
     </footer>

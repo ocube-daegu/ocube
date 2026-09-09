@@ -1,0 +1,9 @@
+interface:
+  display_name: "OCUBE Figma 구현"
+  short_description: "Figma 디자인과 demo 콘텐츠로 화면 구현"
+  default_prompt: "$figma-implementation Skill을 사용해 Figma 디자인과 demo 대응 페이지의 콘텐츠를 기준으로 화면을 구현해 주세요."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "figma"
+      description: "Figma Node의 디자인 정보, PNG와 에셋을 읽는 MCP"

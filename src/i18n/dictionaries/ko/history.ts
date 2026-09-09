@@ -1,0 +1,96 @@
+export const history = {
+  metadataTitle: "연혁",
+  metadataDescription:
+    "오큐브(주) 연혁 — 2007년 설립 이후 임베디드 소프트웨어에서 SI와 산업 AI까지 이어온 주요 이정표입니다.",
+  hero: {
+    eyebrow: "History",
+    title: "연혁",
+    description:
+      "2007년 설립부터 현재까지, 오큐브의 사업 확장과 기술 파트너십,\n주요 인증·수상 이력을 연도별로 정리했습니다.",
+    imageAlt: "유리 외벽의 현대적인 건축물",
+    scroll: "SCROLL",
+  },
+  timeline: {
+    eyebrow: "History",
+    title: "설립부터 지금까지",
+    imageAlt: "곡선형 건축 공간을 걷는 사람",
+    groups: [
+      {
+        period: "2024~",
+        range: "",
+        title: "4기. AI 융합으로 도약하다",
+        description: "산업 현장과 AI를 연결하며\n새로운 성장 동력을 만들어가는 오큐브의 미래",
+        items: [
+          { text: "Tuxera 공식 파트너 계약", emphasis: "" },
+          { text: "Vision AI Safety 플랫폼 QVision 출시", emphasis: "QVision" },
+          { text: "산업용 AI 운영 플랫폼 Cubeon 출시", emphasis: "Cubeon" },
+          { text: "중소벤처기업부 AI 주도형 대전환 지원사업 선정", emphasis: "" },
+          { text: "산업통상부 AI 응용 신속상용화 지원사업 선정", emphasis: "" },
+          { text: "과학기술정보통신부 AI Agent 고도화 지원사업 선정", emphasis: "" },
+          { text: "산업통상부 AI 제조 데이터 구축사업 선정", emphasis: "" },
+          { text: "기업용 멀티 AI Agent 플랫폼 AgentQ 출시", emphasis: "AgentQ" },
+        ],
+      },
+      {
+        period: "2019",
+        range: "~ 2023",
+        title: "3기. 산업의 경계를 넘다",
+        description: "축적된 역량을 바탕으로\n더 넓은 산업과 시장으로 이어진 오큐브의 사업 확장",
+        items: [
+          { text: "대구광역시장 표창", emphasis: "" },
+          { text: "ProtoPie 파트너십 체결", emphasis: "" },
+          { text: "LS Electric R&D Star 파트너사 선정", emphasis: "R&D Star 파트너사" },
+          { text: "Gemalto Distributor Award 수상", emphasis: "" },
+          { text: "BlackBerry QNX 공식 파트너 계약", emphasis: "" },
+          { text: "기술역량우수기업 인증 (한국기업데이터)", emphasis: "" },
+          { text: "Toradex 공식 파트너 계약", emphasis: "" },
+          { text: "대구경북지방중소벤처기업청장 표창", emphasis: "" },
+          { text: "OCPP 솔루션 런칭", emphasis: "OCPP 솔루션" },
+          { text: "Mini PCI LTE Cat M1 모듈 출시", emphasis: "Mini PCI LTE Cat M1 모듈" },
+        ],
+      },
+      {
+        period: "2013",
+        range: "~ 2018",
+        title: "2기. 신뢰로 입지를 넓히다",
+        description:
+          "검증된 기술력과 글로벌 협력을 바탕으로\n더 넓은 가능성을 향한 오큐브의 발걸음",
+        items: [
+          { text: "VisualOn 공식 파트너 계약", emphasis: "" },
+          {
+            text: "The Qt Company 한국 공식 파트너 · 공급 총판 선정",
+            emphasis: "The Qt Company 한국 공식 파트너 · 공급 총판",
+          },
+          { text: "Gemalto M2M 공식 파트너 계약", emphasis: "" },
+          { text: "고용노동부 강소기업 선정", emphasis: "" },
+          { text: "대구 스타기업 우수 성과 기업 수상", emphasis: "" },
+          { text: "SW산업인의 날 국무총리 표창 수상", emphasis: "국무총리 표창" },
+          { text: "우리지역 일하기 좋은 기업 선정", emphasis: "" },
+        ],
+      },
+      {
+        period: "2007",
+        range: "~ 2012",
+        title: "1기. 기술로 첫걸음을 떼다",
+        description: "기술에 대한 집중과 도전으로 다져진\n오큐브의 성장 토대",
+        items: [
+          { text: "KISA ISMS 보안인증 획득", emphasis: "" },
+          {
+            text: "Nokia Qt Certified Partner 자격 획득 (2010년 국내 최초)",
+            emphasis: "Nokia Qt Certified Partner",
+          },
+          { text: "대구광역시 스타기업 선정", emphasis: "" },
+          { text: "InnoBiz(기술혁신형) 기업 선정", emphasis: "" },
+          { text: "중소기업 우수기업 수상", emphasis: "" },
+          { text: "벤처기업 · ISO 9001 · ISO 14001 인증", emphasis: "" },
+          { text: "Nokia Symbian Platinum Partner", emphasis: "" },
+          { text: "Nokia Symbian Platinum Dev.Kit 라이선스", emphasis: "" },
+          { text: "Nokia S60 Competence Center 자격 획득", emphasis: "" },
+          { text: "기업부설 정보통신연구소 설립", emphasis: "" },
+          { text: "오큐브 주식회사 설립 (2007.03.29)", emphasis: "오큐브 주식회사 설립" },
+        ],
+      },
+    ],
+  },
+  backToTop: "맨 위로",
+} as const;

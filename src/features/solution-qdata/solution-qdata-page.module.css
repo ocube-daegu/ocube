@@ -1,0 +1,763 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-white;
+}
+
+.intro,
+.overview,
+.pipeline,
+.features,
+.standards,
+.fit {
+  @apply px-5;
+}
+
+.intro,
+.pipeline,
+.standards {
+  @apply bg-white;
+}
+
+.overview,
+.features {
+  @apply bg-[#f5f6f9];
+}
+
+.overviewIcon img {
+  width: 56px;
+  height: 56px;
+}
+
+.overviewGrid article:nth-child(4) .overviewIcon img {
+  width: 60px !important;
+  height: 60px !important;
+}
+
+.fitIcon img {
+  width: 56px;
+  height: 56px;
+}
+
+.sectionHeading {
+  @apply tracking-normal;
+}
+
+.features .sectionHeading {
+  @apply max-w-[1000px];
+}
+
+.sectionHeading h2 {
+  @apply tracking-[-0.96px];
+}
+
+.headingDescription {
+  @apply tracking-[-0.4px];
+}
+
+.dashboard {
+  @apply mt-[80px];
+}
+
+.dashboardImage {
+  @apply object-cover object-top;
+}
+
+.introGrid {
+  @apply mx-auto mt-[80px] grid h-[215px] w-full max-w-[1280px] grid-cols-4 gap-[24px];
+}
+
+.introGrid article {
+  @apply rounded-[8px] bg-[#fafbfe] p-[32px];
+}
+
+.introGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.introGrid p {
+  @apply mt-[18px] text-[16px] leading-[26px] font-normal tracking-[-0.16px] text-[#222];
+}
+
+.introGrid strong {
+  @apply font-semibold text-[#2962e7];
+}
+
+.pipelineGrid {
+  @apply mx-auto mt-[80px] grid h-[1274px] w-full max-w-[1280px] grid-cols-3 grid-rows-2 gap-[30px];
+}
+
+.pipelineCard {
+  @apply flex flex-col rounded-[12px] bg-[#f5f6f9] px-[30px] pt-[40px] pb-[30px];
+}
+
+.pipelineCard header {
+  @apply flex items-center gap-[16px];
+}
+
+.pipelineCard header > span {
+  @apply flex h-[32px] w-[32px] shrink-0 items-center justify-center rounded-[4px] bg-[#2962e7] text-[16px] leading-[19px] font-bold text-white;
+}
+
+.pipelineCard h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.pipelineSubtitle {
+  @apply mt-[18px] text-[18px] leading-[24px] font-normal tracking-[-0.18px] text-[#615d59];
+}
+
+.pipelineItems {
+  @apply mt-[24px] grid flex-1 gap-[24px];
+}
+
+.pipelineItems > div {
+  @apply rounded-[8px] bg-white p-[20px];
+}
+
+.pipelineItems h4 {
+  @apply text-[18px] leading-[21px] font-bold text-[#222];
+}
+
+.pipelineItems p {
+  @apply mt-[10px] text-[16px] leading-[22px] font-normal tracking-[-0.16px] text-[#615d59];
+}
+
+.sourceCard {
+  @apply col-span-1 row-span-1;
+}
+
+.coreCard {
+  @apply col-span-2 row-span-1;
+}
+
+.engineCard,
+.outputsCard,
+.applicationsCard {
+  @apply col-span-1 row-span-1;
+}
+
+.emphasized {
+  @apply justify-between bg-[#2962e7] px-[30px] pt-[40px] pb-[30px];
+}
+
+.emphasized header {
+  @apply gap-[14px];
+}
+
+.emphasized header > span {
+  @apply bg-[#10182a];
+}
+
+.emphasized h3,
+.emphasized .pipelineSubtitle,
+.emphasized .pipelineFootnote {
+  @apply text-white;
+}
+
+.emphasized .pipelineItems {
+  @apply mt-0 grid-cols-2 gap-[24px];
+  height: 351px;
+  flex: none;
+  grid-template-rows: repeat(3, 101px);
+  counter-reset: pipeline-step;
+}
+
+.emphasized .pipelineItems > div {
+  @apply flex flex-col justify-between p-[20px];
+  counter-increment: pipeline-step;
+}
+
+.emphasized .pipelineItems h4::before {
+  content: counter(pipeline-step) ". ";
+}
+
+.pipelineFootnote {
+  @apply mt-[24px] text-[18px] leading-[24px] font-normal tracking-[-0.18px];
+}
+
+.emphasized .pipelineFootnote {
+  @apply mt-0;
+}
+
+.featureList {
+  @apply mx-auto mt-[80px] flex w-full max-w-[1280px] flex-col gap-[80px];
+}
+
+.featureReveal {
+  @apply h-[366px];
+}
+
+.featureReveal article {
+  @apply flex h-full items-center gap-[60px];
+}
+
+.featureReverse {
+  @apply flex-row-reverse;
+}
+
+.featureImage {
+  @apply h-[366px] w-[633px] shrink-0 overflow-hidden rounded-[12px] border border-[#ddd] bg-white;
+}
+
+.featureImage img {
+  @apply block h-auto w-full translate-y-[-30px];
+}
+
+.featureCopy {
+  @apply w-[529px];
+}
+
+.featureCopy h3 {
+  @apply text-[30px] leading-[36px] font-bold text-[#222];
+}
+
+.featureDescription {
+  @apply mt-[18px] text-[18px] leading-[28px] font-normal tracking-[-0.18px] text-[#222];
+}
+
+.featureCopy dl {
+  @apply mt-[36px] flex flex-col gap-[12px];
+}
+
+.featureCopy dl div {
+  @apply flex gap-[8px] text-[18px] leading-[24px] tracking-[-0.18px];
+}
+
+.featureCopy dt {
+  @apply shrink-0 font-semibold text-[#2861e6];
+}
+
+.featureCopy dd {
+  @apply font-normal text-black;
+}
+
+.standardsGrid {
+  @apply mx-auto mt-[80px] grid h-[418px] w-full max-w-[1280px] grid-cols-3 gap-x-[18px] gap-y-[18px];
+}
+
+.standardsGrid article {
+  @apply flex h-[200px] flex-col rounded-[8px] bg-[#fafbfe] p-[40px];
+}
+
+.standardTitle {
+  @apply flex items-center gap-[24px];
+}
+
+.standardTitle img {
+  @apply h-[32px] w-[32px] shrink-0 object-contain;
+}
+
+.standardTitle h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.standardDescription {
+  @apply mt-auto text-[18px] leading-[24px] font-normal tracking-[-0.18px] text-[#615d59];
+}
+
+.fit {
+  @apply bg-[#2962e7];
+}
+
+.fitGrid {
+  @apply mx-auto mt-[100px] h-[362px] w-full max-w-[1280px];
+}
+
+.introGrid p > span {
+  display: inline;
+}
+/* Figma typography QA */
+.featureCopy dt {
+  font-weight: 500;
+}
+.pipelineCard header > span {
+  letter-spacing: -0.01em;
+}
+.featureReveal:first-child .featureCopy dt {
+  font-weight: 600;
+}
+
+@media (min-width: 1101px) {
+  .featureReveal article {
+    @apply justify-between;
+  }
+
+  :global(html[lang="en"]) .introGrid,
+  :global(html[lang="en"]) .pipelineGrid {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .sectionHeading .headingDescription {
+    width: 100%;
+    max-width: 855px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  :global(html[lang="en"]) .sectionHeading .headingDescription span {
+    white-space: normal;
+  }
+
+  :global(html[lang="en"]) .fitGrid {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .fitGrid article {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  :global(html[lang="en"]) .fitGrid article > div {
+    min-width: 0;
+    flex: 1;
+    text-align: left;
+  }
+
+  :global(html[lang="en"]) .fitGrid h3 {
+    width: 100%;
+    min-height: 58px;
+    margin-bottom: 16px;
+    text-align: left;
+  }
+}
+
+@media (max-width: 1100px) {
+  .pipelineGrid {
+    @apply h-auto grid-cols-1 grid-rows-none;
+  }
+
+  .coreCard {
+    @apply col-span-1;
+  }
+
+  .featureReveal {
+    @apply h-auto;
+  }
+
+  .featureReveal article {
+    @apply gap-[32px];
+  }
+
+  .featureImage,
+  .featureCopy {
+    @apply w-1/2;
+  }
+
+  .introGrid,
+  .standardsGrid {
+    @apply grid-cols-2;
+  }
+
+  .features [data-solution-mobile-carousel] .featureReveal > article {
+    height: 100%;
+  }
+
+  .overviewGrid article:nth-child(4) .overviewIcon img {
+    width: 56px !important;
+    height: 56px !important;
+  }
+
+  .intro,
+  .overview,
+  .pipeline,
+  .features,
+  .standards,
+  .fit {
+    @apply px-[20px] py-[80px];
+  }
+
+  .sectionHeading h2 {
+    @apply text-[34px] leading-[43px] tracking-[-0.68px];
+  }
+
+  .headingDescription {
+    @apply mt-[28px] text-[17px] leading-[27px];
+  }
+
+  .dashboard {
+    @apply mt-[48px];
+  }
+
+  .introGrid,
+  .standardsGrid,
+  .fitGrid {
+    @apply mt-[48px] h-auto gap-[16px];
+  }
+
+  .introGrid article,
+  .standardsGrid article {
+    @apply h-auto min-h-[148px] p-[28px];
+  }
+
+  .pipelineGrid {
+    @apply mt-[48px] grid-cols-1 gap-[18px];
+  }
+
+  .pipelineCard {
+    @apply min-h-0;
+  }
+
+  .pipelineItems,
+  .emphasized .pipelineItems {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .emphasized .pipelineItems {
+    height: auto;
+    grid-template-rows: none;
+  }
+
+  .emphasized {
+    @apply gap-[24px] px-[20px] pt-[28px] pb-[24px];
+  }
+
+  .featureList {
+    @apply mt-[48px] gap-[64px];
+  }
+
+  .featureReveal article,
+  .featureReverse {
+    @apply flex-col gap-[28px];
+  }
+
+  .featureImage,
+  .featureCopy {
+    @apply w-full;
+  }
+
+  .featureImage {
+    @apply h-auto;
+  }
+
+  .featureCopy h3 {
+    @apply text-[27px] leading-[34px];
+  }
+
+  .featureCopy dl div {
+    @apply flex-col gap-[2px];
+  }
+
+  .standardDescription {
+    @apply mt-[28px];
+  }
+
+  .fitGrid {
+    @apply mt-[56px];
+  }
+}
+
+@media (max-width: 768px) {
+  .introGrid,
+  .standardsGrid,
+  .pipelineItems,
+  .emphasized .pipelineItems {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro,
+  .overview,
+  .pipeline,
+  .features,
+  .standards,
+  .fit {
+    @apply py-[64px];
+  }
+
+  .introGrid,
+  .standardsGrid {
+    @apply grid-cols-1 gap-[12px];
+  }
+
+  .introGrid article,
+  .standardsGrid article {
+    @apply min-h-0 p-[20px];
+  }
+
+  .introGrid h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .introGrid p {
+    @apply mt-[10px] text-[15px] leading-[23px];
+  }
+
+  .fitGrid {
+    @apply gap-[12px];
+  }
+
+  .fitGrid article {
+    @apply min-h-0 gap-0 p-[20px];
+  }
+
+  .fitGrid article > span:first-child {
+    display: none;
+  }
+
+  .pipelineGrid {
+    @apply gap-[12px];
+  }
+
+  .pipelineCard,
+  .emphasized {
+    @apply gap-[18px] px-[20px] pt-[24px] pb-[20px];
+  }
+
+  .pipelineCard h3 {
+    @apply text-[21px] leading-[27px];
+  }
+
+  .pipelineSubtitle {
+    @apply mt-[10px] text-[15px] leading-[22px];
+  }
+
+  .pipelineItems,
+  .emphasized .pipelineItems {
+    @apply mt-0 gap-[10px];
+  }
+
+  .emphasized .pipelineItems {
+    grid-template-columns: 1fr;
+  }
+
+  .pipelineItems > div,
+  .emphasized .pipelineItems > div {
+    @apply p-[14px];
+  }
+
+  .pipelineItems h4 {
+    @apply text-[16px] leading-[21px];
+  }
+
+  .pipelineItems p {
+    @apply mt-[6px] text-[14px] leading-[20px];
+  }
+
+  .pipelineFootnote {
+    @apply mt-0 text-[15px] leading-[22px];
+  }
+
+  .featureList {
+    @apply gap-[52px];
+  }
+
+  .featureReveal article,
+  .featureReverse {
+    @apply gap-[20px];
+  }
+
+  .featureCopy h3 {
+    @apply text-[24px] leading-[31px];
+  }
+
+  .featureDescription {
+    @apply mt-[12px] text-[16px] leading-[25px];
+  }
+
+  .featureCopy dl {
+    @apply mt-[24px] gap-[10px];
+  }
+
+  .featureCopy dl div {
+    @apply text-[16px] leading-[23px];
+  }
+
+  .standardTitle {
+    @apply gap-[14px];
+  }
+
+  .standardTitle img {
+    @apply h-[28px] w-[28px];
+  }
+
+  .standardTitle h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .standardDescription {
+    @apply mt-[12px] text-[15px] leading-[22px];
+  }
+
+  .fitGrid {
+    @apply mt-[48px];
+  }
+}
+
+@media (max-width: 1100px) {
+  .featureList {
+    width: min(calc(100% - 40px), 900px);
+    gap: 28px;
+  }
+
+  .featureReveal {
+    height: auto;
+  }
+
+  .featureReveal article,
+  .featureReveal .featureReverse {
+    display: flex;
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 24px;
+    overflow: hidden;
+    border: 1px solid #e2e7f0;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgb(27 45 84 / 5%);
+  }
+
+  .featureReveal .featureImage {
+    width: auto;
+    max-width: 100%;
+    height: clamp(164px, 28vw, 280px);
+    aspect-ratio: 1440 / 1090;
+    align-self: center;
+    flex: none;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .featureReveal .featureImage img,
+  .featureReveal .featureReverse .featureImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: none;
+  }
+
+  .featureReveal:nth-child(2) .featureImage {
+    aspect-ratio: 1440 / 1042;
+  }
+
+  .featureReveal:nth-child(3) .featureImage {
+    aspect-ratio: 1440 / 1370;
+  }
+
+  .featureReveal:nth-child(4) .featureImage {
+    aspect-ratio: 1440 / 822;
+  }
+
+  .featureReveal:nth-child(5) .featureImage {
+    aspect-ratio: 1440 / 900;
+  }
+
+  .featureReveal .featureCopy {
+    width: 100%;
+    padding: 30px 4px 4px;
+  }
+
+  .fitGrid article {
+    min-height: 0;
+  }
+
+  .featureCopy h3 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .featureDescription {
+    margin-top: 14px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #615d59;
+  }
+
+  .featureCopy dl {
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #e7eaf0;
+  }
+
+  .featureCopy dl div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .featureCopy dt {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #222b3a;
+    font-weight: 600;
+  }
+
+  .featureCopy dt::before {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 999px;
+    background: #2962e7;
+    content: "";
+  }
+
+  .featureCopy dd {
+    padding-left: 16px;
+    color: #615d59;
+  }
+}
+
+@media (max-width: 600px) {
+  .featureList {
+    width: calc(100% - 32px);
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .features .featureList .featureReveal {
+    align-self: stretch;
+  }
+
+  .featureReveal article,
+  .featureReveal .featureReverse {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .features .featureList .featureReveal > article {
+    height: 100%;
+  }
+
+  .featureReveal .featureImage {
+    border-radius: 10px;
+  }
+
+  .featureReveal .featureCopy {
+    padding: 24px 4px 6px;
+  }
+
+  .featureCopy h3 {
+    font-size: 23px;
+  }
+
+  .featureDescription,
+  .featureCopy dl div {
+    font-size: 15px;
+  }
+
+  .featureCopy dl {
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .pipelineItems h4,
+  .standardTitle h3,
+  .pipelineCard header h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}

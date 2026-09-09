@@ -1,0 +1,546 @@
+@reference "../../app/globals.css";
+
+.page {
+  background: #fafbfe;
+}
+.intro,
+.overview,
+.pipeline,
+.workflows,
+.fit {
+  @apply px-5;
+}
+.intro {
+  background: #f5f6f9;
+}
+.overview {
+  background: #fff;
+}
+.overviewIcon img {
+  width: 56px;
+  height: 56px;
+}
+.pipeline {
+  height: 1240px;
+  background: #fafbfe;
+}
+.workflows {
+  height: 820px;
+  background: #e7f0fc;
+}
+.fit {
+  height: 1121px;
+  padding-block: 108px;
+  background: #2962e7;
+}
+.sectionHeading {
+  max-width: 1280px;
+}
+.sectionHeading h2 {
+  letter-spacing: -0.96px;
+}
+.headingDescription {
+  letter-spacing: -0.4px;
+}
+:global(html[lang="en"]) .overview .headingDescription {
+  text-align: center;
+}
+:global(html[lang="en"]) .fit .headingDescription span {
+  display: block;
+  white-space: normal;
+  text-align: center;
+}
+.dashboard {
+  @apply mt-[80px];
+}
+
+.architecture {
+  @apply px-5;
+  min-height: 2982px;
+  background: #f5f6f9;
+}
+.architectureInner {
+  @apply mx-auto flex w-full max-w-[1280px] items-start justify-between gap-[98px] py-[150px];
+}
+.architectureLead {
+  @apply sticky top-[150px] w-[467px] shrink-0;
+}
+.architectureLead .sectionHeading {
+  @apply w-[437px];
+}
+.architectureLead .headingLine {
+  white-space: normal;
+}
+.architectureLead .headingDescription {
+  @apply mt-[50px] w-[416px];
+}
+.architectureProgress {
+  @apply mt-[50px] flex gap-[8px];
+}
+.architectureProgress span {
+  @apply h-[4px] w-[50px] rounded-full bg-[#d8dee9];
+  transition: background-color 250ms ease;
+}
+.architectureProgress .progressActive {
+  @apply bg-[#2962e7];
+}
+.moduleList {
+  @apply flex w-[715px] shrink-0 flex-col gap-[30px];
+}
+.moduleList article {
+  @apply rounded-[8px] bg-white p-[48px];
+}
+.moduleCopy > span {
+  @apply inline-flex rounded-full bg-[#f5f6f9] px-[12px] py-[8px] text-[12px] leading-[14px] text-[#615d59];
+}
+.moduleCopy h3 {
+  @apply mt-[16px] text-[30px] leading-[36px] font-bold tracking-[-0.9px] text-[#222];
+}
+.moduleCopy p {
+  @apply mt-[18px] text-[18px] leading-[28px] text-[#222];
+}
+.moduleList dl {
+  @apply mt-[36px] border-t border-[#d9dee9] pt-[36px];
+}
+.moduleList dl div {
+  @apply flex gap-[8px] text-[18px] leading-[24px] tracking-[-0.18px];
+}
+.moduleList dl div + div {
+  @apply mt-[12px];
+}
+.moduleList dt {
+  @apply shrink-0 font-semibold text-[#2962e7];
+}
+.moduleList dd {
+  @apply text-[#222];
+}
+.pipelineGrid {
+  @apply mx-auto mt-[80px] grid h-[460px] w-full max-w-[1280px] grid-flow-row grid-cols-3 gap-[30px];
+}
+.pipelineGrid article {
+  @apply flex h-[215px] flex-col items-center rounded-[8px] bg-white px-[24px] pt-[24px] pb-[36px] text-center;
+}
+.pipelineGrid article > span {
+  @apply flex h-[36px] w-[36px] shrink-0 items-center justify-center rounded-full bg-[#2962e7] text-[16px] leading-[19px] font-bold text-white;
+}
+.pipelineGrid h3 {
+  @apply mt-[24px] text-[24px] leading-[29px] font-bold text-[#222];
+}
+.pipelineGrid p {
+  @apply mt-[18px] text-[18px] leading-[24px] text-[#615d59];
+}
+.pipelineGrid .pipelineFinal {
+  @apply bg-[#2962e7] text-white;
+}
+.pipelineGrid .pipelineFinal > span {
+  @apply bg-white text-[#2962e7];
+}
+.pipelineGrid .pipelineFinal h3,
+.pipelineGrid .pipelineFinal p {
+  @apply text-white;
+}
+.pipelineNotes {
+  @apply mx-auto mt-[80px] grid w-full max-w-[1280px] grid-cols-2 gap-[30px];
+}
+.pipelineNotes article {
+  @apply h-[145px] rounded-[8px] bg-[#f5f6f9] p-[40px];
+}
+.pipelineNotes h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+.pipelineNotes p {
+  @apply mt-[12px] text-[18px] leading-[24px] text-[#615d59];
+}
+.workflowGrid {
+  @apply mx-auto mt-[100px] grid w-full max-w-[1280px] grid-cols-2 gap-[30px];
+}
+.workflowGrid article {
+  @apply h-[278px] rounded-[8px] bg-white p-[40px];
+}
+.workflowHead {
+  @apply flex h-[62px] flex-col items-start gap-[12px];
+}
+.workflowHead > span {
+  @apply text-[18px] leading-[21px] font-medium text-[#2962e7];
+}
+.workflowGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+.workflowGrid p {
+  @apply mt-[40px] text-[18px] leading-[32px] text-[#615d59];
+}
+.fitGrid {
+  @apply mx-auto mt-[100px] grid h-[630px] w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+.fitGrid article {
+  @apply h-[306px] rounded-[8px] bg-white p-[40px] text-left;
+}
+
+.fitGrid article:nth-child(1) p > span,
+.fitGrid article:nth-child(3) p > span,
+.fitGrid article:nth-child(5) p > span {
+  display: inline;
+}
+/* Figma typography QA */
+.moduleCopy > span {
+  letter-spacing: -0.01em;
+}
+.moduleCopy h3 {
+  letter-spacing: 0;
+}
+.moduleCopy p,
+.pipelineGrid p,
+.pipelineNotes p,
+.workflowGrid p,
+.fitGrid p {
+  letter-spacing: -0.01em;
+}
+.moduleList dt {
+  font-weight: 500;
+}
+.pipelineGrid article > span {
+  letter-spacing: -0.01em;
+}
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .pipeline,
+  :global(html[lang="en"]) .workflows,
+  :global(html[lang="en"]) .fit,
+  :global(html[lang="en"]) .pipelineGrid,
+  :global(html[lang="en"]) .workflowGrid,
+  :global(html[lang="en"]) .fitGrid {
+    height: auto;
+  }
+
+  :global(html[lang="en"]) .pipelineGrid article {
+    height: auto;
+    min-height: 215px;
+    padding-bottom: 36px;
+  }
+
+  :global(html[lang="en"]) .pipelineNotes article {
+    height: auto;
+    min-height: 145px;
+    padding-block: 40px;
+  }
+
+  :global(html[lang="en"]) .workflowGrid article {
+    height: auto;
+    min-height: 278px;
+    padding-bottom: 40px;
+  }
+
+  :global(html[lang="en"]) .fitGrid article {
+    height: auto;
+    min-height: 306px;
+    padding-bottom: 40px;
+  }
+
+  .architectureLead .headingDescription span {
+    white-space: normal;
+    text-wrap: pretty;
+  }
+}
+.fitCardHead {
+  @apply flex h-[114px] flex-col items-start gap-[24px];
+}
+.fitIcon {
+  @apply block h-[32px] w-[32px];
+}
+.fitIcon img {
+  @apply block h-[32px] w-[32px];
+}
+.fitGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+.fitGrid p {
+  @apply mt-[40px] text-[18px] leading-[24px] text-[#615d59];
+}
+@media (max-width: 1100px) {
+  .pipeline,
+  .workflows,
+  .fit,
+  .architecture,
+  .pipelineGrid,
+  .workflowGrid,
+  .fitGrid {
+    height: auto;
+    min-height: 0;
+  }
+
+  .pipelineGrid article,
+  .workflowGrid article,
+  .fitGrid article {
+    height: auto;
+  }
+
+  .architectureInner {
+    @apply block py-[120px];
+  }
+
+  .architectureLead {
+    @apply static w-full;
+  }
+
+  .architectureLead .sectionHeading,
+  .architectureLead .headingDescription,
+  .moduleList {
+    @apply w-full;
+  }
+
+  .architectureProgress {
+    display: none;
+  }
+
+  .pipelineGrid article {
+    @apply grid grid-cols-[40px_minmax(0,1fr)] items-start gap-x-[16px] gap-y-[8px] p-[24px] text-left;
+  }
+
+  .pipelineGrid article > span {
+    grid-row: 1 / 3;
+  }
+
+  .pipelineGrid h3,
+  .pipelineGrid p {
+    @apply mt-0;
+  }
+
+  .fitIcon {
+    display: none;
+  }
+
+  .fitCardHead {
+    @apply gap-0;
+  }
+
+  .moduleList {
+    @apply mt-[72px];
+  }
+}
+@media (max-width: 1100px) {
+  .intro,
+  .overview,
+  .pipeline,
+  .workflows,
+  .fit,
+  .architecture {
+    @apply h-auto min-h-0 px-[20px] py-[88px];
+  }
+  .sectionHeading h2 {
+    @apply text-[34px] leading-[44px];
+  }
+  .dashboard,
+  .pipelineGrid,
+  .workflowGrid,
+  .fitGrid {
+    @apply mt-[48px];
+  }
+  .pipelineGrid,
+  .workflowGrid,
+  .fitGrid {
+    @apply h-auto grid-cols-1;
+  }
+  .architectureInner {
+    @apply p-0;
+  }
+  .moduleList {
+    @apply mt-[48px] gap-[20px];
+  }
+  .moduleList article {
+    @apply p-[28px_24px];
+  }
+  .pipelineGrid article,
+  .workflowGrid article,
+  .pipelineNotes article,
+  .fitGrid article {
+    @apply min-h-0;
+  }
+  .pipelineNotes {
+    @apply grid-cols-1;
+  }
+  .pipelineNotes article {
+    @apply h-auto;
+  }
+  .pipelineNotes article,
+  .workflowGrid article {
+    @apply p-[24px];
+  }
+  .pipelineNotes p {
+    @apply mt-[8px];
+  }
+  .workflowHead {
+    @apply h-auto;
+  }
+  .workflowGrid p {
+    @apply mt-[16px];
+  }
+  .fitCardHead {
+    @apply h-auto;
+  }
+
+  .moduleCopy p > span,
+  .fitGrid p > span {
+    display: inline;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .pipelineGrid,
+  .workflowGrid,
+  .fitGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .intro,
+  .overview,
+  .pipeline,
+  .workflows,
+  .fit,
+  .architecture {
+    @apply py-[64px];
+  }
+
+  .moduleList {
+    @apply gap-[12px];
+  }
+
+  .moduleList article {
+    @apply p-[20px];
+  }
+
+  .moduleCopy h3 {
+    @apply text-[24px] leading-[31px];
+  }
+
+  .moduleCopy p {
+    @apply mt-[12px] text-[15px] leading-[24px];
+  }
+
+  .moduleList dl {
+    @apply mt-[24px] pt-[24px];
+  }
+
+  .moduleList dl div {
+    @apply text-[15px] leading-[22px];
+  }
+
+  .pipelineGrid {
+    @apply gap-[12px];
+  }
+
+  .pipelineGrid article {
+    @apply grid min-h-0 grid-cols-[36px_minmax(0,1fr)] items-start gap-x-[14px] gap-y-[6px] p-[20px] text-left;
+  }
+
+  .pipelineGrid article > span {
+    grid-row: 1 / 3;
+  }
+
+  .pipelineGrid h3,
+  .pipelineGrid p {
+    @apply mt-0;
+  }
+
+  .pipelineGrid h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .pipelineGrid p {
+    @apply text-[15px] leading-[22px];
+  }
+
+  .pipelineGrid p > span {
+    display: inline;
+  }
+
+  .pipelineNotes {
+    @apply mt-[48px] gap-[12px];
+  }
+
+  .pipelineNotes article {
+    @apply min-h-0 p-[20px];
+  }
+
+  .pipelineNotes h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .pipelineNotes p {
+    @apply mt-[8px] text-[15px] leading-[22px];
+  }
+
+  .workflowGrid {
+    @apply gap-[12px];
+  }
+
+  .workflowGrid article {
+    @apply min-h-0 p-[20px];
+  }
+
+  .workflowHead {
+    @apply h-auto gap-[8px];
+  }
+
+  .workflowHead > span {
+    @apply text-[15px] leading-[20px];
+  }
+
+  .workflowGrid h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .workflowGrid p {
+    @apply mt-[20px] text-[15px] leading-[24px];
+  }
+
+  .fitGrid {
+    @apply gap-[12px];
+  }
+
+  .fitGrid article {
+    @apply min-h-0 p-[20px];
+  }
+
+  .fitIcon {
+    display: none;
+  }
+
+  .fitCardHead {
+    @apply gap-0;
+  }
+
+  .fitGrid h3 {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .fitGrid h3 > span {
+    display: inline;
+  }
+
+  .fitGrid h3 > span + span::before {
+    content: " ";
+  }
+
+  .fitGrid p,
+  .fitGrid article:nth-child(n) p {
+    @apply mt-[12px] text-[15px] leading-[23px];
+  }
+}
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .pipelineNotes h3,
+  .workflowHead > span,
+  .workflowHead h3,
+  .fitCardHead h3 {
+    width: fit-content;
+    text-align: center;
+  }
+
+  .fitGrid article:nth-child(1) .fitCardHead h3,
+  .fitGrid article:nth-child(3) .fitCardHead h3,
+  .fitGrid article:nth-child(5) .fitCardHead h3,
+  .fitGrid article:nth-child(6) .fitCardHead h3 {
+    text-align: left;
+  }
+}

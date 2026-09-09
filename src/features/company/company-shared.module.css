@@ -1,0 +1,28 @@
+@reference "../../app/globals.css";
+
+.pageFrame {
+  @apply overflow-x-clip text-[#222];
+}
+
+.sectionHeading {
+  @apply flex flex-col items-center gap-3 text-center;
+}
+
+.sectionHeading p {
+  @apply text-[18px] leading-[21px] font-medium text-[#2962e7];
+}
+
+.sectionHeading h2 {
+  @apply text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+
+.sectionHeadingLight p,
+.sectionHeadingLight h2 {
+  @apply text-white;
+}
+
+@media (max-width: 760px) {
+  .sectionHeading h2 {
+    @apply text-[38px] leading-[48px];
+  }
+}

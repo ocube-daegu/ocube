@@ -1,0 +1,475 @@
+.page {
+  overflow: clip;
+  background: #f8f9fc;
+  color: #111827;
+}
+
+.sectionDescription span {
+  display: block;
+}
+
+.whatWeDo {
+  padding: 150px 0;
+}
+
+.whatGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  display: grid;
+  align-items: start;
+}
+
+.whatIntro {
+  position: sticky;
+  top: 150px;
+}
+
+.eyebrow {
+  color: #2962e7;
+  text-transform: uppercase;
+}
+
+.whatIntro h2,
+.sectionHeading h2 {
+  margin: 0;
+  color: #111827;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.sectionDescription {
+  margin: 30px 0 0;
+  color: #657086;
+  letter-spacing: -0.025em;
+}
+
+.stepProgress {
+  display: flex;
+  gap: 8px;
+  margin-top: 64px;
+}
+
+.stepProgress span {
+  border-radius: 99px;
+  background: #d8dde8;
+}
+
+.stepProgress .progressActive {
+  background: #2962e7;
+}
+
+.stepList {
+  display: grid;
+}
+
+.carouselIndicators {
+  display: none;
+}
+
+.stepCard {
+  padding: 30px 30px 50px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.stepImage {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #eef2fa;
+}
+
+.stepImage img {
+  width: 100%;
+  display: block;
+  object-position: center;
+}
+
+.stepCard h3 {
+  width: 100%;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.stepDescription {
+  color: #657086;
+  letter-spacing: -0.025em;
+}
+
+.stepDetails {
+  margin: 0;
+}
+
+.stepDetails > div {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+}
+
+.stepDetails dt {
+  color: #2f78ed;
+}
+
+.stepDetails dd {
+  margin: 0;
+}
+
+@media (min-width: 1101px) {
+  .page .whatWeDo {
+    height: auto;
+  }
+
+  .page .stepList .stepCard {
+    height: auto;
+    min-height: 0;
+  }
+}
+
+.sectionHeading {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sectionHeading > p:last-child:not(.eyebrow) {
+  color: #657086;
+  line-height: 1.6;
+}
+
+.logoMarquee {
+  display: grid;
+  overflow: hidden;
+}
+
+.logoTrack {
+  width: max-content;
+  display: flex;
+  animation: logoFlow var(--business-logo-duration) linear infinite;
+}
+
+.logoTrackReverse {
+  animation-direction: reverse;
+}
+
+.logoCard {
+  width: 280px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.logoCard img {
+  object-fit: contain;
+}
+
+@keyframes logoFlow {
+  to {
+    transform: translateX(calc(-50% - var(--business-logo-half-gap)));
+  }
+}
+
+@media (max-width: 1100px) {
+  .whatGrid {
+    display: block;
+  }
+
+  .whatIntro {
+    position: static;
+  }
+
+  .stepProgress {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  :global(html[lang="ko"]) .sectionDescription span {
+    display: inline;
+  }
+
+  :global(html[lang="ko"]) .sectionDescription span + span::before {
+    content: " ";
+  }
+}
+@media (max-width: 600px) {
+  .sectionDescription span {
+    display: inline;
+  }
+
+  .whatIntro h2,
+  .sectionHeading h2 {
+    font-size: 36px;
+  }
+
+  .sectionDescription,
+  .sectionHeading > p:last-child:not(.eyebrow) {
+    font-size: 16px;
+  }
+
+  .stepCard {
+    padding: 16px 16px 30px;
+  }
+
+  .stepCard h3 {
+    font-size: 22px;
+  }
+
+  .stepDescription {
+    font-size: 16px;
+  }
+
+  .stepDetails > div {
+    font-size: 15px;
+  }
+
+  .logoMarquee {
+    margin-top: 48px;
+  }
+
+  .logoCard {
+    width: 220px;
+    height: 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logoTrack {
+    animation-play-state: paused;
+  }
+}
+
+@media (max-width: 1100px) {
+  .page .whatWeDo {
+    height: auto;
+    min-height: 0;
+    padding: 112px 0;
+    background: #f8f9fc;
+  }
+
+  .page .whatGrid {
+    display: block;
+    width: min(calc(100% - 40px), 900px);
+  }
+
+  .page .whatIntro {
+    position: static;
+    width: 100%;
+    margin-bottom: 56px;
+    text-align: center;
+  }
+
+  .page .whatIntro h2 {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .page .stepCarousel {
+    min-width: 0;
+  }
+
+  .page .stepList {
+    display: grid;
+    grid-auto-columns: min(455px, calc(100% - 24px));
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    align-items: stretch;
+    gap: 24px;
+    padding: 4px 4px 18px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-padding-inline: 4px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    touch-action: pan-x pan-y;
+    background: #f8f9fc;
+  }
+
+  .page .stepList::-webkit-scrollbar {
+    display: none;
+  }
+
+  .page .stepList:focus-visible {
+    outline: 2px solid #2962e7;
+    outline-offset: 6px;
+  }
+
+  .page .carouselIndicators {
+    position: relative;
+    display: block;
+    width: calc(100% - 8px);
+    height: 4px;
+    margin: 12px auto 0;
+    overflow: hidden;
+    border-radius: 99px;
+    background: #dfe2e5;
+  }
+
+  .page .carouselProgress {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-origin: left center;
+    border-radius: inherit;
+    background: #a4a9ad;
+    transition: transform 180ms ease;
+  }
+
+  .page .stepList .stepCard,
+  .page .stepList .stepCard:nth-child(n) {
+    display: flex;
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    padding: 24px;
+    overflow: hidden;
+    border: 1px solid #e2e7f0;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: none;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .page .stepCard .stepImage {
+    display: block;
+    width: 100%;
+    height: 220px;
+    aspect-ratio: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #eef2fa;
+  }
+
+  .page .stepImage img,
+  .page .stepCard:nth-child(n) .stepImage img {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    padding: 18px;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .page .stepCopy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 30px 4px 4px;
+  }
+
+  .page .stepCard h3 {
+    font-size: 26px;
+    line-height: 1.3;
+    color: #222;
+  }
+
+  .page .stepDescription {
+    margin: 14px 0 auto;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #615d59;
+  }
+
+  .page .stepDetails {
+    display: grid;
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #e7eaf0;
+  }
+
+  .page .stepDetails > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .page .stepDetails dt {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #222b3a;
+    font-weight: 600;
+  }
+
+  .page .stepDetails dt::before {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 999px;
+    background: #2962e7;
+    content: "";
+  }
+
+  .page .stepDetails dd {
+    padding-left: 16px;
+    color: #615d59;
+  }
+}
+
+@media (max-width: 600px) {
+  .page .whatWeDo {
+    padding: 80px 0;
+  }
+
+  .page .whatGrid {
+    width: calc(100% - 32px);
+  }
+
+  .page .whatIntro {
+    margin-bottom: 44px;
+  }
+
+  .page .stepList {
+    grid-auto-columns: calc(100% - 24px);
+    gap: 16px;
+    padding-bottom: 14px;
+  }
+
+  .page .stepList .stepCard,
+  .page .stepList .stepCard:nth-child(n) {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .page .stepCard .stepImage {
+    height: 164px;
+    border-radius: 10px;
+  }
+
+  .page .stepImage img,
+  .page .stepCard:nth-child(n) .stepImage img {
+    padding: 12px;
+  }
+
+  .page .stepCopy {
+    padding: 24px 4px 6px;
+  }
+
+  .page .stepCard h3 {
+    font-size: 23px;
+  }
+
+  .page .stepDescription {
+    margin: 12px 0 auto;
+    font-size: 15px;
+  }
+
+  .page .stepDetails {
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+
+  .page .stepDetails > div {
+    font-size: 15px;
+  }
+}

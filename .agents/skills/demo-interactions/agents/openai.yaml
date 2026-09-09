@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCUBE 데모 동작"
+  short_description: "OCUBE 데모의 애니메이션과 인터랙션을 정확히 재현"
+  default_prompt: "$demo-interactions Skill을 사용해 데모 사이트의 동작을 재현해 주세요."

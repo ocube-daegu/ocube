@@ -1,0 +1,190 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-[#f5f6f9];
+}
+
+.locations {
+  @apply bg-[#f5f6f9] px-5 py-[150px];
+}
+
+.locationsInner {
+  @apply mx-auto flex w-full max-w-[1280px] flex-col items-center gap-20;
+}
+
+.locationsInner > h2 {
+  @apply m-0 text-center text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+
+.officeList {
+  @apply flex w-full flex-col gap-[50px];
+}
+
+.officeCardReveal {
+  @apply w-full;
+}
+
+.officeCardReveal[data-reveal-ready="true"] {
+  opacity: 0;
+  transform: translateY(42px);
+  transition:
+    opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.officeCardReveal[data-reveal-ready="true"][data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+.officeCard {
+  @apply grid h-[540px] grid-cols-[473px_620px] items-center justify-between rounded-[24px] bg-white p-[60px];
+}
+
+.officeCopy {
+  @apply flex min-w-0 flex-col gap-[50px];
+}
+
+.officeCopy h3 {
+  @apply m-0 text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+
+.officeCopy dl {
+  @apply m-0 flex flex-col gap-5;
+}
+
+.officeCopy dl > div {
+  @apply flex items-start text-[20px] leading-8 tracking-[-.4px] text-black;
+}
+
+.officeCopy dt {
+  @apply mr-[6px] shrink-0 font-semibold;
+}
+
+.officeCopy dd {
+  @apply m-0 whitespace-pre-line;
+}
+
+.map {
+  @apply relative m-0 h-[420px] w-[620px] overflow-hidden rounded-[12px] bg-[#e7ebf2];
+}
+
+.map iframe {
+  @apply absolute inset-0 block size-full border-0;
+}
+
+@media (min-width: 1101px) {
+  :global(html[lang="ko"]) .page :global(footer > div) {
+    height: 843px;
+    min-height: 0;
+  }
+
+  .page :global(.subpage-hero-overlay) + div {
+    right: 14px;
+    left: -14px;
+    justify-content: flex-start;
+    padding-top: 363px;
+  }
+
+  .page :global(.subpage-hero-overlay) + div > p {
+    margin-bottom: 30px;
+    line-height: normal;
+    letter-spacing: 0;
+  }
+
+  .page :global(.subpage-hero-overlay) + div > h2 {
+    letter-spacing: -1.28px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .officeCard {
+    @apply h-auto grid-cols-[minmax(0,1fr)_minmax(420px,1.2fr)] gap-12 p-10;
+  }
+
+  .map {
+    @apply aspect-[31/21] h-auto w-full;
+  }
+}
+
+@media (max-width: 1100px) {
+  .locations {
+    @apply py-[100px];
+  }
+
+  .locationsInner {
+    @apply gap-16;
+  }
+
+  .officeCard {
+    @apply grid-cols-[minmax(0,.9fr)_minmax(360px,1.1fr)] items-start gap-8 p-8;
+  }
+
+  .map {
+    max-width: 460px;
+    justify-self: end;
+  }
+
+  .officeCopy h3 {
+    @apply text-[40px] leading-[50px] tracking-[-.8px];
+  }
+}
+
+@media (max-width: 800px) {
+  .officeCard {
+    @apply grid-cols-1;
+  }
+
+  .map {
+    max-width: none;
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 600px) {
+  .locations {
+    @apply py-20;
+  }
+
+  .locationsInner {
+    @apply gap-12;
+  }
+
+  .locationsInner > h2 {
+    @apply text-[34px] leading-[42px] tracking-[-.68px];
+  }
+
+  .officeList {
+    @apply gap-6;
+  }
+
+  .officeCard {
+    @apply gap-8 rounded-[18px] p-6;
+  }
+
+  .officeCopy {
+    @apply gap-7;
+  }
+
+  .officeCopy h3 {
+    @apply text-[30px] leading-[38px] tracking-[-.6px];
+  }
+
+  .officeCopy dl {
+    @apply gap-4;
+  }
+
+  .officeCopy dl > div {
+    @apply text-[16px] leading-6 tracking-[-.2px];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .officeCardReveal[data-reveal-ready="true"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

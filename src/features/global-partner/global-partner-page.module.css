@@ -1,0 +1,61 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-[#fafbfd] text-[#222];
+}
+.heading {
+  @apply text-center;
+}
+.heading > p {
+  @apply m-0 text-[18px] leading-[21px] font-medium text-[#2962e7];
+}
+.heading h2 {
+  @apply mt-3 text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+.reveal[data-reveal-ready="true"] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 650ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal[data-reveal-ready="true"][data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+.revealGroup[data-reveal-ready="true"] {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+.revealGroup[data-reveal-ready="true"] > * {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 650ms ease,
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.revealGroup[data-reveal-ready="true"][data-revealed="true"] > * {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+@media (max-width: 1100px) {
+  .heading h2 br {
+    @apply hidden;
+  }
+  .heading h2 {
+    @apply text-[clamp(34px,7vw,44px)] leading-[1.25];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .revealGroup > * {
+    transition: none;
+  }
+}

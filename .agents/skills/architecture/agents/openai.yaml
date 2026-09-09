@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCUBE 구조와 경로"
+  short_description: "OCUBE 프로젝트 구조와 정적 경로 규칙 적용"
+  default_prompt: "$architecture Skill을 사용해 OCUBE 프로젝트 구조나 경로를 변경해 주세요."

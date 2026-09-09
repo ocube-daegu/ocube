@@ -1,0 +1,402 @@
+@reference "../../app/globals.css";
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.sectionHeading > p:last-child:not(.eyebrow) {
+  margin: 25px 0 0;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.whatWeDo {
+  height: 4740px;
+  background: #f8f9fc;
+}
+
+.whatGrid {
+  grid-template-columns: 487px 715px;
+  gap: 78px;
+}
+
+.whatIntro .eyebrow {
+  margin-bottom: 16px;
+}
+
+.whatIntro h2 {
+  max-width: 487px;
+}
+
+.sectionDescription {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.stepProgress span {
+  width: 50px;
+  height: 4px;
+  transition: background-color 220ms ease;
+}
+
+.stepList {
+  gap: 30px;
+}
+
+.stepCard {
+  height: 719px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgb(27 45 84 / 7%);
+}
+
+.stepCard:nth-child(5) {
+  height: 695px;
+}
+
+.stepImage {
+  height: 370px;
+}
+
+.stepImage img {
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: normal;
+}
+
+.stepCopy {
+  padding-top: 30px;
+}
+
+.stepCard h3 {
+  line-height: 1.25;
+}
+
+.stepDescription {
+  margin: 18px 0 48px;
+  font-size: 18px;
+  line-height: 1.333;
+}
+
+.stepDetails {
+  display: grid;
+  gap: 12px;
+}
+
+.stepDetails > div {
+  gap: 8px;
+  font-size: 18px;
+  line-height: 1.333;
+  letter-spacing: -0.01em;
+}
+
+.stepDetails dt {
+  font-weight: 500;
+}
+
+.stepDetails dd {
+  color: #222b3a;
+}
+
+.applications {
+  height: 1101px;
+  margin-top: -24px;
+  padding: 150px 0;
+  background: #f5f6f9;
+}
+
+.applicationGrid {
+  width: min(1280px, calc(100% - 80px));
+  margin: 80px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 264px);
+  gap: 18px;
+}
+
+.applicationCard {
+  min-width: 0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard:nth-child(3) {
+  transition-delay: 160ms;
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard:nth-child(4) {
+  transition-delay: 240ms;
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard:nth-child(5) {
+  transition-delay: 320ms;
+}
+
+.applicationGrid[data-reveal-ready="true"] .applicationCard:nth-child(6) {
+  transition-delay: 400ms;
+}
+
+.applicationGrid[data-reveal-ready="true"][data-revealed="true"] .applicationCard {
+  opacity: 1;
+  transform: none;
+}
+
+.applicationTitle {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.applicationTitle img {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  object-fit: contain;
+}
+
+.applicationTitle h3 {
+  margin: 0;
+  color: #222;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.applicationCard p {
+  margin: 0;
+  color: #615d59;
+  font-size: 18px;
+  line-height: 1.333;
+  letter-spacing: -0.01em;
+}
+
+.clients {
+  height: 737px;
+  padding: 150px 0;
+  background: #fafbfd;
+}
+
+.logoMarquee {
+  gap: 24px;
+  margin-top: 80px;
+}
+
+.logoTrack {
+  --business-logo-duration: 102s;
+  --business-logo-half-gap: 12px;
+
+  gap: 24px;
+}
+
+.logoTrackReverse {
+  --business-logo-duration: 114s;
+
+  animation-delay: -57s;
+}
+
+.logoCard {
+  height: 120px;
+  border: 1px solid #f0f2f6;
+}
+
+.logoCard img {
+  width: 180px;
+  height: 64px;
+}
+
+/* Figma typography QA */
+.eyebrow {
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.stepDescription {
+  letter-spacing: -0.01em;
+}
+.applicationTitle h3 {
+  width: fit-content;
+  letter-spacing: 0;
+  text-align: center;
+}
+@media (max-width: 1380px) {
+  .whatWeDo {
+    height: auto;
+  }
+
+  .whatGrid {
+    grid-template-columns: minmax(320px, 0.7fr) minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .stepCard,
+  .stepCard:nth-child(n) {
+    height: auto;
+    min-height: 695px;
+  }
+
+  .stepImage {
+    height: auto;
+    aspect-ratio: 655 / 370;
+  }
+
+  .stepImage img {
+    height: 100%;
+  }
+
+  .stepDetails > div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .applications {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1100px) {
+  .whatWeDo,
+  .applications,
+  .clients {
+    height: auto;
+    padding: 100px 0;
+  }
+
+  .sectionHeading,
+  .whatGrid,
+  .applicationGrid {
+    width: min(100% - 40px, 700px);
+  }
+
+  .whatWeDo {
+    padding-bottom: 60px;
+  }
+
+  .applications {
+    padding-top: 60px;
+  }
+
+  .whatIntro {
+    margin-bottom: 56px;
+  }
+
+  .stepList {
+    gap: 24px;
+  }
+
+  .stepCard,
+  .stepCard:nth-child(n) {
+    min-height: 0;
+    padding: 32px;
+  }
+
+  .stepImage {
+    display: none;
+  }
+
+  .stepCopy {
+    padding-top: 0;
+  }
+
+  .applicationGrid {
+    margin-top: 56px;
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    gap: 18px;
+  }
+
+  .applicationCard {
+    min-height: 0;
+    justify-content: flex-start;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .applicationCard p {
+    margin-left: 56px;
+  }
+}
+
+@media (max-width: 600px) {
+  .whatWeDo,
+  .applications,
+  .clients {
+    padding: 80px 0;
+  }
+
+  .sectionHeading,
+  .whatGrid,
+  .applicationGrid {
+    width: calc(100% - 32px);
+  }
+
+  .whatWeDo {
+    padding-bottom: 40px;
+  }
+
+  .applications {
+    padding-top: 40px;
+  }
+
+  .stepCard,
+  .stepCard:nth-child(n) {
+    padding: 24px;
+  }
+
+  .stepDescription {
+    margin: 14px 0 32px;
+  }
+
+  .applicationGrid {
+    margin-top: 44px;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .applicationCard {
+    min-height: 0;
+    padding: 24px;
+    justify-content: flex-start;
+  }
+
+  .applicationTitle {
+    gap: 16px;
+  }
+
+  .applicationTitle h3 {
+    font-size: 21px;
+  }
+
+  .applicationCard p {
+    margin-top: 24px;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .applicationGrid[data-reveal-ready="true"] .applicationCard {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

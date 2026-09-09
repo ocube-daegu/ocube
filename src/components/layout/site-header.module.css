@@ -1,0 +1,329 @@
+@reference "../../app/globals.css";
+.skipLink {
+  @apply bg-brand fixed top-0 -left-[9999px] z-[200] rounded-br-xl px-4 py-2.5 text-white focus:left-0;
+}
+.header {
+  @apply fixed inset-x-0 top-0 isolate z-[120] h-[86px] border-b border-transparent bg-white/15 text-white backdrop-blur-[5px] transition duration-300 max-[1320px]:h-16 max-[1320px]:border-transparent max-[1320px]:bg-transparent max-[1320px]:text-white max-[1320px]:backdrop-blur-none;
+}
+.introBackdropLayer {
+  @apply pointer-events-none absolute inset-0 -z-[1] bg-black/25 backdrop-blur-[8px];
+  animation: header-intro-backdrop 360ms cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.solid .introBackdropLayer,
+.light .introBackdropLayer,
+.mobileHeaderOpen .introBackdropLayer {
+  @apply opacity-0;
+  animation: none;
+}
+.hidden {
+  @apply -translate-y-full;
+}
+.solid,
+.light {
+  @apply border-black/10 bg-white/95 text-[#111827] shadow-[0_18px_38px_rgba(14,22,38,.06)] backdrop-blur-xl;
+}
+.mobileHeaderOpen {
+  @apply text-body border-black/10 bg-white/95 shadow-none backdrop-blur-xl;
+}
+.mobileHeaderOpen .logo img {
+  @apply filter-none;
+}
+.mobileHeaderOpen .inner {
+  @apply max-w-[800px];
+}
+.mobileHeaderOpen .mobileToggle {
+  @apply text-body hover:text-brand rounded-none hover:bg-transparent;
+}
+.inner {
+  @apply mx-auto flex h-[86px] w-full max-w-[1360px] items-center gap-5 px-5 max-[1320px]:h-16 max-[1320px]:max-w-[800px] max-[1320px]:px-4 min-[1321px]:px-10;
+}
+.logo {
+  @apply relative z-[2] shrink-0;
+}
+.logo img {
+  @apply block h-10 w-auto brightness-0 invert transition max-[1320px]:h-[30px];
+}
+.solid .logo img,
+.light .logo img {
+  @apply filter-none;
+}
+.desktopNavigation {
+  @apply absolute top-1/2 left-1/2 grid w-[min(620px,calc(100vw-420px))] -translate-x-1/2 -translate-y-1/2 grid-cols-4 transition-[width] duration-300 ease-out max-[1320px]:hidden;
+}
+.desktopNavigationExpanded {
+  @apply w-[min(720px,calc(100vw-420px))];
+}
+.desktopNavigation button {
+  @apply relative min-w-[116px] justify-self-center rounded-xl border-0 bg-transparent px-4 py-2.5 text-[18px] font-semibold whitespace-nowrap text-inherit;
+}
+.desktopNavigation button::after {
+  @apply bg-brand absolute right-4 -bottom-1.5 left-4 h-0.5 scale-x-0 rounded-sm transition-transform content-[''];
+}
+.desktopNavigation button:hover::after,
+.desktopNavigation button:focus-visible::after,
+.desktopNavigation .activeTrigger::after {
+  @apply scale-x-100;
+}
+.solid .desktopNavigation .activeTrigger {
+  @apply text-[#0a5cbf];
+}
+.actions {
+  @apply ml-auto flex items-center gap-1 max-[1320px]:hidden;
+}
+.locale,
+.activeLocale {
+  @apply grid h-[27px] min-w-11 place-items-center rounded-full px-3 text-[13px] transition-[background-color,color,box-shadow,opacity] duration-200;
+}
+.locale {
+  @apply bg-white/15 font-medium tracking-[0.26px] opacity-65;
+}
+.solid .locale,
+.light .locale {
+  @apply bg-black/5 text-[#6b7280];
+}
+.activeLocale {
+  @apply bg-white font-semibold tracking-[0.26px] text-[#07101f];
+}
+.solid .activeLocale,
+.light .activeLocale {
+  @apply bg-[#07101f] text-white;
+}
+.actions > a:not(.contact):hover,
+.actions > a:not(.contact):focus-visible {
+  @apply bg-[#174fc8] text-white opacity-100 shadow-[0_4px_12px_rgba(23,79,200,.2)];
+}
+.actions > a:not(.contact):focus-visible {
+  @apply outline-2 outline-offset-2 outline-current;
+}
+
+.contact {
+  @apply bg-brand ml-3 min-w-[141px] rounded-full px-[22px] py-2.5 text-center text-[18px] font-semibold text-white transition-[background-color,box-shadow,transform] duration-200;
+}
+.contact:hover,
+.contact:focus-visible {
+  @apply -translate-y-0.5 bg-[#174fc8] shadow-[0_8px_20px_rgba(23,79,200,.28)];
+}
+.contact:focus-visible {
+  @apply outline-2 outline-offset-3 outline-[#2962e7];
+}
+
+.mobileToggle {
+  @apply ml-auto hidden min-h-11 min-w-11 place-items-center rounded-none border-0 bg-transparent text-white transition hover:bg-transparent hover:text-white/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current max-[1320px]:grid;
+}
+.solid .mobileToggle {
+  @apply text-body hover:text-brand hover:bg-transparent;
+}
+.menuIcon {
+  @apply relative block h-[18px] w-6;
+}
+.menuIcon span {
+  @apply absolute left-0 block h-0.5 w-full rounded-full bg-current transition-[top,transform,opacity] duration-300;
+}
+.menuIcon span:nth-child(1) {
+  @apply top-0;
+}
+.menuIcon span:nth-child(2) {
+  @apply top-2;
+}
+.menuIcon span:nth-child(3) {
+  @apply top-4;
+}
+.menuIconOpen span:nth-child(1) {
+  @apply top-2 rotate-45;
+}
+.menuIconOpen span:nth-child(2) {
+  @apply opacity-0;
+}
+.menuIconOpen span:nth-child(3) {
+  @apply top-2 -rotate-45;
+}
+.megaMenu {
+  @apply pointer-events-none absolute inset-x-0 top-[86px] max-h-0 overflow-hidden border-b border-black/10 bg-white/98 opacity-0 shadow-[0_22px_40px_rgba(14,22,38,.08)] transition-[max-height,opacity] duration-300 max-[1320px]:hidden;
+}
+.megaOpen {
+  @apply pointer-events-auto max-h-[380px] opacity-100;
+}
+.megaGrid {
+  @apply mx-auto grid max-w-[720px] grid-cols-4 pt-3.5 pb-[22px];
+}
+.megaGrid > div {
+  @apply flex flex-col items-center;
+}
+.megaGrid a {
+  @apply py-2 text-center text-[16px] leading-[24px] font-normal tracking-[0] whitespace-nowrap text-[#111827] hover:text-[#0a5cbf];
+}
+.megaGrid .activeSubmenu {
+  @apply font-bold text-[#0a5cbf];
+}
+.mobileNavigation {
+  @apply text-body fixed inset-0 z-[115] hidden h-dvh scroll-pt-16 overflow-y-auto bg-white px-4 pt-[calc(64px+1.5rem)] pb-7;
+  background:
+    radial-gradient(
+      circle at 8% 44%,
+      color-mix(in srgb, var(--color-brand) 18%, transparent),
+      transparent 42%
+    ),
+    linear-gradient(
+      145deg,
+      white 0%,
+      color-mix(in srgb, var(--color-brand) 7%, white) 58%,
+      white 100%
+    );
+}
+.mobileOpen {
+  @apply block;
+  animation: mobile-menu-in 0.24s ease-out both;
+}
+.mobileNavigationInner {
+  @apply mx-auto flex min-h-full w-full max-w-[768px] flex-col;
+}
+.mobileLocales {
+  @apply mb-[clamp(28px,5vh,46px)] ml-auto flex w-max items-center;
+}
+.mobileLocales a {
+  @apply text-body/45 hover:text-body relative grid min-h-10 min-w-10 place-items-center px-2 text-[13px] font-medium tracking-[.08em] transition-colors;
+}
+.mobileLocales a + a::before {
+  @apply bg-body/20 absolute top-1/2 left-0 h-3 w-px -translate-y-1/2 content-[''];
+}
+.mobileLocales a[aria-current="page"] {
+  @apply text-brand;
+}
+.mobileLocales a[aria-current="page"]::after {
+  @apply bg-brand absolute right-2 bottom-1.5 left-2 h-px content-[''];
+}
+.mobileMenuList {
+  @apply grid;
+}
+.mobileGroup {
+  @apply border-body/10 border-b;
+}
+.mobileGroup > button {
+  @apply text-body hover:text-brand focus-visible:text-brand focus-visible:outline-brand grid min-h-[clamp(70px,9vh,88px)] w-full grid-cols-[minmax(0,1fr)_32px] items-center border-0 bg-transparent p-0 text-left text-[clamp(34px,7vw,50px)] leading-[1.02] font-medium tracking-[-.045em] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-[-2px];
+}
+.mobileGroup > button[aria-expanded="true"] {
+  @apply text-brand;
+}
+.mobileChevron {
+  @apply text-body/45 grid size-8 place-items-center justify-self-end transition-transform duration-200;
+}
+.mobileChevron svg {
+  @apply size-5;
+}
+.mobileChevron path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mobileGroup > button[aria-expanded="true"] .mobileChevron {
+  @apply text-brand rotate-180;
+}
+.mobileLinks {
+  @apply mb-5 grid pl-[clamp(18px,4vw,36px)] min-[600px]:grid-cols-2 min-[600px]:gap-x-8;
+  animation: mobile-links-in 0.22s ease-out both;
+}
+.mobileLinks a {
+  @apply border-body/10 text-body hover:text-brand focus-visible:text-brand focus-visible:outline-brand relative flex min-h-[62px] flex-col justify-center border-b py-3 pr-8 text-[16px] leading-[1.35] font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-[-2px];
+}
+.mobileLinks a::after {
+  @apply text-brand absolute top-1/2 right-0 -translate-y-1/2 text-[14px] font-normal content-['↗'];
+}
+.mobileLinks small {
+  @apply text-body/55 mt-1 block text-xs leading-[1.45] font-normal break-keep;
+}
+.mobileContact {
+  @apply border-body/15 text-body hover:text-brand focus-visible:text-brand focus-visible:outline-brand mt-auto flex min-h-[84px] items-center justify-between border-t pt-5 pr-1 text-[clamp(24px,5vw,32px)] leading-none font-semibold tracking-[-.03em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px];
+}
+.mobileContact span {
+  @apply text-[24px] font-normal transition-transform;
+}
+.mobileContact:hover span {
+  @apply translate-x-1;
+}
+@keyframes mobile-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes header-intro-backdrop {
+  0%,
+  66% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes mobile-links-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 520px) {
+  .mobileNavigation {
+    @apply pt-[calc(64px+1rem)] pb-5;
+  }
+}
+@media (max-width: 1320px) {
+  .header.solid {
+    @apply bg-body/80 border-transparent text-white shadow-none backdrop-blur-xl;
+  }
+  .header.solid .logo img {
+    @apply brightness-0 invert;
+  }
+  .header.solid .mobileToggle {
+    @apply text-white hover:bg-transparent hover:text-white/70;
+  }
+  .header.light {
+    @apply border-black/10 bg-white/95 text-[#111827] shadow-[0_18px_38px_rgba(14,22,38,.06)] backdrop-blur-xl;
+  }
+  .header.light .logo img {
+    @apply filter-none;
+  }
+  .header.light .mobileToggle {
+    @apply text-body hover:text-brand;
+  }
+  .header.mobileHeaderOpen {
+    @apply border-black/10 bg-white/95 backdrop-blur-xl;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .introBackdropLayer {
+    @apply hidden;
+    animation: none;
+  }
+  .mobileOpen,
+  .mobileLinks {
+    animation: none;
+  }
+  .mobileChevron,
+  .mobileContact,
+  .mobileContact span,
+  .contact {
+    transition: none;
+  }
+  .contact:hover,
+  .contact:focus-visible {
+    transform: none;
+  }
+}
+.megaGrid a[href$="/solution-evcp"] {
+  letter-spacing: -0.01em;
+}
+@media (min-width: 1321px) {
+  .mobileNavigation {
+    @apply hidden;
+  }
+}

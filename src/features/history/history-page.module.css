@@ -1,0 +1,203 @@
+@reference "../../app/globals.css";
+
+.page {
+  @apply bg-white;
+}
+
+.history {
+  @apply px-5 py-[150px];
+}
+
+.historyInner {
+  @apply mx-auto w-full max-w-[1280px];
+}
+
+.timeline {
+  @apply mt-20 flex flex-col;
+}
+
+.timelineRow {
+  @apply grid w-full grid-cols-[560px_615.668px] items-start justify-between;
+}
+
+.timelineRow:not(:last-child)::after {
+  content: "";
+  @apply col-[1/-1] h-[150px];
+}
+
+.timelineRow:first-child::after {
+  @apply h-[70px];
+}
+
+.periodOverview {
+  @apply sticky top-[104px] mb-20 flex w-[560px] flex-col gap-5 self-start;
+}
+
+.periodOverview > h3 {
+  @apply m-0 text-[48px] leading-[60px] font-bold tracking-[-.96px] text-black;
+}
+
+.periodOverview > h3 span {
+  @apply ml-2 text-[32px] font-semibold tracking-[-.64px] text-[#615d59];
+}
+
+.periodCard {
+  @apply flex w-full flex-col items-start gap-[18px] bg-[#f5f6f9] p-8;
+}
+
+.periodCard h4 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.periodCard p {
+  @apply max-w-[441px] text-[18px] leading-6 tracking-[-.18px] whitespace-pre-line text-[#615d59];
+}
+
+.milestones {
+  @apply grid h-full w-[615.668px] grid-cols-[30px_minmax(0,1fr)] items-stretch gap-[72px];
+}
+
+.timelineAxis {
+  @apply relative flex h-full min-h-[156px] w-[30px] justify-center;
+}
+
+.timelineAxis::after {
+  content: "";
+  @apply absolute top-[54px] bottom-0 left-1/2 z-[1] w-[2px] -translate-x-1/2;
+  background-image:
+    linear-gradient(#2962e7, #2962e7),
+    linear-gradient(
+      to right,
+      transparent 0,
+      transparent 0.5px,
+      #d7deea 0.5px,
+      #d7deea 1.5px,
+      transparent 1.5px,
+      transparent 2px
+    );
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size:
+    100% var(--timeline-progress, 0%),
+    100% 100%;
+}
+
+.timelineAxis img {
+  @apply relative z-[2] mt-0 size-[30px];
+}
+
+.milestones ul {
+  @apply flex list-none flex-col justify-center gap-[30px];
+}
+
+.milestones li {
+  @apply text-left text-[20px] leading-8 tracking-[-.4px] text-black;
+}
+
+.milestones strong {
+  @apply font-semibold;
+}
+
+@media (max-width: 1100px) {
+  .history {
+    @apply py-[100px];
+  }
+
+  .timeline {
+    @apply gap-[100px];
+  }
+
+  .timelineRow {
+    @apply grid-cols-1 gap-10;
+  }
+
+  .timelineRow::after {
+    @apply hidden;
+  }
+
+  .periodOverview {
+    @apply static mb-0 w-full;
+  }
+
+  .periodOverview > h3 {
+    @apply text-[36px] leading-[46px] tracking-[-.72px];
+  }
+
+  .periodOverview > h3 span {
+    @apply text-[26px] tracking-[-.52px];
+  }
+
+  .periodCard p {
+    @apply max-w-none;
+  }
+
+  .milestones {
+    @apply w-full grid-cols-[30px_minmax(0,1fr)] gap-8;
+  }
+
+  .milestones li {
+    @apply text-[18px] leading-7;
+  }
+}
+
+@media (max-width: 640px) {
+  .history {
+    @apply px-5 py-20;
+  }
+
+  .timeline {
+    @apply mt-12;
+  }
+
+  .timeline {
+    @apply gap-20;
+  }
+
+  .timelineRow {
+    @apply gap-8;
+  }
+
+  .periodOverview > h3 {
+    @apply text-[32px] leading-10 tracking-[-.64px];
+  }
+
+  .periodOverview > h3 span {
+    @apply text-[22px] tracking-[-.44px];
+  }
+
+  .periodCard {
+    @apply p-6;
+  }
+
+  .periodCard h4 {
+    @apply text-[21px] leading-7;
+  }
+
+  .periodCard p {
+    @apply text-[16px] leading-6;
+  }
+
+  .milestones {
+    @apply grid-cols-[24px_minmax(0,1fr)] gap-4;
+  }
+
+  .timelineAxis {
+    @apply min-h-[112px] w-6;
+  }
+
+  .timelineAxis img {
+    @apply size-6;
+  }
+
+  .timelineAxis::after {
+    @apply top-12;
+  }
+
+  .milestones ul {
+    @apply gap-4;
+  }
+
+  .milestones li {
+    @apply text-[16px] leading-6 tracking-[-.2px];
+  }
+}

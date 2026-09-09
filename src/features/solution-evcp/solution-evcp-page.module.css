@@ -1,0 +1,568 @@
+@reference "../../app/globals.css";
+
+.page {
+  background: #fafbfe;
+}
+
+.intro,
+.overview,
+.architecture,
+.fit {
+  @apply px-5;
+}
+
+.intro,
+.reference {
+  @apply bg-white;
+}
+
+.overview {
+  height: 977px;
+  background: #f5f6f9;
+}
+
+.sectionHeading {
+  max-width: 855px;
+}
+
+.sectionHeading h2 {
+  letter-spacing: -0.96px;
+}
+
+.headingDescription {
+  letter-spacing: -0.4px;
+}
+
+.headingLine {
+  white-space: nowrap;
+}
+
+.dashboard {
+  @apply mt-[80px];
+  height: 735px;
+}
+
+.overviewGrid article {
+  @apply bg-white;
+}
+
+.overviewIcon img {
+  width: 56px;
+  height: 56px;
+}
+
+.operations {
+  min-height: 2502px;
+  @apply px-5;
+}
+
+.operationsInner {
+  @apply mx-auto flex w-full max-w-[1280px] items-start justify-between gap-[98px] py-[150px];
+}
+
+.operationsLead {
+  @apply sticky top-[150px] w-[467px] shrink-0;
+}
+
+.operationsLead .sectionHeading {
+  @apply w-[427px];
+}
+
+.operationsLead .headingDescription {
+  @apply mt-[50px] w-[404px];
+}
+
+.operationsProgress {
+  @apply mt-[50px] flex gap-[8px];
+}
+
+.operationsProgress span {
+  @apply h-[4px] w-[50px] rounded-full bg-[#e7e7e7];
+  transition: background-color 250ms ease;
+}
+
+.operationsProgress .progressActive {
+  @apply bg-[#2962e7];
+}
+
+.operationsList {
+  @apply flex w-[715px] shrink-0 flex-col gap-[30px];
+}
+
+.operationsList article {
+  @apply h-[422px] rounded-[8px] bg-white p-[48px];
+}
+
+.operationsList article:nth-child(2) {
+  height: 394px;
+}
+
+.operationCopy > span {
+  @apply inline-flex rounded-full bg-[#f5f6f9] px-[12px] py-[8px] text-[12px] leading-[14px] tracking-[-0.12px] text-[#615d59];
+}
+
+.operationCopy h3 {
+  @apply mt-[16px] text-[30px] leading-[36px] font-bold text-[#222];
+}
+
+.operationCopy p {
+  @apply mt-[18px] text-[18px] leading-[28px] tracking-[-0.18px] text-[#222];
+}
+
+.operationsList dl {
+  @apply mt-[36px] border-t border-[#d9dee9] pt-[36px];
+}
+
+.operationsList dl div {
+  @apply flex gap-[8px] text-[18px] leading-[24px] tracking-[-0.18px];
+}
+
+.operationsList dl div + div {
+  @apply mt-[12px];
+}
+
+.operationsList dt {
+  @apply shrink-0 font-medium text-[#2861e6];
+}
+
+.operationsList dd {
+  @apply text-black;
+}
+
+.architecture {
+  height: 806px;
+  background: #2962e7;
+}
+
+.architectureGrid {
+  @apply mx-auto mt-[80px] grid w-full max-w-[1280px] grid-cols-4 gap-[24px];
+}
+
+.architectureGrid article {
+  @apply flex h-[191px] flex-col items-center justify-center rounded-[12px] bg-white px-[24px] text-center;
+}
+
+.architectureGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#2962e7];
+}
+
+.architectureGrid p {
+  @apply mt-[18px] h-[48px] text-[18px] leading-[24px] tracking-[-0.18px] text-[#222];
+}
+
+.reference {
+  height: 1111px;
+  @apply px-5 py-[150px] text-center;
+}
+
+.reference > h2 {
+  @apply text-[48px] leading-[60px] font-bold tracking-[-0.96px] text-black;
+}
+
+.referenceGroups {
+  @apply w-full;
+}
+
+.statsGrid {
+  @apply mx-auto mt-[80px] grid w-full max-w-[1280px] grid-cols-4 gap-[24px];
+}
+
+.statsGrid article {
+  @apply flex h-[191px] flex-col items-center justify-center rounded-[12px] bg-[#2962e7] px-[24px] text-white;
+}
+
+.statsGrid strong {
+  @apply text-[24px] leading-[29px] font-bold;
+}
+
+.statsGrid p {
+  @apply mt-[18px] flex min-h-[48px] items-end justify-center text-[18px] leading-[24px] tracking-[-0.18px];
+}
+
+.caseGrid {
+  @apply mx-auto mt-[30px] grid w-full max-w-[1280px] grid-cols-2 gap-[30px] text-left;
+}
+
+.caseGrid article {
+  @apply h-[310px] rounded-[8px] bg-[#f5f6f9] p-[40px];
+}
+
+.caseGrid article > span {
+  @apply text-[18px] leading-[21px] font-medium text-[#2962e7];
+}
+
+.caseGrid h3 {
+  @apply mt-[12px] text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.caseGrid dl {
+  @apply mt-[40px];
+}
+
+:global(html[lang="en"]) .caseGrid dl {
+  @apply mt-[12px];
+}
+
+.caseGrid dl div {
+  @apply block text-[18px] leading-[32px] tracking-[-0.18px] text-[#615d59];
+}
+
+.caseGrid dt {
+  @apply inline font-normal text-[#615d59];
+}
+
+.caseGrid dt::after {
+  content: "\00a0-\00a0";
+}
+
+.caseGrid dd {
+  @apply inline;
+}
+
+.caseGrid article:nth-child(2) dd {
+  @apply block pt-[64px];
+}
+
+:global(html[lang="en"]) .caseGrid article:nth-child(2) dd {
+  @apply pt-0;
+}
+
+.referenceLink {
+  @apply mx-auto mt-[80px] inline-flex h-[60px] items-center justify-center gap-[8px] rounded-full border-2 border-[#111] px-[30px] text-[18px] leading-[21px] font-semibold text-black transition-colors;
+}
+
+.referenceLink:hover,
+.referenceLink:focus-visible {
+  @apply bg-[#111] text-white;
+}
+
+.fit {
+  height: 943px;
+  background: #e7f0fc;
+}
+
+.fitGrid {
+  @apply mx-auto mt-[100px] h-[368px] w-full max-w-[1280px] gap-y-[30px];
+}
+
+.fitIcon img {
+  width: 56px;
+  height: 56px;
+}
+
+@media (min-width: 1101px) {
+  .page + :global(footer) > div {
+    padding-top: 150px;
+    padding-bottom: 104px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .intro,
+  .overview,
+  .architecture,
+  .reference,
+  .fit {
+    height: auto;
+    min-height: 0;
+    padding-block: 120px;
+  }
+
+  .operations {
+    min-height: 0;
+  }
+
+  .dashboard {
+    height: auto;
+  }
+
+  .operationsInner {
+    @apply block py-[120px];
+  }
+
+  .operationsLead {
+    @apply static w-full;
+  }
+
+  .operationsLead .sectionHeading,
+  .operationsLead .headingDescription,
+  .operationsList {
+    @apply w-full;
+  }
+
+  .operationsProgress {
+    display: none;
+  }
+
+  .operationsList {
+    @apply mt-[72px];
+  }
+
+  .operationsList article,
+  .operationsList article:nth-child(2) {
+    height: auto;
+    min-height: 0;
+  }
+
+  .architectureGrid,
+  .statsGrid {
+    @apply grid-cols-2;
+  }
+}
+
+@media (max-width: 1100px) {
+  .intro,
+  .overview,
+  .architecture,
+  .fit,
+  .operations,
+  .reference {
+    @apply h-auto min-h-0 px-[20px] py-[88px];
+  }
+
+  .dashboard,
+  .overviewGrid,
+  .architectureGrid,
+  .statsGrid,
+  .fitGrid {
+    @apply mt-[48px];
+  }
+
+  .dashboard {
+    height: auto;
+  }
+
+  .headingLine {
+    white-space: normal;
+  }
+
+  .overviewIcon img,
+  .fitIcon img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .operationsInner {
+    @apply p-0;
+  }
+
+  .operationsList {
+    @apply mt-[48px] gap-[20px];
+  }
+
+  .operationsList article,
+  .operationsList article:nth-child(2) {
+    @apply h-auto min-h-[360px] p-[28px_24px];
+  }
+
+  .operationsList dl div {
+    @apply flex-col gap-[2px] text-[16px];
+  }
+
+  .operationCopy,
+  .operationCopy h3,
+  .operationCopy p,
+  .operationsList dl,
+  .operationsList dt,
+  .operationsList dd {
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .operationCopy p > span {
+    display: inline;
+  }
+
+  .caseGrid,
+  .fitGrid {
+    @apply h-auto grid-cols-1;
+  }
+
+  .architectureGrid,
+  .statsGrid {
+    @apply h-auto grid-cols-2;
+  }
+
+  .fitGrid article > span:first-child {
+    display: none;
+  }
+
+  .reference > h2 {
+    @apply text-[34px] leading-[44px] tracking-[-0.68px];
+  }
+
+  .caseGrid article {
+    @apply h-auto min-h-0 p-[24px];
+  }
+
+  .fitGrid article > div,
+  .fitGrid h3 {
+    width: 100%;
+    text-align: left;
+  }
+
+  .architectureGrid p span {
+    @apply inline;
+  }
+
+  .caseGrid dl {
+    @apply mt-[32px];
+  }
+
+  .caseGrid article:nth-child(2) dd {
+    @apply pt-0;
+  }
+
+  .referenceLink {
+    @apply mt-[48px];
+  }
+}
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .headingDescription {
+    @apply h-auto;
+    text-wrap: pretty;
+  }
+
+  :global(html[lang="en"]) .overview .headingDescription {
+    @apply mx-auto max-w-[855px] text-center;
+  }
+
+  :global(html[lang="en"]) .headingDescription span {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  :global(html[lang="en"]) .operationsLead .sectionHeading h2 {
+    text-wrap: balance;
+  }
+
+  :global(html[lang="en"]) .operationsLead .sectionHeading h2 .headingLine {
+    white-space: normal;
+  }
+
+  :global(html[lang="en"]) .architectureGrid h3 {
+    @apply flex min-h-[58px] items-end justify-center;
+  }
+
+  :global(html[lang="en"]) .architectureGrid p {
+    @apply flex h-[72px] flex-col justify-end;
+  }
+
+  :global(html[lang="en"]) .caseGrid {
+    @apply items-stretch;
+  }
+
+  :global(html[lang="en"]) .caseGrid article {
+    @apply h-auto pb-[40px];
+  }
+
+  :global(html[lang="en"]) .caseGrid article:nth-child(2) dl {
+    @apply mt-[40px];
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .caseGrid article > span,
+  .caseGrid h3 {
+    width: fit-content;
+    text-align: center;
+  }
+}
+@media (max-width: 600px) {
+  .intro,
+  .overview,
+  .operations,
+  .architecture,
+  .reference,
+  .fit {
+    @apply py-[64px];
+  }
+
+  .operationsList,
+  .architectureGrid,
+  .statsGrid,
+  .caseGrid,
+  .fitGrid {
+    @apply gap-[12px];
+  }
+
+  .fitGrid article {
+    @apply min-h-0 gap-0 p-[20px];
+  }
+
+  .fitGrid article > span:first-child {
+    display: none;
+  }
+
+  .operationsList article,
+  .operationsList article:nth-child(2) {
+    @apply min-h-0 p-[20px];
+  }
+
+  .operationCopy h3 {
+    @apply text-[24px] leading-[31px];
+  }
+
+  .operationCopy p {
+    @apply mt-[12px] text-[15px] leading-[24px];
+  }
+
+  .operationsList dl {
+    @apply mt-[24px] pt-[24px];
+  }
+
+  .operationsList dl div {
+    @apply text-[15px] leading-[22px];
+  }
+
+  .architectureGrid,
+  .statsGrid {
+    @apply grid-cols-2 gap-[12px];
+  }
+
+  .architectureGrid article,
+  .statsGrid article {
+    @apply h-auto min-h-[172px] px-[16px] py-[20px];
+  }
+
+  .architectureGrid h3,
+  .statsGrid strong {
+    @apply text-[20px] leading-[26px];
+  }
+
+  .architectureGrid p,
+  .statsGrid p {
+    @apply mt-[10px] h-auto min-h-0 text-[14px] leading-[20px];
+  }
+
+  .reference > h2 {
+    @apply text-[32px] leading-[41px];
+  }
+
+  .caseGrid article {
+    @apply min-h-0 p-[20px];
+  }
+
+  .caseGrid article > span {
+    @apply text-[15px] leading-[20px];
+  }
+
+  .caseGrid h3 {
+    @apply mt-[8px] text-[20px] leading-[26px];
+  }
+
+  .caseGrid dl {
+    @apply mt-[24px];
+  }
+
+  .caseGrid dl div {
+    @apply text-[15px] leading-[24px];
+  }
+
+  .referenceLink {
+    @apply mt-[40px] h-[52px] px-[24px] text-[16px] leading-[20px];
+  }
+}

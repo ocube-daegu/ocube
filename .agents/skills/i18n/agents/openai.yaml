@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCUBE 다국어"
+  short_description: "OCUBE 한국어·영어 콘텐츠와 다국어 규칙 적용"
+  default_prompt: "$i18n Skill을 사용해 OCUBE 한국어·영어 콘텐츠를 변경해 주세요."

@@ -1,0 +1,346 @@
+@reference "../../app/globals.css";
+
+.hero {
+  @apply relative bg-white;
+  --subpage-hero-height: 1080px;
+  height: var(--subpage-hero-height);
+}
+
+.business {
+  --subpage-hero-height: min(1080px, 100svh);
+}
+
+.stage {
+  @apply sticky top-0 overflow-hidden;
+  height: var(--subpage-hero-height);
+}
+
+.intro {
+  @apply absolute inset-0 z-[2] flex flex-col items-center justify-center px-10 text-center;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 160ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    transform 160ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    visibility 0s linear 160ms;
+}
+
+.intro p,
+.content > p {
+  @apply m-0 font-semibold text-[#2962e7];
+  letter-spacing: 0;
+}
+
+.intro p {
+  @apply mb-[28px] text-[24px] leading-[1.4];
+}
+
+.intro h1 {
+  @apply m-0 flex flex-col text-[64px] leading-[1.28125] font-bold;
+  letter-spacing: -0.02em;
+}
+
+.visual {
+  @apply absolute left-1/2 z-[3] overflow-hidden bg-[#081225];
+  isolation: isolate;
+  bottom: -188px;
+  width: min(960px, 75vw);
+  height: 45vh;
+  border-radius: 24px 24px 0 0;
+  transform: translateX(-50%);
+  transition:
+    width 280ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    height 280ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    bottom 280ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    border-radius 280ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: width, height, bottom, border-radius;
+}
+
+.media {
+  @apply absolute inset-0 z-0 block;
+}
+
+.media > img {
+  @apply object-cover;
+}
+
+.mediaVideo {
+  @apply absolute inset-0 z-0 h-full w-full object-cover;
+}
+
+.business .media > img,
+.business .mediaVideo {
+  object-position: center 52%;
+}
+
+.overlay,
+.dark25 .overlay,
+.dark40 .overlay,
+.dark45 .overlay,
+.dark50 .overlay {
+  @apply pointer-events-none absolute inset-0 z-[1];
+  background: rgb(0 0 0 / 35%);
+}
+
+.content {
+  @apply invisible absolute inset-0 z-[2] flex flex-col items-center justify-center px-10 text-center text-white opacity-0;
+  transform: translateY(50px);
+  transition:
+    opacity 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94) 80ms,
+    transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94) 80ms,
+    visibility 0s linear 80ms;
+}
+
+.content > p {
+  @apply mb-[28px] text-[24px] leading-[1.4] text-white;
+}
+
+.content h2 {
+  @apply m-0 flex flex-col text-[64px] leading-[1.28125] font-bold;
+  letter-spacing: -0.02em;
+}
+
+.content small {
+  @apply mt-[30px] block max-w-[1280px] text-[24px] leading-[34px] whitespace-pre-line text-white;
+  text-wrap: balance;
+}
+
+.introSubtitle,
+.contentSubtitle {
+  @apply mt-6 block text-[28px] leading-[1.4] font-bold whitespace-pre-line;
+}
+
+.divider {
+  @apply mt-7 block h-0.5 w-7 bg-white;
+}
+
+.stacked .intro p,
+.stacked .content > p {
+  @apply mb-3;
+}
+
+.stacked .intro h1,
+.stacked .content h2 {
+  @apply text-[72px] leading-[1.1];
+}
+
+.stacked .content small {
+  @apply mt-5 max-w-[760px] text-[20px] leading-[30px];
+}
+
+.optical .intro,
+.optical .content {
+  @apply pb-16;
+}
+
+.contact .intro,
+.contact .content {
+  @apply pb-[108px];
+}
+
+.contact .intro p,
+.contact .content > p {
+  @apply mb-[30px];
+}
+
+.scrollCue {
+  @apply invisible absolute bottom-[30px] left-1/2 z-[4] flex -translate-x-1/2 items-center gap-6 text-[12px] font-medium tracking-[2.4px] text-white/55 opacity-0;
+  transition: opacity 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94) 80ms;
+}
+
+.scrollCue i {
+  @apply block h-[34px] w-px bg-gradient-to-b from-white/60 to-transparent;
+}
+
+.hero[data-entered="true"] .visual {
+  bottom: 0;
+  width: 100vw;
+  height: var(--subpage-hero-height);
+  border-radius: 0;
+}
+
+.hero[data-entered="true"] .intro {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-32px);
+}
+
+.hero[data-entered="true"] .content {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero[data-entered="true"] .scrollCue {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media (max-width: 1100px) {
+  .hero {
+    --subpage-hero-height: 760px;
+  }
+
+  .intro {
+    @apply px-5;
+  }
+
+  .intro p {
+    @apply mb-5 text-[18px] leading-[22px];
+  }
+
+  .intro h1 {
+    @apply text-[48px] leading-[1.2];
+    word-break: keep-all;
+  }
+
+  .visual {
+    bottom: -120px;
+    width: 88vw;
+    height: 40vh;
+  }
+
+  .content {
+    @apply px-5;
+  }
+
+  .optical .intro,
+  .optical .content {
+    @apply pb-10;
+  }
+
+  .contact .intro,
+  .contact .content {
+    @apply pb-0;
+  }
+
+  .content > p {
+    @apply mb-5 text-[18px] leading-[22px];
+  }
+
+  .content h2 {
+    @apply text-[48px] leading-[1.2];
+    word-break: keep-all;
+  }
+
+  .content small {
+    @apply mt-5 text-[18px] leading-[28px];
+  }
+
+  .introSubtitle,
+  .contentSubtitle {
+    @apply mt-5 text-[22px] leading-8;
+  }
+
+  .stacked .intro p,
+  .stacked .content > p {
+    @apply mb-3 text-[16px];
+  }
+
+  .stacked .intro h1,
+  .stacked .content h2 {
+    @apply text-[52px] leading-[1.1];
+  }
+
+  .stacked .content small {
+    @apply mt-4 max-w-[660px] text-[16px] leading-[26px];
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1100px) {
+  .scrollCue {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .scrollCue {
+    bottom: 16px;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 10px;
+    line-height: 1;
+  }
+
+  .scrollCue i {
+    height: 24px;
+  }
+
+  .optical .intro,
+  .optical .content {
+    @apply pb-6;
+  }
+
+  .business .intro p,
+  .business .content > p {
+    @apply text-[15px];
+  }
+
+  .business .intro h1,
+  .business .content h2 {
+    @apply text-[34px] leading-[1.3];
+  }
+
+  :global(html[lang="en"]) .compactEnglishTitle .intro h1,
+  :global(html[lang="en"]) .compactEnglishTitle .content h2 {
+    @apply text-[38px];
+  }
+
+  .stacked .intro h1,
+  .stacked .content h2 {
+    @apply text-[42px];
+  }
+
+  .stacked .introSubtitle,
+  .stacked .contentSubtitle {
+    @apply mt-4 text-[18px] leading-[26px];
+  }
+
+  .stacked .content small {
+    @apply text-[15px] leading-6;
+  }
+}
+
+@media (max-width: 1100px) {
+  :global(html[lang="ko"]) .intro h1,
+  :global(html[lang="ko"]) .content h2 {
+    display: block;
+  }
+
+  :global(html[lang="ko"]) .intro h1 > span,
+  :global(html[lang="ko"]) .content h2 > span {
+    display: inline;
+  }
+
+  :global(html[lang="ko"]) .intro h1 > span + span::before,
+  :global(html[lang="ko"]) .content h2 > span + span::before {
+    content: " ";
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .visual,
+  .intro,
+  .content,
+  .scrollCue {
+    transition: none;
+  }
+
+  .intro {
+    display: none;
+  }
+
+  .visual,
+  .hero[data-entered="true"] .visual {
+    bottom: 0;
+    width: 100vw;
+    height: var(--subpage-hero-height);
+    border-radius: 0;
+  }
+
+  .content,
+  .hero[data-entered="true"] .content {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+}

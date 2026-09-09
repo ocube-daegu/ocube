@@ -1,0 +1,303 @@
+@reference "../../app/globals.css";
+
+.products {
+  @apply h-[1441px] bg-[#fafbfd] px-5;
+}
+
+.productsInner {
+  @apply mx-auto flex h-full w-full max-w-[1280px] items-start justify-between py-[150px];
+}
+
+.productIndex {
+  @apply sticky top-[150px] flex w-[331px] shrink-0 flex-col items-start gap-[50px];
+}
+
+.productIndex header {
+  @apply text-left;
+}
+
+.progress {
+  @apply flex gap-2;
+}
+
+.progress span {
+  @apply block h-1 w-[50px] bg-[#e7e7e7];
+}
+
+.progress .progressActive {
+  @apply bg-[#2962e7];
+}
+
+.productCards {
+  @apply flex w-[715px] flex-col gap-[30px];
+}
+
+.productCards article {
+  @apply flex min-h-[213px] flex-col items-start justify-between rounded-[8px] bg-white p-12;
+}
+
+.productCards article:first-child {
+  @apply h-[327px];
+}
+
+.productCards article:last-child {
+  @apply h-[298px];
+}
+
+.productCards article > div:first-child {
+  @apply flex w-full flex-col gap-10;
+}
+
+.productCards h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.productCards p {
+  @apply text-[18px] leading-6 tracking-[-.18px] text-black;
+}
+
+.productCards strong {
+  @apply font-semibold;
+}
+
+.tags {
+  @apply mt-12 flex flex-wrap items-center gap-3;
+}
+
+.tags span {
+  @apply rounded-full bg-[#f6f5f4] px-3 py-2.5 text-center text-[14px] leading-[17px] font-medium whitespace-nowrap text-black;
+}
+
+.applications {
+  @apply flex h-[673px] flex-col items-center bg-[#e7f0fc] px-5 py-[150px];
+}
+
+.applicationGrid {
+  @apply mt-20 grid w-full max-w-[1280px] grid-cols-3 gap-[18px];
+}
+
+.applicationGrid article {
+  @apply h-[200px] rounded-[8px] bg-white p-10;
+}
+
+.applicationGrid h3 {
+  @apply text-[24px] leading-[29px] font-bold text-[#222];
+}
+
+.applicationGrid p {
+  @apply mt-10 text-[18px] leading-6 tracking-[-.18px] text-[#615d59];
+}
+
+@media (min-width: 1101px) and (max-width: 1199px) {
+  .products,
+  .applications {
+    @apply h-auto;
+  }
+
+  .productsInner {
+    @apply gap-12 px-3 py-28;
+  }
+
+  .productIndex {
+    @apply top-[120px] w-[240px] gap-8;
+  }
+
+  .productCards {
+    @apply min-w-0 flex-1 gap-5;
+  }
+
+  .productCards article,
+  .productCards article:first-child,
+  .productCards article:last-child {
+    @apply h-auto min-h-[180px] p-9;
+  }
+
+  .productCards article:first-child {
+    @apply min-h-[260px];
+  }
+
+  .productCards article:last-child {
+    @apply min-h-[240px];
+  }
+
+  .applications {
+    @apply px-8 py-28;
+  }
+
+  .applicationGrid {
+    @apply grid-cols-3 gap-4;
+  }
+
+  .applicationGrid article {
+    @apply h-auto min-h-[220px] p-7;
+  }
+}
+
+@media (min-width: 1101px) {
+  :global(html[lang="en"]) .applications {
+    @apply h-auto min-h-[673px];
+  }
+
+  :global(html[lang="en"]) .applicationGrid {
+    @apply items-start;
+  }
+
+  :global(html[lang="en"]) .applicationGrid article {
+    @apply h-auto pb-10;
+  }
+
+  :global(html[lang="en"]) .applicationGrid h3 {
+    @apply min-h-[58px];
+  }
+
+  :global(html[lang="en"]) .applicationGrid p {
+    @apply flex min-h-[96px] flex-col justify-end;
+  }
+}
+@media (max-width: 1100px) {
+  .products,
+  .applications {
+    @apply h-auto;
+  }
+
+  .productsInner,
+  .applications {
+    @apply py-[88px];
+  }
+
+  .productsInner {
+    @apply flex-col gap-12;
+  }
+
+  .productIndex {
+    @apply static w-full gap-6;
+  }
+
+  .productIndex header {
+    @apply w-full text-center;
+  }
+
+  .progress {
+    @apply hidden;
+  }
+
+  .productCards {
+    @apply grid w-full grid-cols-2 gap-4;
+  }
+
+  .productCards article,
+  .productCards article:first-child,
+  .productCards article:last-child {
+    @apply h-auto min-h-[220px] p-7;
+  }
+
+  .productCards article > div:first-child {
+    @apply gap-7;
+  }
+
+  .productCards h3,
+  .applicationGrid h3 {
+    @apply text-[21px] leading-7;
+  }
+
+  .productCards br,
+  .applicationGrid br {
+    @apply hidden;
+  }
+
+  .tags {
+    @apply mt-8;
+  }
+
+  .applicationGrid {
+    @apply mt-12 grid-cols-3 gap-4;
+  }
+
+  .applicationGrid article {
+    @apply h-auto min-h-0 p-6;
+  }
+
+  .applicationGrid h3 {
+    @apply text-[20px] leading-7;
+  }
+
+  .applicationGrid p {
+    @apply mt-6 text-[16px] leading-6;
+  }
+}
+
+@media (max-width: 768px) {
+  .productCards,
+  .applicationGrid {
+    @apply grid-cols-1;
+  }
+}
+
+@media (max-width: 600px) {
+  .productsInner,
+  .applications {
+    @apply py-[72px];
+  }
+
+  .productsInner {
+    @apply gap-10;
+  }
+
+  .progress {
+    @apply hidden;
+  }
+
+  .productCards {
+    @apply grid-cols-1 gap-3;
+  }
+
+  .productCards article,
+  .productCards article:first-child,
+  .productCards article:last-child {
+    @apply min-h-0 p-6;
+  }
+
+  .productCards article > div:first-child {
+    @apply gap-5;
+  }
+
+  .productCards h3 {
+    @apply text-[19px] leading-6;
+  }
+
+  .productCards p {
+    @apply text-[16px] leading-6;
+  }
+
+  .tags {
+    @apply mt-6 gap-2;
+  }
+
+  .tags span {
+    @apply px-2.5 py-2 text-[13px];
+  }
+
+  .applicationGrid {
+    @apply mt-10 grid-cols-1 gap-3;
+  }
+
+  .applicationGrid article {
+    @apply min-h-0 p-6;
+  }
+
+  .applicationGrid h3 {
+    @apply text-[19px] leading-6;
+  }
+
+  .applicationGrid p {
+    @apply mt-4;
+  }
+}
+
+/* Desktop Figma typography alignment QA */
+@media (min-width: 1200px) {
+  .applicationGrid h3 {
+    width: fit-content;
+    text-align: left;
+  }
+}

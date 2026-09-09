@@ -1,0 +1,9 @@
+interface:
+  display_name: "OCUBE Figma 시각 QA"
+  short_description: "구현 화면과 Figma Node를 비교해 차이를 보정"
+  default_prompt: "$figma-visual-qa Skill을 사용해 구현 화면과 Figma Node를 비교하고 차이를 수정해 주세요."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "figma"
+      description: "Figma Node의 디자인 정보와 기준 스크린샷을 읽는 MCP"
